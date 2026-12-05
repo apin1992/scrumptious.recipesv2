@@ -1,0 +1,260 @@
+<!DOCTYPE html> <!-- Declares HTML5 document type so browsers render in standards mode -->
+<html lang="en"> <!-- Root element of the document with language set to English -->
+<head> <!-- Metadata and stylesheet links (not directly visible on the page) -->
+  <meta charset="UTF-8" /> <!-- Ensures proper character encoding for symbols, accents, and emojis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes layout scale properly on phones and tablets -->
+  <title>Scrumptious Recipes — Home Cooking & Kitchen Favorites</title> <!-- Browser tab title -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Speeds up connection to Google Fonts server -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Speeds up font file download connection -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /> <!-- Loads editorial serif (Fraunces) and clean UI sans-serif (Plus Jakarta Sans) -->
+  <link rel="stylesheet" href="styles.css" /> <!-- Links external CSS stylesheet -->
+</head>
+<body> <!-- Main visible body of the webpage -->
+
+  <!-- ==================== TOP NAVIGATION BAR ==================== -->
+  <header class="site-header"> <!-- Sticky top navigation container -->
+    <div class="container nav-inner"> <!-- Centered max-width wrapper using flex layout -->
+
+      <a href="#home" class="brand-logo" id="brandLogo"> <!-- Brand link returning to top of homepage -->
+        <span class="brand-badge" aria-hidden="true">SR</span> <!-- Monogram square badge on the left -->
+        <span class="brand-wordmark">scrumptious<span class="brand-accent">.recipes</span></span> <!-- Main site wordmark -->
+      </a> <!-- End brand link -->
+
+      <nav class="main-nav" aria-label="Primary Navigation"> <!-- Main navigation links list -->
+        <a href="#home" class="nav-link active" data-nav="home">Home</a> <!-- Link to homepage -->
+        <a href="#recipes-section" class="nav-link" data-nav="recipes">Recipes</a> <!-- Link to all recipes / kitchen grid -->
+        <a href="#categories-section" class="nav-link" data-nav="categories">Categories</a> <!-- Link to meal categories -->
+        <a href="#about-section" class="nav-link" data-nav="about">About Us</a> <!-- Link to Gina, Mom, and Martin section -->
+      </nav> <!-- End primary navigation -->
+
+      <div class="nav-search"> <!-- Search input container on the right side of header -->
+        <span class="search-icon" aria-hidden="true">&#128269;</span> <!-- Magnifying glass icon -->
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search recipes..."
+          aria-label="Search recipes"
+        /> <!-- Live search box filtered via JavaScript -->
+      </div> <!-- End search container -->
+
+    </div> <!-- End .nav-inner -->
+  </header> <!-- End top header -->
+
+  <!-- ==================== MAIN CONTENT AREA ==================== -->
+  <main id="appMain"> <!-- Primary page content wrapper -->
+
+    <!-- ---------- HOMEPAGE VIEW (Visible unless viewing a single recipe) ---------- -->
+    <div id="homeView"> <!-- Wraps all homepage sections -->
+
+      <!-- HERO / RECIPE OF THE WEEK -->
+      <section class="hero-section" id="home"> <!-- Soft blush hero band at top of homepage -->
+        <div class="container hero-grid"> <!-- Two-column grid: recipe info left, photo right -->
+
+          <div class="hero-content"> <!-- Left column text and buttons -->
+            <p class="hero-eyebrow" id="heroEyebrow">&#10024; Recipe of the week</p> <!-- Small label above hero title -->
+            <h1 class="hero-title" id="heroTitle">Loading recipe...</h1> <!-- Populated dynamically from JS -->
+            <p class="hero-summary" id="heroSummary"></p> <!-- Short description populated from JS -->
+
+            <div class="meta-row" id="heroMeta"> <!-- Prep, Cook, and Difficulty stat cards -->
+              <div class="meta-card"> <!-- Prep time box -->
+                <span class="meta-label">Prep</span> <!-- Label -->
+                <strong class="meta-value" id="heroPrep">--</strong> <!-- Value from JS -->
+              </div> <!-- End prep box -->
+              <div class="meta-card"> <!-- Cook time box -->
+                <span class="meta-label">Cook</span> <!-- Label -->
+                <strong class="meta-value" id="heroCook">--</strong> <!-- Value from JS -->
+              </div> <!-- End cook box -->
+              <div class="meta-card"> <!-- Difficulty box -->
+                <span class="meta-label">Difficulty</span> <!-- Label -->
+                <strong class="meta-value" id="heroDifficulty">--</strong> <!-- Value from JS -->
+              </div> <!-- End difficulty box -->
+            </div> <!-- End .meta-row -->
+
+            <div class="hero-actions"> <!-- Action buttons row -->
+              <button type="button" class="btn btn-primary" id="heroCookBtn">Cook this recipe</button> <!-- Opens featured recipe detail view -->
+              <button type="button" class="btn btn-secondary" id="heroBrowseBtn">Browse all recipes</button> <!-- Scrolls/filters to all recipes -->
+            </div> <!-- End .hero-actions -->
+          </div> <!-- End .hero-content -->
+
+          <div class="hero-media"> <!-- Right column featured photo container -->
+            <img src="" alt="" id="heroImage" class="hero-img" /> <!-- Featured recipe image populated by JS -->
+          </div> <!-- End .hero-media -->
+
+        </div> <!-- End .hero-grid -->
+      </section> <!-- End hero section -->
+
+      <!-- CATEGORY FILTER BAR (Appears when a category or search is active) -->
+      <section class="filter-banner hidden" id="filterBanner"> <!-- Hidden by default until user filters/searches -->
+        <div class="container filter-banner-inner"> <!-- Flex row showing active filter and reset button -->
+          <div> <!-- Left text group -->
+            <span class="filter-label">Showing:</span> <!-- Label -->
+            <strong id="activeFilterText">All Recipes</strong> <!-- Current category or search query -->
+            <span id="activeFilterCount" class="filter-count"></span> <!-- Number of matching recipes -->
+          </div> <!-- End left text group -->
+          <button type="button" class="btn btn-secondary btn-sm" id="clearFilterBtn">Show all</button> <!-- Resets filter back to full view -->
+        </div> <!-- End .filter-banner-inner -->
+      </section> <!-- End filter banner -->
+
+      <!-- FIND YOUR NEXT MEAL (CATEGORIES GRID) -->
+      <section class="section-block" id="categories-section"> <!-- Categories section -->
+        <div class="container"> <!-- Centered section container -->
+          <div class="section-header"> <!-- Heading and subtitle -->
+            <h2 class="section-title">Find your next meal</h2> <!-- Section heading -->
+            <p class="section-subtitle">Click a category to filter recipes by meal type or style.</p> <!-- Supporting line -->
+          </div> <!-- End section header -->
+
+          <div class="category-grid" id="categoryGrid"></div> <!-- Category cards injected dynamically by JS -->
+        </div> <!-- End .container -->
+      </section> <!-- End categories section -->
+
+      <!-- FRESH FROM THE KITCHEN (RECIPE CARDS GRID) -->
+      <section class="section-block" id="recipes-section"> <!-- Main recipe cards showcase -->
+        <div class="container"> <!-- Centered section container -->
+          <div class="section-header section-header-row"> <!-- Title left, "See everything" link right -->
+            <div> <!-- Left title block -->
+              <h2 class="section-title" id="recipesSectionTitle">Fresh from the kitchen</h2> <!-- Section heading -->
+              <p class="section-subtitle" id="recipesSectionSubtitle">One placeholder recipe per category to start—click any card for the full recipe page.</p> <!-- Helper caption -->
+            </div> <!-- End left title block -->
+            <button type="button" class="link-btn" id="seeEverythingBtn">See everything &rarr;</button> <!-- Shows all recipes / clears filter -->
+          </div> <!-- End section header -->
+
+          <div class="recipe-grid" id="recipeGrid"></div> <!-- Recipe cards injected dynamically by JS -->
+        </div> <!-- End .container -->
+      </section> <!-- End recipe cards section -->
+
+      <!-- ABOUT US SECTION (Gina, Mom, and Martin stacked vertically) -->
+      <section class="section-block about-section" id="about-section"> <!-- Soft tinted band for About Us -->
+        <div class="container about-container"> <!-- Narrower readable column for stacked bio cards -->
+          <div class="section-header"> <!-- About Us section heading -->
+            <h2 class="section-title">About Us</h2> <!-- Main heading -->
+            <p class="section-subtitle">The family behind the recipes, traditions, and tech keeping the kitchen running.</p> <!-- Subtitle -->
+          </div> <!-- End section header -->
+
+          <div class="about-stack" id="aboutStack"></div> <!-- Stacked cards for Gina, Mom, and Martin injected by JS -->
+        </div> <!-- End .about-container -->
+      </section> <!-- End About Us section -->
+
+    </div> <!-- End #homeView -->
+
+    <!-- ---------- SINGLE RECIPE DETAIL VIEW (Shown when clicking a recipe) ---------- -->
+    <section class="recipe-detail-view hidden" id="recipeDetailView" aria-label="Recipe Details"> <!-- Hidden until a recipe is selected -->
+      <div class="container"> <!-- Centered recipe page container -->
+
+        <nav class="breadcrumb" aria-label="Breadcrumb"> <!-- Top navigation trail -->
+          <button type="button" class="breadcrumb-link" id="backToHomeBtn">&larr; Back to all recipes</button> <!-- Returns to homepage/grid -->
+          <span class="breadcrumb-sep">/</span> <!-- Slash divider -->
+          <span class="breadcrumb-current" id="detailBreadcrumbTitle">Recipe</span> <!-- Active recipe title -->
+        </nav> <!-- End breadcrumb -->
+
+        <header class="detail-hero"> <!-- Top two-column area of recipe page: image left, details right -->
+          <div class="detail-media"> <!-- Left photo container -->
+            <img src="" alt="" id="detailImage" class="detail-img" /> <!-- Full recipe image -->
+          </div> <!-- End left photo container -->
+
+          <div class="detail-info"> <!-- Right summary, tags, and stats -->
+            <div class="tag-list" id="detailTags"></div> <!-- Recipe tags (#Breakfast, etc.) -->
+            <h1 class="detail-title" id="detailTitle"></h1> <!-- Recipe main title -->
+            <p class="detail-desc" id="detailDescription"></p> <!-- Recipe summary -->
+
+            <div class="meta-row" id="detailMeta"> <!-- Prep, Cook, Difficulty cards -->
+              <div class="meta-card"> <!-- Prep time -->
+                <span class="meta-label">Prep</span> <!-- Label -->
+                <strong class="meta-value" id="detailPrep"></strong> <!-- Value -->
+              </div> <!-- End prep -->
+              <div class="meta-card"> <!-- Cook time -->
+                <span class="meta-label">Cook</span> <!-- Label -->
+                <strong class="meta-value" id="detailCook"></strong> <!-- Value -->
+              </div> <!-- End cook -->
+              <div class="meta-card"> <!-- Difficulty -->
+                <span class="meta-label">Difficulty</span> <!-- Label -->
+                <strong class="meta-value" id="detailDifficulty"></strong> <!-- Value -->
+              </div> <!-- End difficulty -->
+            </div> <!-- End .meta-row -->
+
+            <div class="detail-category-row"> <!-- Shows category and quick link -->
+              <span class="detail-category-pill" id="detailCategory"></span> <!-- Category badge -->
+            </div> <!-- End category row -->
+          </div> <!-- End .detail-info -->
+        </header> <!-- End .detail-hero -->
+
+        <div class="detail-body-grid"> <!-- Two-column layout below hero: Ingredients left, Method right -->
+
+          <!-- INGREDIENTS CARD WITH SERVING SCALER -->
+          <div class="detail-card ingredients-card"> <!-- White rounded card for ingredients -->
+            <div class="ingredients-header"> <!-- Title on left, serving stepper on right -->
+              <div> <!-- Title & note -->
+                <h2 class="detail-card-title">Ingredients</h2> <!-- Card heading -->
+                <p class="detail-card-note" id="servingNote">Quantities scale automatically.</p> <!-- Helper text -->
+              </div> <!-- End title & note -->
+
+              <div class="serving-stepper" aria-label="Adjust servings"> <!-- - / count / + control -->
+                <button type="button" class="stepper-btn" id="decreaseServingsBtn" aria-label="Decrease servings">&minus;</button> <!-- Decrement button -->
+                <span class="stepper-count" id="servingCount">4</span> <!-- Current serving count -->
+                <button type="button" class="stepper-btn" id="increaseServingsBtn" aria-label="Increase servings">+</button> <!-- Increment button -->
+              </div> <!-- End serving stepper -->
+            </div> <!-- End ingredients header -->
+
+            <ul class="ingredients-list" id="detailIngredients"></ul> <!-- Checklist items injected by JS -->
+          </div> <!-- End ingredients card -->
+
+          <!-- METHOD CARD WITH NUMBERED STEPS -->
+          <div class="detail-card method-card"> <!-- White rounded card for cooking instructions -->
+            <h2 class="detail-card-title">Method</h2> <!-- Card heading -->
+            <ol class="method-list" id="detailMethod"></ol> <!-- Numbered steps injected by JS -->
+          </div> <!-- End method card -->
+
+        </div> <!-- End .detail-body-grid -->
+
+        <!-- YOU MIGHT ALSO LIKE SECTION -->
+        <section class="related-section" aria-label="You might also like"> <!-- Related recipes at bottom of recipe view -->
+          <h2 class="section-title related-title">You might also like</h2> <!-- Heading -->
+          <div class="recipe-grid" id="relatedGrid"></div> <!-- Related recipe cards injected by JS -->
+        </section> <!-- End related section -->
+
+      </div> <!-- End .container -->
+    </section> <!-- End #recipeDetailView -->
+
+  </main> <!-- End #appMain -->
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer"> <!-- Bottom footer band -->
+    <div class="container footer-grid"> <!-- Footer columns layout -->
+
+      <div class="footer-brand-col"> <!-- Left brand summary column -->
+        <a href="#home" class="brand-logo footer-logo"> <!-- Footer brand link -->
+          <span class="brand-badge" aria-hidden="true">SR</span> <!-- Monogram -->
+          <span class="brand-wordmark">scrumptious<span class="brand-accent">.recipes</span></span> <!-- Wordmark -->
+        </a> <!-- End footer brand link -->
+        <p class="footer-tagline">Honest, appetizing home cooking — tested, seasonal, and easy to follow.</p> <!-- Tagline -->
+      </div> <!-- End brand column -->
+
+      <div class="footer-col"> <!-- Browse links column -->
+        <h3 class="footer-heading">Browse</h3> <!-- Column title -->
+        <ul class="footer-links"> <!-- Link list -->
+          <li><a href="#home" class="footer-link-home">Home</a></li> <!-- Home link -->
+          <li><a href="#recipes-section" class="footer-link-recipes">All recipes</a></li> <!-- All recipes link -->
+          <li><a href="#about-section">About Us</a></li> <!-- About Us link -->
+        </ul> <!-- End link list -->
+      </div> <!-- End browse column -->
+
+      <div class="footer-col"> <!-- Categories column 1 -->
+        <h3 class="footer-heading">Categories</h3> <!-- Column title -->
+        <ul class="footer-links" id="footerCategoriesCol1"></ul> <!-- Populated dynamically by JS -->
+      </div> <!-- End categories col 1 -->
+
+      <div class="footer-col"> <!-- Categories column 2 -->
+        <h3 class="footer-heading">More Meals</h3> <!-- Column title -->
+        <ul class="footer-links" id="footerCategoriesCol2"></ul> <!-- Populated dynamically by JS -->
+      </div> <!-- End categories col 2 -->
+
+    </div> <!-- End .footer-grid -->
+
+    <div class="container footer-bottom"> <!-- Bottom copyright strip -->
+      <p>&copy; <span id="currentYear">2026</span> scrumptious.recipes — Built for Gina, Mom &amp; Martin.</p> <!-- Copyright line -->
+    </div> <!-- End .footer-bottom -->
+  </footer> <!-- End footer -->
+
+  <script src="script.js"></script> <!-- Loads JavaScript data, rendering, filtering, and recipe page logic -->
+</body> <!-- End body -->
+</html> <!-- End document -->
