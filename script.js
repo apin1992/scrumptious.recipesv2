@@ -205,21 +205,21 @@ const ABOUT_TEAM = [ // Begins ABOUT_TEAM array
     heading: "About Me — Gina", // Heading
     roleBadge: "The Owner", // Role pill
     photo: "assets/gina.WEBP", // Gina's photo in assets/
-    bio: "Placeholder bio for Gina, the owner behind the kitchen and recipes. Edit this text anytime with Gina's story, cooking style, and favorite dishes." // Bio paragraph
+    bio: "I’m Gina, a hobby chef who’s always thinking about what to cook or bake next. I created Scrumptious Recipes to share the homemade dishes friends and family ask for again and again—easy, crowd-pleasing recipes anyone can enjoy." // Bio paragraph
   }, // Ends Gina
   { // Person 2: Mom
     id: "mom", // Identifier
     heading: "Mom — The Muse", // Heading
     roleBadge: "The Muse / The Inspiration", // Role pill
     photo: "assets/mom.WEBP", // Mom's photo in assets/
-    bio: "Placeholder bio for Mom, the muse and inspiration who sparked the flavors, family table traditions, and warmth behind every meal." // Bio paragraph
+    bio: "The inspiration behind it all. The industry knowledge and experience that bring depth and authenticity to every recipe." // Bio paragraph
   }, // Ends Mom
   { // Person 3: Martin
     id: "martin", // Identifier
     heading: "Martin — The IT Guy", // Heading
     roleBadge: "The IT Guy", // Role pill
     photo: "assets/martin.WEBP", // Martin's photo in assets/
-    bio: "Placeholder bio for Martin, the IT guy handling the site build, layout, performance, and keeping all the recipe code running smoothly." // Bio paragraph
+    bio: "The brains behind the tech and creative challenges, ensuring the site runs smoothly and efficiently." // Bio paragraph
   } // Ends Martin
 ]; // Ends ABOUT_TEAM array
 
@@ -419,6 +419,34 @@ function escapeHtml(text) { // Safely escapes HTML characters in dynamic strings
   div.textContent = text; // Escapes text
   return div.innerHTML; // Returns safe string
 } // Ends escapeHtml
+
+function matchesSearchQuery(recipe, rawQuery) { // Matches any single letter, partial word, or multi-word phrase
+  const cleanedQuery = String(rawQuery || "") // Normalizes query input
+    .toLowerCase() // Case-insensitive search
+    .replace(/\s+/g, " ") // Collapses multiple spaces
+    .trim(); // Trims outer whitespace
+
+  if (!cleanedQuery) return true; // Empty query matches every recipe
+
+  const searchableText = [ // Combines all searchable recipe text
+    recipe.title || "", // Title
+    recipe.category || "", // Category slug
+    recipe.summary || "", // Summary
+    ...(recipe.tags || []), // Tag pills
+    ...(recipe.ingredients || []).map((ing) => `${ing.amount || ""} ${ing.unit || ""} ${ing.item || ""}`), // Ingredients
+    ...(recipe.steps || []) // Cooking steps
+  ]
+    .join(" ") // Joins fields with spaces
+    .toLowerCase() // Lowercases combined string
+    .replace(/\s+/g, " "); // Normalizes spaces
+
+  if (searchableText.includes(cleanedQuery)) { // Matches any letter, substring, or exact phrase
+    return true; // Match found
+  } // Ends substring check
+
+  const words = cleanedQuery.split(" ").filter(Boolean); // Splits multi-word queries into words
+  return words.every((word) => searchableText.includes(word)); // True if every typed word appears anywhere in the recipe
+} // Ends matchesSearchQuery
 
 function buildRecipeCardElement(recipe) { // Creates a reusable recipe card element for Home, All Recipes, and Related grids
   const card = document.createElement("article"); // Semantic article element
@@ -649,26 +677,19 @@ function renderAllRecipesPage() { // Renders full filterable All Recipes page
     diffPillsRow.appendChild(pill); // Appends pill
   }); // Ends difficulty loop
 
-  // Filter recipes by Category + Difficulty + Search Query
+  // Filter recipes by Category + Difficulty + Flexible Search Query
   const filtered = recipes.filter((recipe) => { // Evaluates each recipe
+    const hasSearch = Boolean(searchQuery.trim()); // Checks if user typed any search text
     const matchesCat = activeCategory === "all" || recipe.category === activeCategory; // Category match
     if (!matchesCat) return false; // Excludes non-matching category
 
-    const matchesDiff = activeDifficulty === "any" || (recipe.difficulty || "").toLowerCase() === activeDifficulty; // Difficulty match
+    const matchesDiff =
+      activeDifficulty === "any" ||
+      hasSearch ||
+      (recipe.difficulty || "").toLowerCase() === activeDifficulty; // Difficulty match
     if (!matchesDiff) return false; // Excludes non-matching difficulty
 
-    if (!searchQuery) return true; // Keeps recipe if search box is empty
-    const haystack = [ // Combined searchable text
-      recipe.title, // Title
-      recipe.category, // Category
-      recipe.summary, // Summary
-      ...(recipe.tags || []), // Tags
-      ...(recipe.ingredients || []).map((i) => i.item) // Ingredients
-    ]
-      .join(" ") // Joins fields
-      .toLowerCase(); // Case-insensitive
-
-    return haystack.includes(searchQuery); // True if query matches
+    return matchesSearchQuery(recipe, searchQuery); // Matches any single letter, word, or multi-word phrase
   }); // Ends filter
 
   // Update recipe count ("8 recipes found")
@@ -926,12 +947,13 @@ function renderSocialLinks() { // Renders circular social media icon buttons in 
 
 /* ==================== SEARCH & INITIALIZATION ==================== */
 function handleSearchInput(rawValue) { // Updates search query and opens All Recipes page for live filtering
-  searchQuery = rawValue.trim().toLowerCase(); // Normalizes query
+  searchQuery = String(rawValue || ""); // Keeps typed text while user types spaces or words
   const currentHash = window.location.hash || ""; // Reads current hash
-  if (currentHash.startsWith("#recipe=") || currentHash === "#about" || currentHash.startsWith("#legal=")) { // If on subpage
-    window.location.hash = "#recipes"; // Moves to All Recipes page to display search results
-  } else { // If already on Home or All Recipes
-    hideAllPageViews(); // Switches cleanly to All Recipes view
+  if (currentHash !== "#recipes" && !currentHash.startsWith("#category=")) { // If on Home, About, Legal, or Single Recipe
+    window.location.hash = "#recipes"; // Navigates to All Recipes view
+    renderAllRecipesPage(); // Renders filtered results immediately
+  } else { // Already on All Recipes or Category view
+    hideAllPageViews(); // Ensures other views stay hidden
     updateActiveNavLink("recipes", activeCategory === "all" ? "" : activeCategory); // Highlights Recipes in navbar
     renderAllRecipesPage(); // Re-renders filtered list
   } // Ends if/else
