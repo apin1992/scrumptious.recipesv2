@@ -1,269 +1,296 @@
 /* ==================== DESIGN TOKENS & VARIABLES ==================== */
-:root { /* Root variables allow changing colors, spacing, and fonts in one place */
-  --bg-page: #fdfbfc; /* Warm off-white page background */
-  --bg-surface: #ffffff; /* Pure white card background */
-  --bg-blush: #f7eef2; /* Soft rose/blush tint used in hero and badges */
-  --bg-blush-soft: #fbf5f8; /* Subtle pink tint for About Us band */
-  --text-primary: #1f1b24; /* Deep charcoal-plum ink for high contrast readability */
-  --text-secondary: #5e5866; /* Muted slate-gray for descriptions and subtitles */
-  --text-muted: #86808e; /* Lighter gray for metadata labels */
-  --accent-berry: #d85b8a; /* Primary berry-pink accent color matching the reference UI */
-  --accent-berry-hover: #c34776; /* Slightly darker berry shade for hover states */
-  --accent-berry-soft: #fce8f0; /* Light pink pill/tag background */
-  --border-subtle: #ece7ec; /* Soft neutral border around cards and inputs */
-  --shadow-card: 0 6px 24px rgba(31, 27, 36, 0.04); /* Gentle elevation shadow for cards */
-  --shadow-hover: 0 12px 30px rgba(31, 27, 36, 0.08); /* Slightly stronger shadow on hover */
-  --radius-sm: 10px; /* Small border radius for buttons and inputs */
-  --radius-md: 16px; /* Medium border radius for stat boxes and step cards */
-  --radius-lg: 22px; /* Large border radius for main cards and hero photo */
-  --font-serif: "Fraunces", Georgia, serif; /* Editorial display font for headings */
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif; /* Clean body font */
-  --container-max: 1180px; /* Maximum content width on desktop */
-} /* End :root variables */
+:root { /* Central color, typography, and spacing variables */
+  --bg-page: #fdfbfc; /* Warm off-white main page background */
+  --bg-surface: #ffffff; /* Pure white card and navbar surface */
+  --bg-blush: #fbf1f4; /* Soft rose/blush tint used in hero, footer, and logo circle */
+  --bg-blush-soft: #fcf6f8; /* Lighter blush tint for step boxes and hover states */
+  --bg-pill: #f6f3f6; /* Light neutral pill background */
+  --text-primary: #1f1b24; /* Deep charcoal-plum text color */
+  --text-secondary: #5e5866; /* Muted gray-slate secondary text */
+  --text-muted: #86808e; /* Lighter muted metadata color */
+  --accent-berry: #e06a94; /* Soft berry-pink primary accent */
+  --accent-berry-hover: #cc527e; /* Slightly deeper berry shade on hover */
+  --accent-berry-soft: #fce8f0; /* Pale rose pill background */
+  --border-subtle: #ece6eb; /* Soft subtle border color */
+  --border-pink: #eab7c9; /* Soft pink ring border for logo badge */
+  --shadow-card: 0 4px 20px rgba(31, 27, 36, 0.04); /* Gentle card shadow */
+  --shadow-hover: 0 10px 28px rgba(31, 27, 36, 0.08); /* Elevated hover shadow */
+  --radius-sm: 10px; /* Small radius */
+  --radius-md: 16px; /* Medium radius */
+  --radius-lg: 22px; /* Large card radius */
+  --font-serif: "Fraunces", Georgia, serif; /* Editorial display serif font */
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif; /* Clean UI sans-serif */
+  --container-max: 1240px; /* Wide desktop container width to fit About Us in navbar cleanly */
+} /* End :root */
 
 /* ==================== RESET & BASE STYLES ==================== */
-*, *::before, *::after { /* Applies box-sizing to every element and pseudo-element */
-  box-sizing: border-box; /* Includes padding and border inside width/height calculations */
-} /* End universal box-sizing rule */
+*, *::before, *::after { /* Universal box-sizing */
+  box-sizing: border-box; /* Includes padding and border in element dimensions */
+} /* End universal rule */
 
-html { /* Document root behavior */
-  scroll-behavior: smooth; /* Smoothly scrolls when clicking anchor links */
-} /* End html rule */
+html { /* Root HTML styling */
+  scroll-behavior: smooth; /* Smooth scrolling */
+} /* End html */
 
-body { /* Default page styling */
+body { /* Default body styles */
   margin: 0; /* Removes default browser margin */
-  background-color: var(--bg-page); /* Sets warm off-white background */
-  color: var(--text-primary); /* Sets default text color */
-  font-family: var(--font-sans); /* Sets sans-serif font family */
-  font-size: 16px; /* Base body font size */
-  line-height: 1.6; /* Comfortable line spacing for reading */
-  -webkit-font-smoothing: antialiased; /* Sharper font rendering on macOS/iOS */
-} /* End body rule */
+  background-color: var(--bg-page); /* Warm off-white background */
+  color: var(--text-primary); /* Primary text color */
+  font-family: var(--font-sans); /* Body font */
+  font-size: 16px; /* Base size */
+  line-height: 1.6; /* Comfortable line spacing */
+  -webkit-font-smoothing: antialiased; /* Crisp font rendering */
+} /* End body */
 
-img { /* Default image styling */
-  display: block; /* Removes extra inline gap beneath images */
-  max-width: 100%; /* Prevents images from overflowing their containers */
-} /* End img rule */
+img { /* Responsive images */
+  display: block; /* Removes inline image gap */
+  max-width: 100%; /* Prevents overflow */
+} /* End img */
 
-a { /* Default anchor styling */
-  color: inherit; /* Inherits surrounding text color */
-  text-decoration: none; /* Removes default underline unless specified */
-} /* End a rule */
+a { /* Clean anchor links */
+  color: inherit; /* Inherits text color */
+  text-decoration: none; /* No default underline */
+} /* End a */
 
-button, input { /* Form controls inherit font settings */
-  font-family: inherit; /* Ensures buttons and inputs match site typography */
-} /* End button/input rule */
+button, input { /* Consistent form control typography */
+  font-family: inherit; /* Matches body font */
+} /* End button/input */
 
-.hidden { /* Utility class used by JS to hide views/sections */
-  display: none !important; /* Forces element hidden regardless of other display rules */
+.hidden { /* Utility class to hide inactive pages/sections */
+  display: none !important; /* Forces element hidden */
 } /* End .hidden */
 
-.container { /* Centered layout wrapper */
-  width: 100%; /* Full width on narrow screens */
-  max-width: var(--container-max); /* Capped at 1180px on wide screens */
-  margin-left: auto; /* Centers horizontally */
-  margin-right: auto; /* Centers horizontally */
-  padding-left: 24px; /* Left breathing room on mobile/tablet */
-  padding-right: 24px; /* Right breathing room on mobile/tablet */
+.container { /* Centered page width wrapper */
+  width: 100%; /* Full width on smaller viewports */
+  max-width: var(--container-max); /* Capped at 1240px */
+  margin-left: auto; /* Horizontal centering */
+  margin-right: auto; /* Horizontal centering */
+  padding-left: 24px; /* Left side padding */
+  padding-right: 24px; /* Right side padding */
 } /* End .container */
 
 /* ==================== TOP NAVIGATION BAR ==================== */
-.site-header { /* Sticky top bar */
-  position: sticky; /* Stays visible at top when scrolling */
-  top: 0; /* Anchored to very top of viewport */
-  z-index: 100; /* Sits above page content */
-  background-color: rgba(253, 251, 252, 0.92); /* Translucent off-white */
-  backdrop-filter: blur(10px); /* Frosted glass blur behind header */
-  border-bottom: 1px solid var(--border-subtle); /* Thin bottom divider line */
+.site-header { /* Sticky white navbar */
+  position: sticky; /* Sticks to top on scroll */
+  top: 0; /* Top edge */
+  z-index: 100; /* Above page content */
+  background-color: rgba(255, 255, 255, 0.96); /* Crisp white with slight translucency */
+  backdrop-filter: blur(8px); /* Subtle frosted blur */
+  border-bottom: 1px solid var(--border-subtle); /* Thin bottom hairline */
 } /* End .site-header */
 
-.nav-inner { /* Flex container inside header */
-  display: flex; /* Horizontal layout */
-  align-items: center; /* Vertically centers brand, nav links, and search */
-  justify-content: space-between; /* Spreads brand left, links middle, search right */
-  gap: 20px; /* Spacing between groups */
-  min-height: 74px; /* Comfortable header height */
+.nav-inner { /* Horizontal navbar flex row */
+  display: flex; /* Flex layout */
+  align-items: center; /* Vertically centers logo, links, and search */
+  justify-content: space-between; /* Distributes items cleanly */
+  gap: 14px; /* Spacing between groups */
+  min-height: 76px; /* Navbar height */
 } /* End .nav-inner */
 
-.brand-logo { /* Brand link container */
-  display: inline-flex; /* Aligns badge and wordmark horizontally */
-  align-items: center; /* Vertically centers badge and text */
-  gap: 10px; /* Gap between square badge and brand text */
-  font-weight: 700; /* Bold brand text */
-  font-size: 1.15rem; /* Slightly larger than body text */
-  flex-shrink: 0; /* Prevents logo from squishing when search bar is present */
+.brand-logo { /* Logo link wrapper */
+  display: inline-flex; /* Aligns circular badge and wordmark */
+  align-items: center; /* Vertical center */
+  gap: 11px; /* Space between circle and text */
+  flex-shrink: 0; /* Prevents logo from shrinking */
 } /* End .brand-logo */
 
-.brand-badge { /* Monogram box ("SR") */
-  width: 34px; /* Square width */
-  height: 34px; /* Square height */
-  border-radius: 10px; /* Rounded square corners */
-  background-color: var(--accent-berry); /* Berry pink fill */
-  color: #ffffff; /* White initials */
-  display: inline-flex; /* Centers initials */
-  align-items: center; /* Vertical centering */
-  justify-content: center; /* Horizontal centering */
-  font-size: 0.85rem; /* Compact badge text */
-  font-weight: 700; /* Bold initials */
-  letter-spacing: 0.03em; /* Slight letter spacing */
-} /* End .brand-badge */
+.brand-circle { /* Circular pink-rimmed SR + chef hat badge */
+  width: 44px; /* Circle diameter */
+  height: 44px; /* Circle diameter */
+  border-radius: 50%; /* Perfect circle */
+  background-color: var(--bg-blush); /* Soft pink interior */
+  border: 1.5px solid var(--border-pink); /* Delicate pink outline ring */
+  display: inline-flex; /* Vertical stack inside circle */
+  flex-direction: column; /* Chef hat above SR initials */
+  align-items: center; /* Horizontal center */
+  justify-content: center; /* Vertical center */
+  line-height: 1; /* Tight stacking */
+  padding-top: 1px; /* Optical centering */
+} /* End .brand-circle */
 
-.brand-wordmark { /* Main site title text */
-  font-family: var(--font-serif); /* Serif brand styling */
-  letter-spacing: -0.02em; /* Tighter editorial tracking */
+.chef-hat-icon { /* Pink chef hat SVG inside badge */
+  width: 18px; /* Icon width */
+  height: 16px; /* Icon height */
+  color: var(--accent-berry); /* Soft pink chef hat color */
+  margin-bottom: 1px; /* Small gap above SR text */
+} /* End .chef-hat-icon */
+
+.brand-initials { /* Bold "SR" inside circular badge */
+  font-family: var(--font-serif); /* Serif initials */
+  font-size: 0.72rem; /* Compact size inside circle */
+  font-weight: 700; /* Bold */
+  color: var(--text-primary); /* Dark ink initials */
+  letter-spacing: 0.02em; /* Slight spacing */
+} /* End .brand-initials */
+
+.brand-wordmark { /* "scrumptious.recipes" text */
+  font-family: var(--font-serif); /* Editorial serif font */
+  font-size: 1.18rem; /* Logo font size */
+  font-weight: 700; /* Bold */
+  letter-spacing: -0.02em; /* Tight editorial kerning */
+  color: var(--text-primary); /* Dark ink for "scrumptious" */
 } /* End .brand-wordmark */
 
-.brand-accent { /* Accent part of logo text */
-  color: var(--accent-berry); /* Berry highlight */
+.brand-accent { /* ".recipes" pink highlight */
+  color: var(--accent-berry); /* Berry pink color */
 } /* End .brand-accent */
 
-.main-nav { /* Navigation links wrapper */
-  display: flex; /* Horizontal link row */
-  align-items: center; /* Vertically centers links */
-  gap: 22px; /* Space between nav links */
-  flex-wrap: wrap; /* Wraps cleanly if window narrows */
+.main-nav { /* Center navigation links including About Us */
+  display: flex; /* Horizontal row */
+  align-items: center; /* Vertical center */
+  gap: 5px; /* Compact spacing so all links + About Us fit cleanly */
+  flex-wrap: wrap; /* Wraps gracefully on narrower screens */
 } /* End .main-nav */
 
-.nav-link { /* Individual top nav link */
-  font-size: 0.92rem; /* Clean compact nav size */
+.nav-link { /* Individual navbar link */
+  font-size: 0.88rem; /* Clean nav font size */
   font-weight: 500; /* Medium weight */
   color: var(--text-secondary); /* Muted slate color */
-  padding: 6px 2px; /* Clickable vertical padding */
-  border-bottom: 2px solid transparent; /* Reserves space for active indicator */
-  transition: color 0.2s ease, border-color 0.2s ease; /* Smooth hover transition */
+  padding: 6px 9px; /* Pill-friendly padding */
+  border-radius: 999px; /* Rounded pill highlight when active */
+  transition: background-color 0.18s ease, color 0.18s ease; /* Smooth transition */
+  white-space: nowrap; /* Keeps each link on one line */
 } /* End .nav-link */
 
-.nav-link:hover, .nav-link.active { /* Hover and active link styling */
-  color: var(--text-primary); /* Dark ink on active/hover */
-  border-bottom-color: var(--accent-berry); /* Berry underline indicator */
-} /* End .nav-link hover/active */
+.nav-link:hover { /* Navbar link hover */
+  color: var(--text-primary); /* Darker ink */
+  background-color: var(--bg-blush-soft); /* Subtle pink hover pill */
+} /* End .nav-link:hover */
 
-.nav-search { /* Search box container */
-  position: relative; /* Allows positioning magnifying glass icon inside */
-  width: 220px; /* Compact search box width on desktop */
-  flex-shrink: 0; /* Keeps search input from collapsing */
+.nav-link.active { /* Active page/category pill */
+  background-color: var(--accent-berry-soft); /* Soft rose pill background */
+  color: var(--text-primary); /* Dark crisp text */
+  font-weight: 600; /* Semi-bold active label */
+} /* End .nav-link.active */
+
+.nav-search { /* Top-right search input wrapper */
+  position: relative; /* Positions magnifying glass inside */
+  width: 205px; /* Compact search bar width */
+  flex-shrink: 0; /* Keeps search bar full width */
 } /* End .nav-search */
 
-.search-icon { /* Magnifying glass inside input */
-  position: absolute; /* Positioned relative to .nav-search */
-  left: 12px; /* Offset from left edge */
-  top: 50%; /* Halfway down container */
-  transform: translateY(-50%); /* Exact vertical centering */
-  font-size: 0.85rem; /* Subtle icon size */
-  pointer-events: none; /* Lets clicks pass straight to the input */
+.search-icon { /* SVG magnifying glass */
+  position: absolute; /* Positioned inside input */
+  left: 14px; /* Left offset */
+  top: 50%; /* Vertical midpoint */
+  transform: translateY(-50%); /* Exact centering */
+  width: 15px; /* Icon width */
+  height: 15px; /* Icon height */
+  color: var(--text-muted); /* Muted icon stroke */
+  pointer-events: none; /* Clicks pass into input */
 } /* End .search-icon */
 
-.search-input { /* Search text input */
+.search-input { /* Top-right pill search field */
   width: 100%; /* Fills .nav-search */
-  height: 38px; /* Matches standard toolbar height */
-  padding: 0 12px 0 34px; /* Extra left padding so text does not overlap icon */
-  border: 1px solid var(--border-subtle); /* Subtle border */
-  border-radius: 999px; /* Pill shape matching screenshot */
-  background-color: var(--bg-surface); /* White background */
-  font-size: 0.88rem; /* Clean input text size */
-  color: var(--text-primary); /* Dark text */
-  outline: none; /* Custom focus border handled below */
-  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Smooth focus feedback */
+  height: 38px; /* Compact pill height */
+  padding: 0 14px 0 38px; /* Left space for icon */
+  border: 1px solid var(--border-subtle); /* Soft border */
+  border-radius: 999px; /* Full pill shape */
+  background-color: var(--bg-blush-soft); /* Subtle warm tint */
+  font-size: 0.86rem; /* Clean placeholder text size */
+  color: var(--text-primary); /* Dark input text */
+  outline: none; /* Custom focus ring below */
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; /* Smooth focus */
 } /* End .search-input */
 
-.search-input:focus { /* Focus ring when typing in search box */
-  border-color: var(--accent-berry); /* Berry border on focus */
-  box-shadow: 0 0 0 3px rgba(216, 91, 138, 0.14); /* Soft glow ring */
+.search-input:focus { /* Focus state */
+  background-color: var(--bg-surface); /* White background on focus */
+  border-color: var(--accent-berry); /* Berry border */
+  box-shadow: 0 0 0 3px rgba(224, 106, 148, 0.15); /* Soft pink glow */
 } /* End .search-input:focus */
 
-/* ==================== HERO SECTION ==================== */
-.hero-section { /* Blush hero band at top of homepage */
+/* ==================== HERO SECTION (HOME PAGE) ==================== */
+.hero-section { /* Blush hero band at top of Home page */
   background-color: var(--bg-blush); /* Soft blush background */
-  padding: 52px 0 60px; /* Top and bottom spacing */
-  border-bottom: 1px solid var(--border-subtle); /* Subtle separation below hero */
+  padding: 54px 0 62px; /* Generous vertical padding */
+  border-bottom: 1px solid var(--border-subtle); /* Bottom border */
 } /* End .hero-section */
 
-.hero-grid { /* Two-column hero layout */
+.hero-grid { /* Two-column hero grid */
   display: grid; /* CSS Grid */
-  grid-template-columns: 1.15fr 0.85fr; /* Text column slightly wider than photo column */
-  gap: 44px; /* Space between columns */
-  align-items: center; /* Vertically aligns text and photo */
+  grid-template-columns: 1.15fr 0.85fr; /* Text left, photo right */
+  gap: 44px; /* Column gap */
+  align-items: center; /* Vertical centering */
 } /* End .hero-grid */
 
 .hero-eyebrow { /* "Recipe of the week" label */
-  margin: 0 0 12px; /* Bottom spacing above title */
-  font-size: 0.88rem; /* Small label size */
+  margin: 0 0 12px; /* Space below eyebrow */
+  font-size: 0.88rem; /* Small label */
   font-weight: 600; /* Semi-bold */
-  color: var(--accent-berry-hover); /* Berry label color */
+  color: var(--accent-berry-hover); /* Berry text */
 } /* End .hero-eyebrow */
 
-.hero-title { /* Large featured recipe headline */
-  margin: 0 0 16px; /* Spacing below heading */
-  font-family: var(--font-serif); /* Editorial serif font */
-  font-size: clamp(2.3rem, 4.5vw, 3.4rem); /* Fluid responsive font size */
-  line-height: 1.12; /* Tight headline line-height */
-  letter-spacing: -0.025em; /* Crisp display kerning */
-  color: var(--text-primary); /* Dark ink */
+.hero-title { /* Hero recipe title */
+  margin: 0 0 16px; /* Bottom margin */
+  font-family: var(--font-serif); /* Serif font */
+  font-size: clamp(2.3rem, 4.4vw, 3.4rem); /* Fluid display size */
+  line-height: 1.12; /* Tight line height */
+  letter-spacing: -0.025em; /* Crisp tracking */
 } /* End .hero-title */
 
-.hero-summary { /* Hero description paragraph */
-  margin: 0 0 24px; /* Space above metadata cards */
-  font-size: 1.02rem; /* Slightly larger body copy */
-  color: var(--text-secondary); /* Muted description text */
-  max-width: 54ch; /* Limits line length for comfortable reading */
+.hero-summary { /* Hero description */
+  margin: 0 0 24px; /* Bottom margin */
+  font-size: 1.02rem; /* Readable copy */
+  color: var(--text-secondary); /* Muted text */
+  max-width: 54ch; /* Comfortable line measure */
 } /* End .hero-summary */
 
-.meta-row { /* Row of Prep, Cook, Difficulty boxes */
-  display: grid; /* Three equal columns */
-  grid-template-columns: repeat(3, minmax(0, 1fr)); /* Equal width cards */
-  gap: 12px; /* Gap between stat cards */
-  margin-bottom: 26px; /* Space below stat cards */
+.meta-row { /* 3-card row for Prep, Cook, Difficulty */
+  display: grid; /* 3 columns */
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* Equal widths */
+  gap: 12px; /* Gap */
+  margin-bottom: 26px; /* Space below cards */
 } /* End .meta-row */
 
-.meta-card { /* Individual stat card (Prep / Cook / Difficulty) */
-  background-color: var(--bg-surface); /* White card surface */
+.meta-card { /* Stat box */
+  background-color: var(--bg-surface); /* White card */
   border: 1px solid var(--border-subtle); /* Subtle border */
   border-radius: var(--radius-md); /* Rounded corners */
-  padding: 12px 14px; /* Internal padding */
-  display: flex; /* Vertical stack inside card */
-  flex-direction: column; /* Label above value */
-  gap: 2px; /* Small gap between label and value */
+  padding: 12px 14px; /* Padding */
+  display: flex; /* Vertical stack */
+  flex-direction: column; /* Label over value */
+  gap: 2px; /* Tight spacing */
 } /* End .meta-card */
 
-.meta-label { /* Small label like "Prep" */
-  font-size: 0.76rem; /* Small uppercase/muted label */
+.meta-label { /* Stat label ("Prep") */
+  font-size: 0.76rem; /* Small label */
   color: var(--text-muted); /* Muted gray */
   font-weight: 500; /* Medium weight */
 } /* End .meta-label */
 
-.meta-value { /* Stat value like "5 min" or "Easy" */
-  font-size: 0.98rem; /* Clear value size */
-  font-weight: 700; /* Bold value */
+.meta-value { /* Stat value ("5 min") */
+  font-size: 0.98rem; /* Clear value */
+  font-weight: 700; /* Bold */
   color: var(--text-primary); /* Dark ink */
 } /* End .meta-value */
 
-.hero-actions { /* Buttons row in hero */
-  display: flex; /* Horizontal button group */
+.hero-actions { /* Buttons row */
+  display: flex; /* Horizontal flex */
   flex-wrap: wrap; /* Wraps on small screens */
-  gap: 12px; /* Space between buttons */
+  gap: 12px; /* Gap between buttons */
 } /* End .hero-actions */
 
-.btn { /* Base button styling */
-  display: inline-flex; /* Aligns button text */
-  align-items: center; /* Vertical centering */
-  justify-content: center; /* Horizontal centering */
-  padding: 12px 22px; /* Generous click target */
-  border-radius: 999px; /* Pill buttons matching screenshot */
-  font-size: 0.92rem; /* Button text size */
-  font-weight: 600; /* Semi-bold label */
-  cursor: pointer; /* Pointer cursor on hover */
-  border: 1px solid transparent; /* Border placeholder */
-  transition: all 0.2s ease; /* Smooth hover effect */
+.btn { /* Pill button base */
+  display: inline-flex; /* Centers text */
+  align-items: center; /* Vertical center */
+  justify-content: center; /* Horizontal center */
+  padding: 12px 22px; /* Comfortable hit target */
+  border-radius: 999px; /* Pill shape */
+  font-size: 0.92rem; /* Font size */
+  font-weight: 600; /* Semi-bold */
+  cursor: pointer; /* Pointer cursor */
+  border: 1px solid transparent; /* Border base */
+  transition: all 0.2s ease; /* Smooth hover */
 } /* End .btn */
 
-.btn-sm { /* Compact button variant */
-  padding: 7px 14px; /* Smaller padding */
-  font-size: 0.82rem; /* Smaller text */
+.btn-sm { /* Small button variant */
+  padding: 8px 16px; /* Compact padding */
+  font-size: 0.84rem; /* Smaller text */
 } /* End .btn-sm */
 
-.btn-primary { /* Solid berry CTA button */
+.btn-primary { /* Berry CTA button */
   background-color: var(--accent-berry); /* Berry fill */
-  color: #ffffff; /* White text */
+  color: #ffffff; /* White label */
 } /* End .btn-primary */
 
 .btn-primary:hover { /* Primary button hover */
@@ -271,455 +298,524 @@ button, input { /* Form controls inherit font settings */
   transform: translateY(-1px); /* Slight lift */
 } /* End .btn-primary:hover */
 
-.btn-secondary { /* Outlined/light secondary button */
+.btn-secondary { /* White secondary pill button */
   background-color: var(--bg-surface); /* White background */
   color: var(--text-primary); /* Dark text */
   border-color: var(--border-subtle); /* Soft border */
 } /* End .btn-secondary */
 
 .btn-secondary:hover { /* Secondary button hover */
-  border-color: #d5cdd8; /* Slightly darker border */
-  background-color: #faf8fa; /* Very subtle tint */
+  border-color: #d6cdd8; /* Slightly darker border */
+  background-color: #faf8fa; /* Subtle tint */
 } /* End .btn-secondary:hover */
 
-.hero-media { /* Right-side hero image wrapper */
-  width: 100%; /* Full width of grid track */
-} /* End .hero-media */
-
-.hero-img { /* Featured hero photograph */
-  width: 100%; /* Fills container */
-  aspect-ratio: 4 / 3; /* Consistent landscape photo proportions */
-  object-fit: cover; /* Crops cleanly without stretching */
+.hero-img { /* Hero featured photo */
+  width: 100%; /* Full column width */
+  aspect-ratio: 4 / 3; /* Landscape photo aspect */
+  object-fit: cover; /* Clean crop */
   border-radius: var(--radius-lg); /* Rounded corners */
   box-shadow: var(--shadow-card); /* Soft shadow */
-  background-color: var(--bg-surface); /* Fallback background while image loads */
+  background-color: var(--bg-surface); /* Fallback background */
 } /* End .hero-img */
 
-/* ==================== SECTION BLOCKS & HEADINGS ==================== */
-.section-block { /* Standard spacing for homepage sections */
-  padding: 58px 0; /* Vertical spacing between sections */
+/* ==================== SECTION HEADERS & GRIDS ==================== */
+.section-block { /* Standard vertical section padding */
+  padding: 58px 0; /* Top and bottom spacing */
 } /* End .section-block */
 
-.section-header { /* Heading block above grids */
-  margin-bottom: 24px; /* Space above cards */
+.section-tight-top { /* Reduces top gap when two sections follow each other */
+  padding-top: 10px; /* Tighter top spacing */
+} /* End .section-tight-top */
+
+.section-header { /* Heading + subtitle wrapper */
+  margin-bottom: 24px; /* Space before grid */
 } /* End .section-header */
 
-.section-header-row { /* Horizontal header with action link on right */
+.section-header-row { /* Horizontal header with right-side link */
   display: flex; /* Flex row */
-  align-items: flex-end; /* Aligns link with bottom of heading block */
-  justify-content: space-between; /* Pushes title left and link right */
-  gap: 16px; /* Spacing between left and right */
-  flex-wrap: wrap; /* Wraps on narrow screens */
+  align-items: flex-end; /* Bottom-aligned */
+  justify-content: space-between; /* Pushes link right */
+  gap: 16px; /* Gap */
+  flex-wrap: wrap; /* Wraps on mobile */
 } /* End .section-header-row */
 
-.section-title { /* Section heading (e.g., "Find your next meal") */
-  margin: 0 0 6px; /* Small gap above subtitle */
-  font-family: var(--font-serif); /* Serif heading font */
+.section-title { /* Section serif heading */
+  margin: 0 0 6px; /* Bottom margin */
+  font-family: var(--font-serif); /* Serif font */
   font-size: clamp(1.6rem, 3vw, 2.1rem); /* Responsive size */
-  line-height: 1.2; /* Crisp heading line-height */
-  letter-spacing: -0.02em; /* Editorial spacing */
+  line-height: 1.2; /* Crisp line-height */
+  letter-spacing: -0.02em; /* Editorial kerning */
 } /* End .section-title */
 
-.section-subtitle { /* Supporting line under section title */
-  margin: 0; /* Removes default margin */
-  color: var(--text-secondary); /* Muted text */
-  font-size: 0.96rem; /* Readable subtitle */
+.section-subtitle { /* Section subtitle */
+  margin: 0; /* Clean margin */
+  color: var(--text-secondary); /* Muted slate */
+  font-size: 0.96rem; /* Readable size */
 } /* End .section-subtitle */
 
-.link-btn { /* Text link styled like a button (e.g., "See everything ->") */
-  background: none; /* No background fill */
-  border: none; /* No border */
-  padding: 4px 0; /* Small vertical hit area */
-  color: var(--accent-berry); /* Berry link color */
+.link-btn { /* Berry text link ("See everything ->") */
+  color: var(--accent-berry); /* Berry text */
   font-weight: 600; /* Semi-bold */
-  font-size: 0.92rem; /* Link size */
-  cursor: pointer; /* Pointer cursor */
+  font-size: 0.92rem; /* Size */
 } /* End .link-btn */
 
-.link-btn:hover { /* Link button hover */
-  text-decoration: underline; /* Underline on hover */
+.link-btn:hover { /* Hover underline */
+  text-decoration: underline; /* Underline */
 } /* End .link-btn:hover */
 
-/* ==================== ACTIVE FILTER BANNER ==================== */
-.filter-banner { /* Bar shown when category or search filter is active */
-  background-color: var(--bg-blush-soft); /* Soft pink tint */
-  border-bottom: 1px solid var(--border-subtle); /* Bottom border */
-  padding: 14px 0; /* Compact bar height */
-} /* End .filter-banner */
-
-.filter-banner-inner { /* Flex row inside filter banner */
-  display: flex; /* Horizontal row */
-  align-items: center; /* Vertically centers text and button */
-  justify-content: space-between; /* Filter info left, reset button right */
-  gap: 12px; /* Spacing */
-  flex-wrap: wrap; /* Wraps on mobile */
-} /* End .filter-banner-inner */
-
-.filter-label { /* "Showing:" text */
-  color: var(--text-secondary); /* Muted text */
-  margin-right: 4px; /* Small spacing before filter name */
-} /* End .filter-label */
-
-.filter-count { /* "(1 recipe)" text */
-  color: var(--text-muted); /* Muted gray */
-  font-size: 0.9rem; /* Slightly smaller */
-  margin-left: 6px; /* Space after active filter name */
-} /* End .filter-count */
-
-/* ==================== CATEGORIES GRID ==================== */
-.category-grid { /* Grid of meal category cards */
+/* ==================== CATEGORIES GRID (HOME PAGE) ==================== */
+.category-grid { /* 4-column category grid */
   display: grid; /* CSS Grid */
-  grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 columns on desktop */
-  gap: 16px; /* Gap between category cards */
+  grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 equal columns */
+  gap: 16px; /* Grid gap */
 } /* End .category-grid */
 
-.category-card { /* Individual category card button */
-  text-align: left; /* Left-aligned text */
-  background-color: var(--bg-surface); /* White card */
-  border: 1px solid var(--border-subtle); /* Subtle border */
-  border-radius: var(--radius-md); /* Rounded corners */
-  padding: 20px; /* Inner card padding */
-  cursor: pointer; /* Clickable card cursor */
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover */
+.category-card { /* Category card link */
   display: flex; /* Vertical stack */
   flex-direction: column; /* Title above description */
-  gap: 6px; /* Gap between title and description */
+  gap: 6px; /* Inner gap */
+  background-color: var(--bg-surface); /* White surface */
+  border: 1px solid var(--border-subtle); /* Subtle border */
+  border-radius: var(--radius-md); /* Rounded corners */
+  padding: 20px; /* Card padding */
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover */
 } /* End .category-card */
 
-.category-card:hover { /* Hover state for category card */
-  border-color: var(--accent-berry); /* Berry border highlight */
-  transform: translateY(-2px); /* Slight upward lift */
-  box-shadow: var(--shadow-hover); /* Deeper shadow */
+.category-card:hover { /* Category card hover */
+  border-color: var(--accent-berry); /* Berry border */
+  transform: translateY(-2px); /* Slight lift */
+  box-shadow: var(--shadow-hover); /* Elevated shadow */
 } /* End .category-card:hover */
 
-.category-card.active { /* Selected category state */
-  border-color: var(--accent-berry); /* Berry border */
-  background-color: var(--bg-blush-soft); /* Soft blush background */
-} /* End .category-card.active */
-
-.category-name { /* Category title (e.g., "Breakfast") */
-  font-family: var(--font-serif); /* Serif title */
-  font-size: 1.15rem; /* Clear card heading */
+.category-name { /* Category title */
+  font-family: var(--font-serif); /* Serif heading */
+  font-size: 1.15rem; /* Size */
   font-weight: 700; /* Bold */
   color: var(--text-primary); /* Dark ink */
 } /* End .category-name */
 
-.category-desc { /* Short category description */
+.category-desc { /* Category description */
   font-size: 0.86rem; /* Compact description */
   color: var(--text-secondary); /* Muted gray */
-  line-height: 1.45; /* Tighter reading spacing */
+  line-height: 1.45; /* Clean spacing */
 } /* End .category-desc */
 
+/* ==================== DEDICATED ALL RECIPES PAGE ==================== */
+.recipes-page { /* All Recipes page container spacing */
+  padding: 44px 0 68px; /* Top and bottom spacing */
+} /* End .recipes-page */
+
+.recipes-page-header { /* Top title & subtitle block */
+  margin-bottom: 24px; /* Space before wide search input */
+} /* End .recipes-page-header */
+
+.page-main-title { /* Large page serif title */
+  margin: 0 0 8px; /* Bottom margin */
+  font-family: var(--font-serif); /* Serif heading */
+  font-size: clamp(2.1rem, 4vw, 2.8rem); /* Display size */
+  line-height: 1.15; /* Tight line height */
+  letter-spacing: -0.02em; /* Editorial kerning */
+} /* End .page-main-title */
+
+.page-main-subtitle { /* Subtitle under main page title */
+  margin: 0; /* Clean margin */
+  color: var(--text-secondary); /* Muted gray */
+  font-size: 1rem; /* Readable subtitle */
+} /* End .page-main-subtitle */
+
+.page-search-wrap { /* Wide pill search bar on All Recipes page */
+  position: relative; /* Positions magnifying glass inside */
+  max-width: 540px; /* Search bar width */
+  margin-bottom: 20px; /* Space before category filter pills */
+} /* End .page-search-wrap */
+
+.page-search-input { /* Large search input box */
+  width: 100%; /* Full wrapper width */
+  height: 44px; /* Taller comfortable input */
+  padding: 0 16px 0 40px; /* Space for left icon */
+  border: 1px solid var(--border-subtle); /* Soft border */
+  border-radius: 999px; /* Pill shape */
+  background-color: var(--bg-blush-soft); /* Subtle warm fill */
+  font-size: 0.92rem; /* Clean font size */
+  color: var(--text-primary); /* Dark text */
+  outline: none; /* Custom focus below */
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; /* Smooth focus */
+} /* End .page-search-input */
+
+.page-search-input:focus { /* Focus state */
+  background-color: var(--bg-surface); /* White background */
+  border-color: var(--accent-berry); /* Berry border */
+  box-shadow: 0 0 0 3px rgba(224, 106, 148, 0.15); /* Soft pink glow */
+} /* End .page-search-input:focus */
+
+.filter-pills-row { /* Row of category filter pills */
+  display: flex; /* Horizontal wrapping row */
+  flex-wrap: wrap; /* Wraps onto next line on smaller screens */
+  gap: 10px; /* Space between pills */
+  margin-bottom: 16px; /* Space above Difficulty row */
+} /* End .filter-pills-row */
+
+.filter-pill { /* Individual category or difficulty pill button */
+  padding: 7px 16px; /* Pill padding */
+  border-radius: 999px; /* Full pill shape */
+  border: 1px solid var(--border-subtle); /* Soft outline */
+  background-color: var(--bg-surface); /* White pill by default */
+  color: var(--text-secondary); /* Muted text */
+  font-size: 0.86rem; /* Pill font size */
+  font-weight: 500; /* Medium weight */
+  cursor: pointer; /* Pointer cursor */
+  transition: all 0.18s ease; /* Smooth hover/active transition */
+} /* End .filter-pill */
+
+.filter-pill:hover { /* Pill hover state */
+  border-color: var(--accent-berry); /* Berry border */
+  color: var(--text-primary); /* Dark text */
+} /* End .filter-pill:hover */
+
+.filter-pill.active { /* Solid pink active pill */
+  background-color: var(--accent-berry); /* Solid berry pink background */
+  border-color: var(--accent-berry); /* Matching border */
+  color: #ffffff; /* Crisp white text */
+  font-weight: 600; /* Semi-bold */
+} /* End .filter-pill.active */
+
+.difficulty-row { /* "DIFFICULTY  Any  Easy  Medium  Hard" row */
+  display: flex; /* Horizontal row */
+  align-items: center; /* Vertical alignment */
+  flex-wrap: wrap; /* Wraps on mobile */
+  gap: 10px; /* Gap between label and pills */
+  margin-bottom: 20px; /* Space above recipe count */
+} /* End .difficulty-row */
+
+.difficulty-label { /* Uppercase "DIFFICULTY" text */
+  font-size: 0.74rem; /* Small uppercase label */
+  font-weight: 700; /* Bold */
+  letter-spacing: 0.06em; /* Wide letter spacing */
+  color: var(--text-muted); /* Muted gray */
+  margin-right: 4px; /* Extra breathing room before "Any" pill */
+} /* End .difficulty-label */
+
+.difficulty-pills { /* Container for Any, Easy, Medium, Hard pills */
+  display: flex; /* Horizontal row */
+  flex-wrap: wrap; /* Wraps if needed */
+  gap: 8px; /* Gap between pills */
+} /* End .difficulty-pills */
+
+.recipes-count-text { /* "8 recipes found" line */
+  margin: 0 0 22px; /* Space before recipe grid */
+  font-size: 0.88rem; /* Compact status text */
+  color: var(--text-secondary); /* Muted slate */
+} /* End .recipes-count-text */
+
 /* ==================== RECIPE CARDS GRID ==================== */
-.recipe-grid { /* Grid of recipe cards */
+.recipe-grid { /* 3-column recipe card grid */
   display: grid; /* CSS Grid */
-  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columns on desktop */
-  gap: 24px; /* Space between recipe cards */
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 equal columns */
+  gap: 24px; /* Space between cards */
 } /* End .recipe-grid */
 
 .recipe-card { /* Individual recipe card */
   background-color: var(--bg-surface); /* White card */
   border: 1px solid var(--border-subtle); /* Subtle border */
-  border-radius: var(--radius-lg); /* Rounded card corners */
-  overflow: hidden; /* Clips image to top rounded corners */
-  box-shadow: var(--shadow-card); /* Soft shadow */
+  border-radius: var(--radius-lg); /* Rounded corners */
+  overflow: hidden; /* Clips top image corners */
+  box-shadow: var(--shadow-card); /* Gentle elevation */
   display: flex; /* Vertical flex column */
-  flex-direction: column; /* Image top, content bottom */
-  cursor: pointer; /* Clickable card */
+  flex-direction: column; /* Photo on top, body below */
+  cursor: pointer; /* Pointer cursor */
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; /* Smooth hover */
 } /* End .recipe-card */
 
-.recipe-card:hover { /* Card hover effect */
+.recipe-card:hover { /* Recipe card hover */
   transform: translateY(-3px); /* Subtle lift */
   box-shadow: var(--shadow-hover); /* Elevated shadow */
   border-color: #dfd6e1; /* Slightly richer border */
 } /* End .recipe-card:hover */
 
-.recipe-card-img-wrap { /* Wrapper for card image */
+.recipe-card-img-wrap { /* Card image wrapper */
   width: 100%; /* Full card width */
-  aspect-ratio: 16 / 10; /* Uniform card photo height */
-  overflow: hidden; /* Prevents image zoom overflow */
-  background-color: var(--bg-blush-soft); /* Soft placeholder tint */
+  aspect-ratio: 16 / 10; /* Consistent landscape image ratio */
+  overflow: hidden; /* Clips image zoom */
+  background-color: var(--bg-blush-soft); /* Soft placeholder background */
 } /* End .recipe-card-img-wrap */
 
-.recipe-card-img { /* Recipe card photograph */
+.recipe-card-img { /* Card photo */
   width: 100%; /* Fills wrapper */
   height: 100%; /* Fills wrapper */
   object-fit: cover; /* Crops cleanly */
-  transition: transform 0.3s ease; /* Smooth zoom on hover */
+  transition: transform 0.3s ease; /* Smooth zoom */
 } /* End .recipe-card-img */
 
-.recipe-card:hover .recipe-card-img { /* Slight image zoom when card is hovered */
-  transform: scale(1.03); /* Gentle zoom */
+.recipe-card:hover .recipe-card-img { /* Gentle zoom on hover */
+  transform: scale(1.03); /* 3% scale */
 } /* End .recipe-card:hover .recipe-card-img */
 
-.recipe-card-body { /* Text content area of recipe card */
-  padding: 18px 20px 20px; /* Card padding */
-  display: flex; /* Vertical flex layout */
-  flex-direction: column; /* Stacks tags, title, summary, footer */
-  flex: 1; /* Stretches card bodies evenly across a row */
+.recipe-card-body { /* Card text content area */
+  padding: 18px 20px 20px; /* Inner padding */
+  display: flex; /* Vertical flex */
+  flex-direction: column; /* Stacks tags, title, summary, meta */
+  flex: 1; /* Stretches evenly across row */
 } /* End .recipe-card-body */
 
-.tag-list { /* Container for #tag pills */
-  display: flex; /* Horizontal tag row */
+.tag-list { /* #Tag pills container */
+  display: flex; /* Horizontal row */
   flex-wrap: wrap; /* Wraps extra tags */
-  gap: 6px; /* Small space between tags */
+  gap: 6px; /* Space between pills */
   margin-bottom: 10px; /* Space below tags */
 } /* End .tag-list */
 
-.tag-pill { /* Individual tag badge (e.g., #Breakfast) */
+.tag-pill { /* Individual #tag pill */
   display: inline-block; /* Inline pill */
-  padding: 3px 9px; /* Compact pill padding */
+  padding: 3px 10px; /* Compact padding */
   border-radius: 999px; /* Pill shape */
-  background-color: var(--accent-berry-soft); /* Light pink fill */
+  background-color: var(--accent-berry-soft); /* Pale pink fill */
   color: var(--accent-berry-hover); /* Berry text */
   font-size: 0.74rem; /* Small tag font */
   font-weight: 600; /* Semi-bold */
 } /* End .tag-pill */
 
-.recipe-card-title { /* Recipe title on card */
-  margin: 0 0 8px; /* Space below title */
+.recipe-card-title { /* Card recipe title */
+  margin: 0 0 8px; /* Bottom margin */
   font-family: var(--font-serif); /* Serif heading */
-  font-size: 1.25rem; /* Card title size */
-  line-height: 1.25; /* Clean title line-height */
+  font-size: 1.24rem; /* Title size */
+  line-height: 1.25; /* Line height */
   color: var(--text-primary); /* Dark ink */
 } /* End .recipe-card-title */
 
-.recipe-card-desc { /* Short summary on card */
-  margin: 0 0 16px; /* Space above metadata footer */
-  font-size: 0.9rem; /* Readable card summary */
+.recipe-card-desc { /* Card summary */
+  margin: 0 0 16px; /* Bottom margin */
+  font-size: 0.9rem; /* Body size */
   color: var(--text-secondary); /* Muted gray */
-  line-height: 1.5; /* Comfortable line spacing */
-  flex: 1; /* Pushes metadata strip down so all card footers align */
+  line-height: 1.5; /* Line height */
+  flex: 1; /* Aligns bottom metadata strips across row */
 } /* End .recipe-card-desc */
 
-.recipe-card-meta { /* Bottom row with Prep, Cook, Difficulty */
-  display: flex; /* Horizontal metadata strip */
-  align-items: center; /* Vertically centers items */
-  justify-content: space-between; /* Even spacing across card width */
-  gap: 8px; /* Gap between items */
-  padding-top: 12px; /* Top padding above divider */
-  border-top: 1px solid var(--border-subtle); /* Subtle top border */
+.recipe-card-meta { /* Bottom row: Prep, Cook, Difficulty */
+  display: flex; /* Horizontal row */
+  align-items: center; /* Vertical center */
+  justify-content: space-between; /* Spreads items evenly */
+  gap: 8px; /* Gap */
+  padding-top: 12px; /* Space above divider */
+  border-top: 1px solid var(--border-subtle); /* Thin top line */
   font-size: 0.8rem; /* Compact metadata size */
   color: var(--text-muted); /* Muted gray */
 } /* End .recipe-card-meta */
 
-.empty-state { /* Shown when search or filter finds 0 recipes */
-  grid-column: 1 / -1; /* Spans across all columns */
+.empty-state { /* Shown when search/filter finds 0 recipes */
+  grid-column: 1 / -1; /* Spans entire grid width */
   text-align: center; /* Centered message */
-  padding: 44px 20px; /* Breathing room */
+  padding: 48px 20px; /* Generous padding */
   background-color: var(--bg-surface); /* White card */
-  border: 1px solid var(--border-subtle); /* Border */
+  border: 1px solid var(--border-subtle); /* Soft border */
   border-radius: var(--radius-lg); /* Rounded corners */
 } /* End .empty-state */
 
-/* ==================== ABOUT US SECTION ==================== */
-.about-section { /* Distinct soft pink band for About Us */
-  background-color: var(--bg-blush-soft); /* Soft blush background */
-  border-top: 1px solid var(--border-subtle); /* Top divider */
-  border-bottom: 1px solid var(--border-subtle); /* Bottom divider */
-} /* End .about-section */
+/* ==================== DEDICATED ABOUT US PAGE ==================== */
+.about-page { /* About Us page vertical spacing */
+  padding: 36px 0 72px; /* Top and bottom spacing */
+} /* End .about-page */
 
-.about-container { /* Slightly narrower container for stacked cards */
-  max-width: 860px; /* Keeps stacked bio cards readable and focused */
+.about-container { /* Focused readable column for stacked bio cards */
+  max-width: 860px; /* Keeps text measure comfortable */
 } /* End .about-container */
+
+.about-page-header { /* Header block on About Us page */
+  margin-bottom: 30px; /* Space above stacked profile cards */
+} /* End .about-page-header */
 
 .about-stack { /* Vertical stack of Gina, Mom, and Martin */
   display: flex; /* Flex column */
   flex-direction: column; /* Stacked one below another */
-  gap: 20px; /* Gap between each person's card */
+  gap: 22px; /* Spacing between each person's card */
 } /* End .about-stack */
 
-.about-card { /* Single person bio card */
-  background-color: var(--bg-surface); /* White card surface */
+.about-card { /* Individual bio card */
+  background-color: var(--bg-surface); /* White surface */
   border: 1px solid var(--border-subtle); /* Subtle border */
   border-radius: var(--radius-lg); /* Rounded corners */
-  padding: 24px; /* Comfortable internal padding */
-  box-shadow: var(--shadow-card); /* Gentle elevation */
-  display: grid; /* Photo on left, bio + placeholder recipe on right */
-  grid-template-columns: 150px 1fr; /* Fixed avatar/photo width + flexible text column */
-  gap: 22px; /* Space between photo and text */
+  padding: 26px; /* Card padding */
+  box-shadow: var(--shadow-card); /* Gentle shadow */
+  display: grid; /* Photo left, bio + placeholder recipe right */
+  grid-template-columns: 160px 1fr; /* Fixed portrait width + flexible text column */
+  gap: 24px; /* Gap between photo and text */
   align-items: start; /* Aligns top edges */
 } /* End .about-card */
 
-.about-photo { /* Person portrait / image */
-  width: 150px; /* Matches grid column */
-  height: 150px; /* Square portrait box */
+.about-photo { /* Person portrait image */
+  width: 160px; /* Square width */
+  height: 160px; /* Square height */
   border-radius: var(--radius-md); /* Rounded corners */
-  object-fit: cover; /* Crops cleanly */
+  object-fit: cover; /* Clean crop */
   background-color: var(--bg-blush); /* Fallback tint */
 } /* End .about-photo */
 
-.about-role-badge { /* Role label like "The Owner", "The Muse", "The IT Guy" */
-  display: inline-block; /* Pill badge */
-  font-size: 0.76rem; /* Small badge text */
+.about-role-badge { /* Role badge ("The Owner", "The Muse", "The IT Guy") */
+  display: inline-block; /* Inline pill */
+  font-size: 0.75rem; /* Small badge font */
   font-weight: 700; /* Bold */
-  text-transform: uppercase; /* All caps role label */
-  letter-spacing: 0.05em; /* Wide tracking for small caps */
+  text-transform: uppercase; /* Uppercase label */
+  letter-spacing: 0.05em; /* Wide tracking */
   color: var(--accent-berry-hover); /* Berry text */
-  background-color: var(--accent-berry-soft); /* Soft pink pill */
-  padding: 3px 10px; /* Pill padding */
+  background-color: var(--accent-berry-soft); /* Pale pink fill */
+  padding: 4px 11px; /* Pill padding */
   border-radius: 999px; /* Pill shape */
   margin-bottom: 8px; /* Space below badge */
 } /* End .about-role-badge */
 
-.about-name { /* Person heading (e.g., "About Me — Gina") */
-  margin: 0 0 8px; /* Space below name */
+.about-name { /* Person heading */
+  margin: 0 0 8px; /* Space below heading */
   font-family: var(--font-serif); /* Serif heading */
-  font-size: 1.45rem; /* Clear heading size */
-  line-height: 1.2; /* Crisp line height */
+  font-size: 1.5rem; /* Heading size */
+  line-height: 1.2; /* Line height */
 } /* End .about-name */
 
-.about-bio { /* Bio paragraph */
+.about-bio { /* Bio text */
   margin: 0 0 14px; /* Space above recipe link */
-  color: var(--text-secondary); /* Muted gray */
-  font-size: 0.95rem; /* Readable bio text */
+  color: var(--text-secondary); /* Muted slate */
+  font-size: 0.96rem; /* Readable bio size */
 } /* End .about-bio */
 
-.about-recipe-link { /* Link to that person's placeholder recipe */
+.about-recipe-link { /* Link to that person's placeholder recipe page */
   display: inline-flex; /* Aligns text and arrow */
-  align-items: center; /* Vertical alignment */
-  gap: 6px; /* Space before arrow */
+  align-items: center; /* Vertical center */
+  gap: 6px; /* Gap */
   font-size: 0.9rem; /* Link size */
   font-weight: 600; /* Semi-bold */
-  color: var(--accent-berry); /* Berry color */
-  background: none; /* No button background */
-  border: none; /* No border */
-  padding: 0; /* Flush left alignment */
-  cursor: pointer; /* Pointer cursor */
+  color: var(--accent-berry); /* Berry text */
 } /* End .about-recipe-link */
 
-.about-recipe-link:hover { /* Hover state on recipe link */
-  text-decoration: underline; /* Underline on hover */
+.about-recipe-link:hover { /* Underline on hover */
+  text-decoration: underline; /* Underline */
 } /* End .about-recipe-link:hover */
 
-/* ==================== SINGLE RECIPE DETAIL VIEW ==================== */
+/* ==================== DEDICATED SINGLE RECIPE PAGE ==================== */
 .recipe-detail-view { /* Recipe detail page wrapper */
-  padding: 34px 0 64px; /* Top and bottom spacing */
+  padding: 34px 0 68px; /* Top and bottom spacing */
 } /* End .recipe-detail-view */
 
-.breadcrumb { /* Top navigation trail on recipe page */
+.breadcrumb { /* Top navigation trail */
   display: flex; /* Horizontal trail */
-  align-items: center; /* Vertical centering */
-  gap: 8px; /* Gap between breadcrumb items */
-  margin-bottom: 24px; /* Space above recipe header */
-  font-size: 0.9rem; /* Readable trail size */
+  align-items: center; /* Vertical center */
+  gap: 8px; /* Spacing */
+  margin-bottom: 24px; /* Space below breadcrumb */
+  font-size: 0.9rem; /* Trail text size */
   color: var(--text-secondary); /* Muted color */
 } /* End .breadcrumb */
 
-.breadcrumb-link { /* "<- Back to all recipes" button */
-  background: none; /* Transparent background */
-  border: none; /* No border */
-  padding: 0; /* No extra padding */
-  color: var(--accent-berry); /* Berry link color */
+.breadcrumb-link { /* Back link */
+  color: var(--accent-berry); /* Berry link */
   font-weight: 600; /* Semi-bold */
-  cursor: pointer; /* Pointer cursor */
 } /* End .breadcrumb-link */
 
-.breadcrumb-link:hover { /* Hover on back link */
+.breadcrumb-link:hover { /* Hover underline */
   text-decoration: underline; /* Underline */
 } /* End .breadcrumb-link:hover */
 
-.breadcrumb-current { /* Current recipe name in breadcrumb */
-  font-weight: 500; /* Medium weight */
+.breadcrumb-current { /* Current page title */
+  font-weight: 500; /* Medium */
   color: var(--text-primary); /* Dark ink */
 } /* End .breadcrumb-current */
 
-.detail-hero { /* Two-column recipe header area */
+.detail-hero { /* Two-column recipe header */
   display: grid; /* CSS Grid */
-  grid-template-columns: 1fr 1.05fr; /* Photo left, title & stats right */
-  gap: 40px; /* Space between columns */
-  align-items: center; /* Vertically aligns image and details */
-  margin-bottom: 44px; /* Space above ingredients & method */
+  grid-template-columns: 1fr 1.05fr; /* Image left, summary & stats right */
+  gap: 40px; /* Gap */
+  align-items: center; /* Vertical centering */
+  margin-bottom: 44px; /* Space above Ingredients + Method */
 } /* End .detail-hero */
 
-.detail-img { /* Full recipe image */
+.detail-img { /* Full recipe photo */
   width: 100%; /* Full column width */
-  aspect-ratio: 4 / 3; /* Consistent photo frame */
+  aspect-ratio: 4 / 3; /* Landscape photo aspect */
   object-fit: cover; /* Clean crop */
   border-radius: var(--radius-lg); /* Rounded corners */
   box-shadow: var(--shadow-card); /* Soft shadow */
 } /* End .detail-img */
 
-.detail-title { /* Recipe title on detail page */
-  margin: 0 0 12px; /* Space below title */
+.detail-title { /* Recipe main title */
+  margin: 0 0 12px; /* Bottom margin */
   font-family: var(--font-serif); /* Serif heading */
-  font-size: clamp(2rem, 4vw, 2.85rem); /* Large recipe headline */
-  line-height: 1.15; /* Crisp display line-height */
+  font-size: clamp(2rem, 4vw, 2.85rem); /* Large title */
+  line-height: 1.15; /* Line height */
 } /* End .detail-title */
 
-.detail-desc { /* Recipe summary on detail page */
-  margin: 0 0 22px; /* Space before metadata boxes */
-  color: var(--text-secondary); /* Muted gray */
-  font-size: 1rem; /* Readable summary */
+.detail-desc { /* Recipe summary */
+  margin: 0 0 22px; /* Bottom margin */
+  color: var(--text-secondary); /* Muted slate */
+  font-size: 1rem; /* Readable text */
 } /* End .detail-desc */
 
-.detail-category-pill { /* Category pill badge */
+.detail-category-pill { /* Category badge link */
   display: inline-block; /* Pill badge */
-  padding: 5px 12px; /* Badge padding */
+  padding: 6px 14px; /* Padding */
   border-radius: 999px; /* Pill shape */
-  background-color: var(--bg-blush); /* Blush fill */
-  color: var(--text-primary); /* Dark ink */
-  font-size: 0.82rem; /* Badge size */
+  background-color: var(--bg-blush); /* Soft blush background */
+  color: var(--text-primary); /* Dark text */
+  font-size: 0.84rem; /* Badge size */
   font-weight: 600; /* Semi-bold */
+  transition: background-color 0.18s ease; /* Smooth hover */
 } /* End .detail-category-pill */
+
+.detail-category-pill:hover { /* Hover state */
+  background-color: var(--accent-berry-soft); /* Slightly richer pink */
+} /* End .detail-category-pill:hover */
 
 .detail-body-grid { /* Two-column Ingredients + Method layout */
   display: grid; /* CSS Grid */
-  grid-template-columns: 0.95fr 1.25fr; /* Ingredients slightly narrower than Method */
-  gap: 28px; /* Space between columns */
-  align-items: start; /* Prevents cards from stretching weirdly */
-  margin-bottom: 56px; /* Space above "You might also like" */
+  grid-template-columns: 0.95fr 1.25fr; /* Ingredients left, Method right */
+  gap: 28px; /* Gap */
+  align-items: start; /* Aligns top edges */
+  margin-bottom: 56px; /* Space above related recipes */
 } /* End .detail-body-grid */
 
-.detail-card { /* White card container for Ingredients or Method */
-  background-color: var(--bg-surface); /* White surface */
-  border: 1px solid var(--border-subtle); /* Subtle border */
+.detail-card { /* White rounded card */
+  background-color: var(--bg-surface); /* White background */
+  border: 1px solid var(--border-subtle); /* Soft border */
   border-radius: var(--radius-lg); /* Rounded corners */
-  padding: 26px; /* Inner card padding */
-  box-shadow: var(--shadow-card); /* Gentle shadow */
+  padding: 26px; /* Card padding */
+  box-shadow: var(--shadow-card); /* Soft shadow */
 } /* End .detail-card */
 
 .detail-card-title { /* Card title ("Ingredients" or "Method") */
-  margin: 0 0 4px; /* Small gap below heading */
+  margin: 0 0 4px; /* Bottom margin */
   font-family: var(--font-serif); /* Serif heading */
-  font-size: 1.55rem; /* Card heading size */
+  font-size: 1.55rem; /* Size */
 } /* End .detail-card-title */
 
-.detail-card-note { /* Helper text under Ingredients title */
-  margin: 0; /* No extra margin */
-  font-size: 0.85rem; /* Smaller helper text */
+.detail-card-note { /* Helper caption under Ingredients */
+  margin: 0; /* Clean margin */
+  font-size: 0.85rem; /* Small text */
   color: var(--text-muted); /* Muted gray */
 } /* End .detail-card-note */
 
-.ingredients-header { /* Top bar inside Ingredients card */
+.ingredients-header { /* Ingredients card header row */
   display: flex; /* Title left, stepper right */
-  align-items: center; /* Vertical alignment */
-  justify-content: space-between; /* Pushes stepper to right edge */
+  align-items: center; /* Vertical center */
+  justify-content: space-between; /* Spreads left & right */
   gap: 12px; /* Gap */
-  margin-bottom: 18px; /* Space before checklist */
+  margin-bottom: 18px; /* Space above list */
   padding-bottom: 14px; /* Bottom padding */
-  border-bottom: 1px solid var(--border-subtle); /* Divider line */
+  border-bottom: 1px solid var(--border-subtle); /* Divider */
 } /* End .ingredients-header */
 
 .serving-stepper { /* - / 4 / + serving adjuster */
-  display: inline-flex; /* Compact inline group */
-  align-items: center; /* Vertical centering */
-  gap: 8px; /* Space around count */
-  background-color: var(--bg-blush-soft); /* Soft pink pill track */
-  border: 1px solid var(--border-subtle); /* Subtle border */
+  display: inline-flex; /* Inline group */
+  align-items: center; /* Vertical center */
+  gap: 8px; /* Gap */
+  background-color: var(--bg-blush-soft); /* Soft blush track */
+  border: 1px solid var(--border-subtle); /* Soft border */
   border-radius: 999px; /* Pill shape */
-  padding: 4px 8px; /* Compact padding */
+  padding: 4px 8px; /* Padding */
 } /* End .serving-stepper */
 
 .stepper-btn { /* Minus and plus buttons */
-  width: 26px; /* Square-ish button */
-  height: 26px; /* Button height */
-  border-radius: 50%; /* Circular button */
+  width: 26px; /* Width */
+  height: 26px; /* Height */
+  border-radius: 50%; /* Circle */
   border: 1px solid var(--border-subtle); /* Subtle border */
   background-color: var(--bg-surface); /* White button */
-  color: var(--text-primary); /* Dark icon */
-  font-weight: 700; /* Bold symbol */
+  color: var(--text-primary); /* Dark symbol */
+  font-weight: 700; /* Bold */
   cursor: pointer; /* Pointer cursor */
   display: inline-flex; /* Centers symbol */
   align-items: center; /* Vertical center */
@@ -732,29 +828,29 @@ button, input { /* Form controls inherit font settings */
 } /* End .stepper-btn:hover */
 
 .stepper-count { /* Serving number readout */
-  min-width: 22px; /* Prevents jitter when number changes */
+  min-width: 22px; /* Fixed width to prevent jitter */
   text-align: center; /* Centered number */
-  font-weight: 700; /* Bold count */
-  font-size: 0.9rem; /* Count font size */
+  font-weight: 700; /* Bold */
+  font-size: 0.9rem; /* Size */
 } /* End .stepper-count */
 
-.ingredients-list { /* Unordered checklist of ingredients */
-  list-style: none; /* Removes default bullet points */
-  margin: 0; /* Removes default margin */
-  padding: 0; /* Removes default padding */
-  display: flex; /* Vertical list */
-  flex-direction: column; /* One ingredient per row */
-  gap: 10px; /* Spacing between ingredients */
+.ingredients-list { /* Unordered checklist */
+  list-style: none; /* No bullets */
+  margin: 0; /* Clean margin */
+  padding: 0; /* Clean padding */
+  display: flex; /* Vertical stack */
+  flex-direction: column; /* One per row */
+  gap: 10px; /* Row gap */
 } /* End .ingredients-list */
 
 .ingredient-item { /* Single ingredient row */
-  display: flex; /* Checkbox + label side by side */
-  align-items: flex-start; /* Aligns checkbox with first line of text */
-  gap: 10px; /* Gap between checkbox and ingredient text */
-  padding: 8px 10px; /* Subtle row padding */
-  border-radius: var(--radius-sm); /* Slightly rounded row */
-  cursor: pointer; /* Clicking text toggles checkbox */
-  transition: background-color 0.15s ease; /* Smooth row hover */
+  display: flex; /* Checkbox + text */
+  align-items: flex-start; /* Top alignment */
+  gap: 10px; /* Gap */
+  padding: 8px 10px; /* Row padding */
+  border-radius: var(--radius-sm); /* Rounded row */
+  cursor: pointer; /* Pointer cursor */
+  transition: background-color 0.15s ease; /* Smooth hover */
 } /* End .ingredient-item */
 
 .ingredient-item:hover { /* Row hover */
@@ -762,157 +858,265 @@ button, input { /* Form controls inherit font settings */
 } /* End .ingredient-item:hover */
 
 .ingredient-checkbox { /* Checkbox input */
-  margin-top: 4px; /* Aligns nicely with text cap-height */
-  accent-color: var(--accent-berry); /* Berry-colored checkmark */
+  margin-top: 4px; /* Aligns with text line */
+  accent-color: var(--accent-berry); /* Berry checkmark */
   cursor: pointer; /* Pointer cursor */
 } /* End .ingredient-checkbox */
 
-.ingredient-text.checked { /* Checked-off ingredient styling */
-  text-decoration: line-through; /* Strikes through checked ingredients */
-  color: var(--text-muted); /* Fades checked item slightly */
+.ingredient-text.checked { /* Checked ingredient styling */
+  text-decoration: line-through; /* Strike-through */
+  color: var(--text-muted); /* Faded text */
 } /* End .ingredient-text.checked */
 
-.method-list { /* Ordered list of cooking steps */
-  list-style: none; /* Removes default numbers; custom badges used instead */
-  margin: 18px 0 0; /* Space below Method heading */
-  padding: 0; /* Removes default padding */
-  display: flex; /* Vertical stack of steps */
+.method-list { /* Ordered method steps */
+  list-style: none; /* Custom step badges used instead */
+  margin: 18px 0 0; /* Top margin */
+  padding: 0; /* Clean padding */
+  display: flex; /* Vertical stack */
   flex-direction: column; /* Step by step */
-  gap: 14px; /* Space between steps */
+  gap: 14px; /* Gap */
 } /* End .method-list */
 
-.method-step { /* Individual cooking step card */
-  display: flex; /* Number badge left, instruction right */
-  align-items: flex-start; /* Top alignment */
-  gap: 14px; /* Gap between badge and step text */
-  padding: 14px 16px; /* Step card padding */
-  border-radius: var(--radius-md); /* Rounded step box */
-  background-color: var(--bg-blush-soft); /* Soft tinted step card matching screenshot */
+.method-step { /* Step box */
+  display: flex; /* Badge left, text right */
+  align-items: flex-start; /* Top align */
+  gap: 14px; /* Gap */
+  padding: 14px 16px; /* Padding */
+  border-radius: var(--radius-md); /* Rounded corners */
+  background-color: var(--bg-blush-soft); /* Soft blush tint */
   border: 1px solid var(--border-subtle); /* Subtle border */
 } /* End .method-step */
 
-.step-badge { /* Circled step number */
-  width: 28px; /* Badge width */
-  height: 28px; /* Badge height */
-  border-radius: 50%; /* Circle shape */
+.step-badge { /* Circular step number */
+  width: 28px; /* Width */
+  height: 28px; /* Height */
+  border-radius: 50%; /* Circle */
   background-color: var(--accent-berry); /* Berry circle */
-  color: #ffffff; /* White step number */
-  font-size: 0.84rem; /* Number size */
-  font-weight: 700; /* Bold number */
+  color: #ffffff; /* White number */
+  font-size: 0.84rem; /* Size */
+  font-weight: 700; /* Bold */
   display: inline-flex; /* Centers number */
   align-items: center; /* Vertical center */
   justify-content: center; /* Horizontal center */
-  flex-shrink: 0; /* Prevents circle from squishing on long steps */
-  margin-top: 2px; /* Slight alignment adjustment */
+  flex-shrink: 0; /* Fixed circle width */
+  margin-top: 2px; /* Optical alignment */
 } /* End .step-badge */
 
-.step-text { /* Cooking instruction text */
-  margin: 0; /* Removes default paragraph margin */
+.step-text { /* Step instruction paragraph */
+  margin: 0; /* Clean margin */
   color: var(--text-primary); /* Dark ink */
-  font-size: 0.95rem; /* Readable step text */
+  font-size: 0.95rem; /* Size */
 } /* End .step-text */
 
 .related-title { /* Heading above related recipes */
-  margin-bottom: 20px; /* Space before related cards */
+  margin-bottom: 20px; /* Bottom margin */
 } /* End .related-title */
 
-/* ==================== FOOTER ==================== */
-.site-footer { /* Page footer */
-  background-color: var(--bg-surface); /* Clean white footer */
-  border-top: 1px solid var(--border-subtle); /* Top border */
-  padding: 48px 0 28px; /* Top and bottom spacing */
+/* ==================== DEDICATED LEGAL & POLICIES PAGE ==================== */
+.legal-page { /* Spacing for policy page */
+  padding: 36px 0 72px; /* Top and bottom spacing */
+} /* End .legal-page */
+
+.legal-tabs { /* Policy switcher pills row */
+  margin-bottom: 20px; /* Space before policy card */
+} /* End .legal-tabs */
+
+.legal-card { /* Policy reading card */
+  padding: 32px; /* Generous reading padding */
+} /* End .legal-card */
+
+.legal-updated { /* Last updated caption */
+  margin: 0 0 22px; /* Space before first policy section */
+  font-size: 0.86rem; /* Smaller caption text */
+  color: var(--text-muted); /* Muted gray */
+} /* End .legal-updated */
+
+.legal-sections { /* Vertical stack of policy subheadings & paragraphs */
+  display: flex; /* Flex column */
+  flex-direction: column; /* Stacked paragraphs */
+  gap: 18px; /* Gap between sections */
+} /* End .legal-sections */
+
+.legal-section-heading { /* Policy subheading */
+  margin: 0 0 6px; /* Small gap above paragraph */
+  font-family: var(--font-serif); /* Serif subheading */
+  font-size: 1.2rem; /* Subheading size */
+  color: var(--text-primary); /* Dark ink */
+} /* End .legal-section-heading */
+
+.legal-section-text { /* Policy paragraph */
+  margin: 0; /* Clean margin */
+  color: var(--text-secondary); /* Muted slate */
+  font-size: 0.95rem; /* Readable policy text */
+} /* End .legal-section-text */
+
+/* ==================== SOFT BLUSH FOOTER & SOCIAL BUTTONS ==================== */
+.site-footer { /* Soft pink-tinted footer */
+  background-color: var(--bg-blush); /* Soft blush background */
+  border-top: 1px solid var(--border-subtle); /* Subtle top hairline */
+  padding: 52px 0 32px; /* Top and bottom spacing */
 } /* End .site-footer */
 
-.footer-grid { /* Four-column footer grid */
+.footer-grid { /* 3-column footer grid */
   display: grid; /* CSS Grid */
-  grid-template-columns: 1.5fr 1fr 1fr 1fr; /* Wider brand column + 3 link columns */
-  gap: 32px; /* Gap between columns */
-  padding-bottom: 32px; /* Space above copyright line */
-  border-bottom: 1px solid var(--border-subtle); /* Divider above bottom strip */
+  grid-template-columns: 1.45fr 0.9fr 1.5fr; /* Brand + Social | Browse | Categories (2 sub-columns) */
+  gap: 36px; /* Gap between columns */
+  padding-bottom: 34px; /* Space above divider */
+  border-bottom: 1px solid var(--border-subtle); /* Divider line */
 } /* End .footer-grid */
 
 .footer-tagline { /* Tagline under footer logo */
-  margin: 12px 0 0; /* Space below logo */
-  color: var(--text-secondary); /* Muted gray */
-  font-size: 0.9rem; /* Compact tagline */
-  max-width: 34ch; /* Limits line width */
+  margin: 14px 0 0; /* Top margin */
+  color: var(--text-secondary); /* Muted slate color */
+  font-size: 0.92rem; /* Readable tagline size */
+  max-width: 34ch; /* Wraps cleanly onto 2 lines */
+  line-height: 1.55; /* Comfortable line spacing */
 } /* End .footer-tagline */
 
-.footer-heading { /* Column heading in footer */
-  margin: 0 0 12px; /* Space below heading */
-  font-size: 0.9rem; /* Clean heading size */
+.social-row { /* Circular social icons row matching Screenshot 084602 */
+  display: flex; /* Horizontal icon row */
+  align-items: center; /* Vertical center */
+  flex-wrap: wrap; /* Wraps if needed */
+  gap: 10px; /* Spacing between circular social buttons */
+  margin-top: 18px; /* Space below tagline */
+} /* End .social-row */
+
+.social-btn { /* Circular outlined social icon button */
+  width: 38px; /* Circle width */
+  height: 38px; /* Circle height */
+  border-radius: 50%; /* Perfect circle */
+  background-color: var(--bg-surface); /* White circle interior */
+  border: 1.5px solid var(--social-color, var(--border-pink)); /* Brand-tinted ring matching screenshot */
+  color: var(--social-color, var(--accent-berry)); /* Brand-tinted icon color */
+  display: inline-flex; /* Centers icon */
+  align-items: center; /* Vertical center */
+  justify-content: center; /* Horizontal center */
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease; /* Smooth hover */
+} /* End .social-btn */
+
+.social-btn svg { /* Social icon SVG size */
+  width: 17px; /* Icon width */
+  height: 17px; /* Icon height */
+} /* End .social-btn svg */
+
+.social-btn:hover { /* Hover state fills circle with brand color */
+  background-color: var(--social-color, var(--accent-berry)); /* Brand fill on hover */
+  color: #ffffff; /* Crisp white icon on hover */
+  transform: translateY(-2px); /* Slight lift */
+  box-shadow: 0 6px 14px rgba(31, 27, 36, 0.08); /* Subtle shadow */
+} /* End .social-btn:hover */
+
+.footer-heading { /* Serif headings ("Browse" and "Categories") */
+  margin: 0 0 14px; /* Space below heading */
+  font-family: var(--font-serif); /* Serif heading font */
+  font-size: 1.02rem; /* Heading size */
   font-weight: 700; /* Bold */
   color: var(--text-primary); /* Dark ink */
 } /* End .footer-heading */
 
-.footer-links { /* List of footer links */
+.footer-categories-split { /* Two side-by-side category lists under single "Categories" heading */
+  display: grid; /* Two equal columns */
+  grid-template-columns: repeat(2, minmax(0, 1fr)); /* Left list + Right list */
+  gap: 24px; /* Gap between left and right category lists */
+} /* End .footer-categories-split */
+
+.footer-links { /* Footer vertical link list */
   list-style: none; /* Removes bullets */
-  margin: 0; /* Removes margin */
-  padding: 0; /* Removes padding */
-  display: flex; /* Vertical list */
-  flex-direction: column; /* Stacked links */
-  gap: 8px; /* Space between links */
-  font-size: 0.88rem; /* Link text size */
-  color: var(--text-secondary); /* Muted link color */
+  margin: 0; /* Clean margin */
+  padding: 0; /* Clean padding */
+  display: flex; /* Vertical stack */
+  flex-direction: column; /* Stacked items */
+  gap: 10px; /* Vertical spacing */
+  font-size: 0.9rem; /* Link text size */
+  color: var(--text-secondary); /* Muted slate text */
 } /* End .footer-links */
 
 .footer-links a:hover { /* Footer link hover */
-  color: var(--accent-berry); /* Berry hover color */
+  color: var(--accent-berry-hover); /* Berry hover color */
   text-decoration: underline; /* Underline */
 } /* End .footer-links a:hover */
 
-.footer-bottom { /* Bottom copyright bar */
-  padding-top: 20px; /* Space below divider */
-  font-size: 0.84rem; /* Small copyright text */
+.footer-bottom { /* Bottom copyright & policy links row */
+  padding-top: 20px; /* Top padding */
+  font-size: 0.84rem; /* Small text */
   color: var(--text-muted); /* Muted gray */
+  display: flex; /* Flex layout */
+  align-items: center; /* Vertical center */
+  justify-content: space-between; /* Copyright left, policy links right */
+  gap: 14px; /* Gap */
+  flex-wrap: wrap; /* Wraps neatly on mobile */
 } /* End .footer-bottom */
 
 .footer-bottom p { /* Copyright paragraph */
-  margin: 0; /* Clean spacing */
+  margin: 0; /* Clean margin */
 } /* End .footer-bottom p */
 
+.footer-legal-links { /* Disclosure, Privacy, and Cookie policy links container */
+  display: flex; /* Horizontal row */
+  align-items: center; /* Vertical center */
+  flex-wrap: wrap; /* Wraps on small screens */
+  gap: 8px; /* Spacing */
+} /* End .footer-legal-links */
+
+.footer-legal-link:hover { /* Policy link hover */
+  color: var(--accent-berry-hover); /* Berry hover */
+  text-decoration: underline; /* Underline */
+} /* End .footer-legal-link:hover */
+
+.footer-dot { /* Dot separator between policy links */
+  color: var(--text-muted); /* Muted dot */
+} /* End .footer-dot */
+
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
-@media (max-width: 980px) { /* Tablet & smaller laptop adjustments */
+@media (max-width: 1180px) { /* Medium desktop / tablet adjustments */
+  .nav-inner { /* Allow navbar links to wrap neatly when viewport narrows */
+    flex-wrap: wrap; /* Wraps links onto second row if needed */
+    padding-top: 10px; /* Top padding */
+    padding-bottom: 10px; /* Bottom padding */
+  } /* End .nav-inner wrap */
+
+  .main-nav { /* Full-width nav bar row beneath logo & search */
+    order: 3; /* Places nav links below top row */
+    width: 100%; /* Full width */
+    padding-top: 4px; /* Slight top spacing */
+  } /* End .main-nav */
+} /* End 1180px breakpoint */
+
+@media (max-width: 960px) { /* Tablet adjustments */
   .hero-grid, .detail-hero, .detail-body-grid { /* Stack two-column blocks */
-    grid-template-columns: 1fr; /* Single column on smaller screens */
-    gap: 28px; /* Adjusted gap */
-  } /* End stacked grid rule */
+    grid-template-columns: 1fr; /* Single column */
+    gap: 28px; /* Gap */
+  } /* End stacked blocks */
 
-  .category-grid { /* 2 columns on tablet instead of 4 */
-    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Two equal columns */
-  } /* End category tablet grid */
+  .category-grid, .recipe-grid { /* 2 columns on tablet */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Two columns */
+  } /* End 2-col grids */
 
-  .recipe-grid { /* 2 columns on tablet instead of 3 */
-    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Two equal columns */
-  } /* End recipe tablet grid */
+  .footer-grid { /* Stack footer columns cleanly on tablet */
+    grid-template-columns: 1fr 1fr; /* Two columns */
+  } /* End tablet footer */
+} /* End 960px breakpoint */
 
-  .footer-grid { /* 2 columns on tablet */
-    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Two footer columns */
-  } /* End footer tablet grid */
-} /* End 980px breakpoint */
-
-@media (max-width: 680px) { /* Mobile phone adjustments */
-  .nav-inner { /* Allow header items to wrap cleanly on mobile */
-    flex-wrap: wrap; /* Wraps search onto its own row if needed */
-    padding-top: 12px; /* Top padding */
-    padding-bottom: 12px; /* Bottom padding */
-  } /* End mobile nav-inner */
-
-  .nav-search { /* Full-width search input on mobile */
-    width: 100%; /* Spans full width */
-    order: 3; /* Places search input below brand and links */
-  } /* End mobile .nav-search */
+@media (max-width: 660px) { /* Mobile adjustments */
+  .nav-search { /* Full-width search bar on phones */
+    width: 100%; /* Full width */
+    order: 2; /* Below logo */
+  } /* End mobile search */
 
   .category-grid, .recipe-grid, .footer-grid { /* Single column on mobile */
-    grid-template-columns: 1fr; /* One column stack */
-  } /* End mobile 1-column grids */
+    grid-template-columns: 1fr; /* One column */
+  } /* End mobile 1-col grids */
 
-  .about-card { /* Stack avatar above text on small phones */
+  .about-card { /* Stack portrait above text on small phones */
     grid-template-columns: 1fr; /* Single column */
-  } /* End mobile .about-card */
+  } /* End mobile about card */
 
-  .about-photo { /* Full-width or centered square photo on mobile */
+  .about-photo { /* Full-width portrait on phones */
     width: 100%; /* Full width */
-    height: 220px; /* Clean mobile photo height */
-  } /* End mobile .about-photo */
-} /* End 680px breakpoint */
+    height: 220px; /* Clean height */
+  } /* End mobile about photo */
+
+  .legal-card { /* Slightly tighter padding on phones */
+    padding: 22px; /* Mobile card padding */
+  } /* End mobile legal card */
+} /* End 660px breakpoint */
