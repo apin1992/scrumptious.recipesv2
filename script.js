@@ -23,7 +23,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "12 min", // Cook time
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 4, // Default serving count for ingredient scaling
-    image: "assets/miso-butter-salmon.jpg", // Image inside /assets folder
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Caramelised miso glaze on a blushing salmon fillet, ready in fifteen minutes. Weeknight-fast, restaurant-good, and easy to follow.", // Summary
     ingredients: [ // Scalable ingredient list
       { amount: 4, unit: "", item: "salmon fillets (placeholder)" }, // Ingredient 1
@@ -46,7 +46,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "25 min", // Cook time
     difficulty: "Medium", // Difficulty
     baseServings: 4, // Servings
-    image: "assets/shakshuka-feta.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Eggs poached in a spiced tomato-pepper sauce, topped with creamy feta and fresh herbs (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 4, unit: "", item: "large eggs (placeholder)" }, // Ingredient 1
@@ -69,7 +69,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "0 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 4, // Servings
-    image: "assets/green-goddess-salad.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Crisp greens, cucumber, and fresh herbs tossed in a bright, creamy dressing for easy lunches (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 4, unit: "cups", item: "chopped greens and cabbage (placeholder)" }, // Ingredient 1
@@ -82,7 +82,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
       "Placeholder step 2: Toss base ingredients together in a large mixing bowl.", // Step 2
       "Placeholder step 3: Drizzle with dressing right before serving so everything stays crunchy." // Step 3
     ] // Ends steps
-  }, // Ends Recipe 4
+  }, // Ends Recipe 3
   { // Recipe 4: Seasonal
     id: "roasted-tomato-basil-soup", // Unique URL slug
     title: "Roasted Tomato & Basil Soup", // Title
@@ -92,7 +92,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "45 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 4, // Servings
-    image: "assets/roasted-tomato-soup.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Slow-roasted tomatoes blended smooth with sweet basil for cozy weather days (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 8, unit: "", item: "roma tomatoes, halved (placeholder)" }, // Ingredient 1
@@ -115,7 +115,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "5 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 2, // Servings
-    image: "assets/avocado-toast.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Toasted rustic bread topped with smashed avocado, lemon, and toasted seeds (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 2, unit: "slices", item: "thick crusty bread (placeholder)" }, // Ingredient 1
@@ -138,7 +138,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "5 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 6, // Servings
-    image: "assets/chocolate-bark.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Melted dark chocolate swirled and topped with fresh berries and sea salt (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 200, unit: "g", item: "dark chocolate, chopped (placeholder)" }, // Ingredient 1
@@ -160,7 +160,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "10 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 4, // Servings
-    image: "assets/banana-pancakes.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Quick bite-sized snacks with warm cinnamon and tender texture for afternoon cravings (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 1.5, unit: "cups", item: "rolled oats (placeholder)" }, // Ingredient 1
@@ -182,7 +182,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cookTime: "0 min", // Cook time
     difficulty: "Easy", // Difficulty
     baseServings: 2, // Servings
-    image: "assets/berry-smoothie.jpg", // Asset image
+    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
     summary: "Thick, refreshing berry bowl topped with fresh fruit and crunchy seeds (placeholder recipe).", // Summary
     ingredients: [ // Ingredients
       { amount: 1.5, unit: "cups", item: "mixed berries (placeholder)" }, // Ingredient 1
@@ -204,25 +204,22 @@ const ABOUT_TEAM = [ // Begins ABOUT_TEAM array
     id: "gina", // Identifier
     heading: "About Me — Gina", // Heading
     roleBadge: "The Owner", // Role pill
-    photo: "assets/about-gina.jpg", // Image in /assets folder
-    bio: "Placeholder bio for Gina, the owner behind the kitchen and recipes. Edit this text anytime with Gina's story, cooking style, and favorite dishes.", // Bio paragraph
-    placeholderRecipeId: "miso-butter-salmon" // Linked placeholder recipe page
+    photo: "assets/gina.WEBP", // Gina's photo in assets/
+    bio: "Placeholder bio for Gina, the owner behind the kitchen and recipes. Edit this text anytime with Gina's story, cooking style, and favorite dishes." // Bio paragraph
   }, // Ends Gina
   { // Person 2: Mom
     id: "mom", // Identifier
     heading: "Mom — The Muse", // Heading
     roleBadge: "The Muse / The Inspiration", // Role pill
-    photo: "assets/about-mom.jpg", // Image in /assets folder
-    bio: "Placeholder bio for Mom, the muse and inspiration who sparked the flavors, family table traditions, and warmth behind every meal.", // Bio paragraph
-    placeholderRecipeId: "roasted-tomato-basil-soup" // Linked placeholder recipe page
+    photo: "assets/mom.WEBP", // Mom's photo in assets/
+    bio: "Placeholder bio for Mom, the muse and inspiration who sparked the flavors, family table traditions, and warmth behind every meal." // Bio paragraph
   }, // Ends Mom
   { // Person 3: Martin
     id: "martin", // Identifier
     heading: "Martin — The IT Guy", // Heading
     roleBadge: "The IT Guy", // Role pill
-    photo: "assets/about-martin.jpg", // Image in /assets folder
-    bio: "Placeholder bio for Martin, the IT guy handling the site build, layout, performance, and keeping all the recipe code running smoothly.", // Bio paragraph
-    placeholderRecipeId: "shakshuka-with-feta" // Linked placeholder recipe page
+    photo: "assets/martin.WEBP", // Martin's photo in assets/
+    bio: "Placeholder bio for Martin, the IT guy handling the site build, layout, performance, and keeping all the recipe code running smoothly." // Bio paragraph
   } // Ends Martin
 ]; // Ends ABOUT_TEAM array
 
@@ -351,7 +348,7 @@ function addRecipe(newRecipeInput) { // Adds a normalized recipe object to the t
     cookTime: newRecipeInput.cookTime || "15 min", // Cook time
     difficulty: newRecipeInput.difficulty || "Easy", // Difficulty
     baseServings: Number(newRecipeInput.baseServings) || 4, // Default servings
-    image: newRecipeInput.image || "assets/miso-butter-salmon.jpg", // Image in /assets
+    image: newRecipeInput.image || "assets/pancakes.WEBP", // Image in /assets
     summary: newRecipeInput.summary || "Delicious homemade recipe.", // Summary
     ingredients: Array.isArray(newRecipeInput.ingredients) ? newRecipeInput.ingredients : [], // Ingredients
     steps: Array.isArray(newRecipeInput.steps) ? newRecipeInput.steps : [] // Steps
@@ -720,8 +717,6 @@ function renderAboutPage() { // Renders stacked Gina, Mom, and Martin profiles o
   stack.innerHTML = ""; // Clears old cards
 
   ABOUT_TEAM.forEach((member) => { // Renders Gina, Mom, and Martin in order
-    const linkedRecipe = recipes.find((r) => r.id === member.placeholderRecipeId) || recipes[0]; // Finds linked placeholder recipe
-
     const card = document.createElement("article"); // Person card
     card.className = "about-card"; // Bio card styling
 
@@ -731,15 +726,8 @@ function renderAboutPage() { // Renders stacked Gina, Mom, and Martin profiles o
         <span class="about-role-badge">${escapeHtml(member.roleBadge)}</span>
         <h2 class="about-name">${escapeHtml(member.heading)}</h2>
         <p class="about-bio">${escapeHtml(member.bio)}</p>
-        ${
-          linkedRecipe
-            ? `<a href="#recipe=${encodeURIComponent(linkedRecipe.id)}" class="about-recipe-link">
-                 Placeholder recipe: ${escapeHtml(linkedRecipe.title)} &rarr;
-               </a>`
-            : ""
-        }
       </div>
-    `; // Card markup with direct link to their placeholder recipe page
+    `; // Card markup without placeholder recipe link
 
     stack.appendChild(card); // Appends to vertical stack
   }); // Ends ABOUT_TEAM loop

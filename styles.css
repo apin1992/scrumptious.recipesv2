@@ -108,13 +108,13 @@ button, input { /* Consistent form control typography */
   padding-top: 1px; /* Optical centering */
 } /* End .brand-circle */
 
-.chef-hat-icon { /* Pink chef hat SVG inside badge */
-  width: 18px; /* Icon width */
-  height: 16px; /* Icon height */
-  color: var(--accent-berry); /* Soft pink chef hat color */
-  margin-bottom: 1px; /* Small gap above SR text */
+.chef-hat-icon { /* Rounded logo image in header & footer */
+  width: 56px; /* Equal width for a true circle */
+  height: 56px; /* Equal height for a true circle */
+  border-radius: 50%; /* Clips the square corners into a circle */
+  object-fit: cover; /* Fills the circle cleanly without stretching */
+  display: block; /* Removes extra inline bottom gap */
 } /* End .chef-hat-icon */
-
 .brand-initials { /* Bold "SR" inside circular badge */
   font-family: var(--font-serif); /* Serif initials */
   font-size: 0.72rem; /* Compact size inside circle */
