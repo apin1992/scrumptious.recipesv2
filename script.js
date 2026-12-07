@@ -125,6 +125,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
       { amount: 1, unit: "", item: "egg (for egg wash)" },
       { amount: 2, unit: "tbsp", item: "grated Parmesan cheese (optional, for sprinkling)" }
     ], // Ends ingredients
+    
     steps: [ // Short, clear cooking steps
       "Preheat Oven: Preheat your oven to the temperature listed on the pizza dough package (usually 375°F / 190°C) and line a baking sheet with parchment paper.",
       "Cut Octopus Arms: Slice each hotdog lengthwise about ¾ of the way up into strips to form the octopus legs, leaving the top uncut.",
