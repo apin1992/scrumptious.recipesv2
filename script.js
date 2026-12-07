@@ -14,7 +14,49 @@ const CATEGORIES = [ // Begins CATEGORIES array
 /* ==================== RECIPES DATA (1 PLACEHOLDER PER CATEGORY) ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
 const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
-{ // Recipe 1: Dessert (featured on Home hero)
+{ // Recipe 1: Breakfast / Coffee Cake
+    id: "sour-cream-cinnamon-cake", // Unique URL slug (#recipe=sour-cream-cinnamon-cake)
+    title: "Sour Cream Cinnamon Cake", // Recipe title
+    category: "breakfast", // Matches breakfast category slug
+    tags: ["#Breakfast", "#Baking", "#CoffeeCake"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "40 min", // Cook time (matches 350°F for ~40 min in instructions)
+    totalTime: "50 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/sourcream-cinnamon-cake.webp", // Update to match your assets/ image filename
+    summary: "Tender, moist Bundt coffee cake made with tangy sour cream and layered with a warm cinnamon-sugar swirl.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "stick", item: "butter (cake)" }, // Cake batter
+      { amount: 0.75, unit: "cup", item: "granulated sugar (cake)" },
+      { amount: 0.25, unit: "cup", item: "milk" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 2, unit: "tsp", item: "vanilla extract" },
+      { amount: 2, unit: "cups", item: "all-purpose flour" },
+      { amount: 0.5, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "cup", item: "sour cream" },
+      { amount: 0.25, unit: "cup", item: "brown sugar (cinnamon filling)" }, // Cinnamon sugar swirl
+      { amount: 0.25, unit: "cup", item: "granulated sugar (cinnamon filling)" },
+      { amount: 2, unit: "tsp", item: "ground cinnamon (cinnamon filling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Cream Butter & Sugar: Beat the butter and ¾ cup sugar in a mixing bowl until light and creamy.",
+      "Add Wet Ingredients: Mix in the eggs, milk, and vanilla until well combined.",
+      "Add Dry Ingredients: Stir in the flour, baking soda, baking powder, and salt just until combined.",
+      "Fold in Sour Cream: Gently fold in the sour cream until smooth—do not overmix.",
+      "Make Cinnamon Swirl: Mix the brown sugar, regular sugar, and ground cinnamon in a small bowl.",
+      "Layer in Bundt Pan: Grease a Bundt pan with non-stick baking spray, spread half the batter evenly on the bottom, sprinkle the cinnamon sugar over it, and top with the remaining batter.",
+      "Bake & Cool: Bake at 350°F for about 40 minutes until the top springs back when lightly pressed (if still jiggly in the center, bake a few minutes longer). Cool briefly, flip onto a plate, and serve with hot coffee or tea."
+    ], // Ends steps
+    funFact: "Sour cream adds a subtle tang that balances sweetness while keeping baked goods extra moist and tender, and cinnamon has been used in both sweet and savory dishes for thousands of years." // Fun fact
+  }, // Ends Sour Cream Cinnamon Cake
+
+  { // Recipe 2: Dessert (featured on Home hero)
     id: "homemade-cinnamon-rolls", // Unique URL slug (#recipe=homemade-cinnamon-rolls)
     title: "Homemade Cinnamon Rolls", // Recipe title
     category: "desserts", // Matches desserts category slug
@@ -60,49 +102,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
       "Make Icing & Frost: Beat cream cheese, softened butter, powdered sugar, vanilla, and 1 tbsp water until fluffy. Cool rolls 10 minutes, then frost. (Tip: Refrigerate cut rolls covered overnight for a deeper slow-rise flavor, or melt filling butter with cinnamon sugar into a spread.)"
     ], // Ends steps
     funFact: "Cinnamon rolls originated in Sweden as “kanelbullar” and are traditionally enjoyed with coffee, while the American version is famous for its gooey cream cheese frosting." // Fun fact
-  }, // Ends Recipe 1
-
-  { // Recipe 2: Breakfast / Coffee Cake
-    id: "sour-cream-cinnamon-cake", // Unique URL slug (#recipe=sour-cream-cinnamon-cake)
-    title: "Sour Cream Cinnamon Cake", // Recipe title
-    category: "breakfast", // Matches breakfast category slug
-    tags: ["#Breakfast", "#Baking", "#CoffeeCake"], // Tag pills
-    prepTime: "10 min", // Prep time
-    cookTime: "40 min", // Cook time (matches 350°F for ~40 min in instructions)
-    totalTime: "50 min", // Total time
-    servingsLabel: "8 Slices", // Display servings label
-    calories: "200 kcal", // Calories per serving
-    cuisine: "American", // Cuisine type
-    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
-    baseServings: 8, // Default serving count for ingredient scaling
-    image: "assets/sourcream-cinnamon-cake.webp", // Update to match your assets/ image filename
-    summary: "Tender, moist Bundt coffee cake made with tangy sour cream and layered with a warm cinnamon-sugar swirl.", // Short summary
-    ingredients: [ // Scalable ingredient list
-      { amount: 1, unit: "stick", item: "butter (cake)" }, // Cake batter
-      { amount: 0.75, unit: "cup", item: "granulated sugar (cake)" },
-      { amount: 0.25, unit: "cup", item: "milk" },
-      { amount: 2, unit: "", item: "eggs" },
-      { amount: 2, unit: "tsp", item: "vanilla extract" },
-      { amount: 2, unit: "cups", item: "all-purpose flour" },
-      { amount: 0.5, unit: "tsp", item: "baking soda" },
-      { amount: 0.5, unit: "tsp", item: "baking powder" },
-      { amount: 1, unit: "tsp", item: "salt" },
-      { amount: 1, unit: "cup", item: "sour cream" },
-      { amount: 0.25, unit: "cup", item: "brown sugar (cinnamon filling)" }, // Cinnamon sugar swirl
-      { amount: 0.25, unit: "cup", item: "granulated sugar (cinnamon filling)" },
-      { amount: 2, unit: "tsp", item: "ground cinnamon (cinnamon filling)" }
-    ], // Ends ingredients
-    steps: [ // Short, clear cooking steps
-      "Cream Butter & Sugar: Beat the butter and ¾ cup sugar in a mixing bowl until light and creamy.",
-      "Add Wet Ingredients: Mix in the eggs, milk, and vanilla until well combined.",
-      "Add Dry Ingredients: Stir in the flour, baking soda, baking powder, and salt just until combined.",
-      "Fold in Sour Cream: Gently fold in the sour cream until smooth—do not overmix.",
-      "Make Cinnamon Swirl: Mix the brown sugar, regular sugar, and ground cinnamon in a small bowl.",
-      "Layer in Bundt Pan: Grease a Bundt pan with non-stick baking spray, spread half the batter evenly on the bottom, sprinkle the cinnamon sugar over it, and top with the remaining batter.",
-      "Bake & Cool: Bake at 350°F for about 40 minutes until the top springs back when lightly pressed (if still jiggly in the center, bake a few minutes longer). Cool briefly, flip onto a plate, and serve with hot coffee or tea."
-    ], // Ends steps
-    funFact: "Sour cream adds a subtle tang that balances sweetness while keeping baked goods extra moist and tender, and cinnamon has been used in both sweet and savory dishes for thousands of years." // Fun fact
-  }, // Ends Sour Cream Cinnamon Cake
+  }, // Ends Recipe 2
 
   { // Recipe 3: Lunch / Kid-Friendly Snack
     id: "octopus-hotdogs", // Unique URL slug (#recipe=octopus-hotdogs)
@@ -355,31 +355,31 @@ const ABOUT_TEAM = [ // Begins ABOUT_TEAM array
 const SOCIAL_LINKS = [ // Begins SOCIAL_LINKS array
   { // Facebook
     name: "Facebook", // Accessible label
-    url: "https://facebook.com", // Replace with actual Facebook URL
+    url: "https://www.facebook.com/profile.php?id=100075959091630", // Replace with actual Facebook URL
     color: "#3b5998", // Classic Facebook blue ring & icon tint
     svg: '<path d="M13.5 21v-8.2h2.7l.4-3.2h-3.1V7.5c0-.9.3-1.6 1.6-1.6h1.7V3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.7v3.2h2.7V21h3.1z"/>' // Facebook "f" path
   }, // Ends Facebook
   { // Instagram
     name: "Instagram", // Accessible label
-    url: "https://instagram.com", // Replace with actual Instagram URL
+    url: "https://www.instagram.com/scrumptiousrecipes_in", // Replace with actual Instagram URL
     color: "#4f7293", // Muted blue-slate ring & icon tint matching screenshot
     svg: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/>' // Instagram camera outline
   }, // Ends Instagram
   { // Pinterest
     name: "Pinterest", // Accessible label
-    url: "https://pinterest.com", // Replace with actual Pinterest URL
+    url: "https://www.pinterest.com/scrumptiousrecipes_p", // Replace with actual Pinterest URL
     color: "#cb2027", // Pinterest red ring & icon tint
     svg: '<path d="M12 3a9 9 0 0 0-3.28 17.38c-.05-.7-.1-1.78.02-2.55.11-.7.74-4.72.74-4.72s-.19-.38-.19-.94c0-.88.51-1.54 1.15-1.54.54 0 .8.41.8.9 0 .55-.35 1.37-.53 2.13-.15.63.32 1.15.94 1.15 1.13 0 2-1.19 2-2.91 0-1.52-1.09-2.58-2.65-2.58-1.81 0-2.87 1.36-2.87 2.76 0 .55.21 1.13.48 1.45a.19.19 0 0 1 .04.18c-.05.2-.16.63-.18.72-.03.12-.09.14-.22.09-.82-.38-1.33-1.58-1.33-2.54 0-2.07 1.5-3.97 4.33-3.97 2.27 0 4.04 1.62 4.04 3.79 0 2.26-1.42 4.08-3.4 4.08-.66 0-1.29-.35-1.5-.76l-.41 1.56c-.15.57-.55 1.28-.82 1.71.62.19 1.27.29 1.95.29a9 9 0 0 0 0-18z"/>' // Pinterest "P" badge path
   }, // Ends Pinterest
   { // TikTok
     name: "TikTok", // Accessible label
-    url: "https://tiktok.com", // Replace with actual TikTok URL
+    url: "https://www.tiktok.com/@scrumptiousrecipes_tt", // Replace with actual TikTok URL
     color: "#76c7c0", // Soft teal ring & icon tint matching screenshot
     svg: '<path d="M16.5 3h-2.8v11.2a2.5 2.5 0 1 1-1.7-2.38V9A5.3 5.3 0 1 0 16.5 14.3V8.4a6.4 6.4 0 0 0 3.7 1.2V6.8A3.6 3.6 0 0 1 16.5 3z"/>' // TikTok note path
   }, // Ends TikTok
   { // YouTube
     name: "YouTube", // Accessible label
-    url: "https://youtube.com", // Replace with actual YouTube URL
+    url: "https://www.youtube.com/@Scrumptiousrecipes_yt", // Replace with actual YouTube URL
     color: "#f44336", // YouTube red ring & icon tint matching screenshot
     svg: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><polygon points="10.2,9.2 15.2,12 10.2,14.8" fill="#ffffff"/>' // YouTube play button path
   } // Ends YouTube
