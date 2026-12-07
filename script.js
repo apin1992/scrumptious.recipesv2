@@ -69,7 +69,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cuisine: "American", // Cuisine type
     difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 8, // Default serving count for ingredient scaling
-    image: "assets/cinnamon-rolls1.webp", // Main cinnamon rolls photo in assets/
+    image: "assets/cinnamon-rolls.webp", // Main cinnamon rolls photo in assets/
     summary: "Soft, fluffy homemade cinnamon rolls swirled with buttery cinnamon sugar and topped with rich cream cheese icing.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 4.5, unit: "cups", item: "all-purpose flour (dough)" }, // Dough
@@ -117,7 +117,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 8, // Default serving count for ingredient scaling
-    image: "assets/octopus_hotdogs.webp", // Update to match your assets/ image filename
+    image: "assets/octopus-hotdogs.webp", // Update to match your assets/ image filename
     summary: "Fun, golden-baked pizza-dough octopus hotdogs brushed with egg wash and Parmesan—ready in 25 minutes.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 1, unit: "can", item: "refrigerated pizza dough" },
@@ -224,7 +224,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 10, // Default serving count for ingredient scaling
-    image: "assets/pancakes.WEBP", // Existing pancakes photo in assets/ (match exact case)
+    image: "assets/pancakes.webp", // Existing pancakes photo in assets/ (match exact case)
     summary: "Light, fluffy golden buttermilk pancakes made from scratch in 35 minutes—delicious with butter, syrup, honey, or strawberry jelly.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 2, unit: "cups", item: "all-purpose flour (unbleached recommended)" },
@@ -297,7 +297,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 45, // Default serving count for ingredient scaling
-    image: "assets/chocolatechipcokies.webp", // Update to match your assets/ image filename
+    image: "assets/chocolate-chip-cookies.webp", // Update to match your assets/ image filename
     summary: "Chewy, golden-edged chocolate chip cookies inspired by the classic back-of-the-bag Kirkland Signature recipe—great on their own or sandwiched with ice cream.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 1.5, unit: "sticks", item: "butter, melted and cooled slightly (not hot)" },
