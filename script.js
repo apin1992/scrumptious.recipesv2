@@ -14,187 +14,314 @@ const CATEGORIES = [ // Begins CATEGORIES array
 /* ==================== RECIPES DATA (1 PLACEHOLDER PER CATEGORY) ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
 const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
-  { // Recipe 1: Dinner (featured on Home hero)
-    id: "miso-butter-salmon", // Unique URL slug (#recipe=miso-butter-salmon)
-    title: "Miso Butter Salmon", // Recipe title
-    category: "dinner", // Matches category slug
-    tags: ["#Dinner", "#Quick", "#Placeholder"], // Tag pills
-    prepTime: "5 min", // Prep time
-    cookTime: "12 min", // Cook time
+{ // Recipe 1: Dessert (featured on Home hero)
+    id: "homemade-cinnamon-rolls", // Unique URL slug (#recipe=homemade-cinnamon-rolls)
+    title: "Homemade Cinnamon Rolls", // Recipe title
+    category: "desserts", // Matches desserts category slug
+    tags: ["#Desserts", "#Baking", "#Family-Favorite"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "25 min", // Cook time
+    totalTime: "1 hr 25 min", // Total time
+    servingsLabel: "8 Cinnamon Rolls", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/cinnamon-rolls1.webp", // Main cinnamon rolls photo in assets/
+    summary: "Soft, fluffy homemade cinnamon rolls swirled with buttery cinnamon sugar and topped with rich cream cheese icing.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4.5, unit: "cups", item: "all-purpose flour (dough)" }, // Dough
+      { amount: 1, unit: "package", item: "quick-rise yeast (not active yeast)" },
+      { amount: 1, unit: "cup", item: "whole milk (warm, not boiling)" },
+      { amount: 0.33, unit: "cup", item: "warm water" },
+      { amount: 0.5, unit: "cup", item: "sugar (dough)" },
+      { amount: 0.5, unit: "cup", item: "vegetable or avocado oil" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (dough)" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 0.25, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "stick", item: "butter, room temperature (filling)" }, // Filling
+      { amount: 0.5, unit: "cup", item: "dark brown sugar (filling)" },
+      { amount: 3, unit: "tbsp", item: "ground cinnamon (filling)" },
+      { amount: 8, unit: "oz", item: "cream cheese (icing)" }, // Icing
+      { amount: 1, unit: "stick", item: "butter, room temperature (icing)" },
+      { amount: 1.5, unit: "cups", item: "powdered sugar (icing)" },
+      { amount: 1, unit: "tbsp", item: "water (icing)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (icing)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Dry Ingredients: Add half the flour and the quick-rise yeast to a stand mixer bowl.",
+      "Warm Liquids: Warm milk, water, oil, sugar, salt, and vanilla in a saucepan until warm to the touch (do not boil).",
+      "Knead Dough: Add warm liquids and eggs to the flour, mix on low, then beat on high with the dough hook for 3 minutes. Add remaining flour and knead 5 minutes until smooth, elastic, and slightly tacky.",
+      "Rest & Prep: Cover with a towel and rest 10 minutes. Mix brown sugar and cinnamon in a small bowl, and prep 1–2 feet of clean dental floss (or a sharp knife).",
+      "Roll & Fill: Roll dough on a floured counter into a 12×14-inch rectangle, spread softened butter evenly, and sprinkle cinnamon sugar on top.",
+      "Roll & Slice: Roll tightly into a log from the edge closest to you, brushing off excess flour. Use dental floss or a knife to slice into 8 equal rolls.",
+      "Second Rise: Place rolls in a greased cake pan, cover, and rest 20–30 minutes. Preheat oven to 375°F halfway through.",
+      "Bake: Bake at 375°F for about 30 minutes until golden.",
+      "Make Icing & Frost: Beat cream cheese, softened butter, powdered sugar, vanilla, and 1 tbsp water until fluffy. Cool rolls 10 minutes, then frost. (Tip: Refrigerate cut rolls covered overnight for a deeper slow-rise flavor, or melt filling butter with cinnamon sugar into a spread.)"
+    ], // Ends steps
+    funFact: "Cinnamon rolls originated in Sweden as “kanelbullar” and are traditionally enjoyed with coffee, while the American version is famous for its gooey cream cheese frosting." // Fun fact
+  }, // Ends Recipe 1
+
+  { // Recipe 2: Breakfast / Coffee Cake
+    id: "sour-cream-cinnamon-cake", // Unique URL slug (#recipe=sour-cream-cinnamon-cake)
+    title: "Sour Cream Cinnamon Cake", // Recipe title
+    category: "breakfast", // Matches breakfast category slug
+    tags: ["#Breakfast", "#Baking", "#CoffeeCake"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "40 min", // Cook time (matches 350°F for ~40 min in instructions)
+    totalTime: "50 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/sourcream-cinnamon-cake.webp", // Update to match your assets/ image filename
+    summary: "Tender, moist Bundt coffee cake made with tangy sour cream and layered with a warm cinnamon-sugar swirl.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "stick", item: "butter (cake)" }, // Cake batter
+      { amount: 0.75, unit: "cup", item: "granulated sugar (cake)" },
+      { amount: 0.25, unit: "cup", item: "milk" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 2, unit: "tsp", item: "vanilla extract" },
+      { amount: 2, unit: "cups", item: "all-purpose flour" },
+      { amount: 0.5, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "cup", item: "sour cream" },
+      { amount: 0.25, unit: "cup", item: "brown sugar (cinnamon filling)" }, // Cinnamon sugar swirl
+      { amount: 0.25, unit: "cup", item: "granulated sugar (cinnamon filling)" },
+      { amount: 2, unit: "tsp", item: "ground cinnamon (cinnamon filling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Cream Butter & Sugar: Beat the butter and ¾ cup sugar in a mixing bowl until light and creamy.",
+      "Add Wet Ingredients: Mix in the eggs, milk, and vanilla until well combined.",
+      "Add Dry Ingredients: Stir in the flour, baking soda, baking powder, and salt just until combined.",
+      "Fold in Sour Cream: Gently fold in the sour cream until smooth—do not overmix.",
+      "Make Cinnamon Swirl: Mix the brown sugar, regular sugar, and ground cinnamon in a small bowl.",
+      "Layer in Bundt Pan: Grease a Bundt pan with non-stick baking spray, spread half the batter evenly on the bottom, sprinkle the cinnamon sugar over it, and top with the remaining batter.",
+      "Bake & Cool: Bake at 350°F for about 40 minutes until the top springs back when lightly pressed (if still jiggly in the center, bake a few minutes longer). Cool briefly, flip onto a plate, and serve with hot coffee or tea."
+    ], // Ends steps
+    funFact: "Sour cream adds a subtle tang that balances sweetness while keeping baked goods extra moist and tender, and cinnamon has been used in both sweet and savory dishes for thousands of years." // Fun fact
+  }, // Ends Sour Cream Cinnamon Cake
+
+  { // Recipe 3: Lunch / Kid-Friendly Snack
+    id: "octopus-hotdogs", // Unique URL slug (#recipe=octopus-hotdogs)
+    title: "Octopus Hotdogs", // Recipe title
+    category: "lunch", // Matches lunch category slug
+    tags: ["#Lunch", "#Kid-Friendly", "#Quick"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "15 min", // Cook time
+    totalTime: "25 min", // Total time
+    servingsLabel: "8 Hotdogs", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/octopus_hotdogs.webp", // Update to match your assets/ image filename
+    summary: "Fun, golden-baked pizza-dough octopus hotdogs brushed with egg wash and Parmesan—ready in 25 minutes.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "can", item: "refrigerated pizza dough" },
+      { amount: 8, unit: "", item: "hotdogs" },
+      { amount: 1, unit: "", item: "egg (for egg wash)" },
+      { amount: 2, unit: "tbsp", item: "grated Parmesan cheese (optional, for sprinkling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Preheat Oven: Preheat your oven to the temperature listed on the pizza dough package (usually 375°F / 190°C) and line a baking sheet with parchment paper.",
+      "Cut Octopus Arms: Slice each hotdog lengthwise about ¾ of the way up into strips to form the octopus legs, leaving the top uncut.",
+      "Cut & Wrap Dough: Cut the pizza dough into 3-inch strips (shorter strips prevent overly thick dough) and wrap one strip around the uncut top of each hotdog.",
+      "Brush & Sprinkle: Place wrapped hotdogs on the lined baking sheet, brush the dough with whisked egg wash, and sprinkle with Parmesan cheese or herbs if desired.",
+      "Bake: Bake for 12–15 minutes (per package directions) until the dough is golden brown and cooked through.",
+      "Drain & Serve: Rest baked octopus hotdogs on a paper towel briefly to absorb excess grease so the bottoms stay crisp, then serve warm."
+    ], // Ends steps
+    funFact: "Shaped hotdogs are a classic staple in Japanese bento boxes, where everyday ingredients are styled into cute animals to make lunches fun for kids and picky eaters." // Fun fact
+  }, // Ends Octopus Hotdogs
+
+  { // Recipe 4: Lunch / Mexican Classic
+    id: "beef-milanesas", // Unique URL slug (#recipe=beef-milanesas)
+    title: "Beef Milanesas", // Recipe title
+    category: "lunch", // Matches lunch category slug
+    tags: ["#Lunch", "#Mexican", "#Family-Favorite"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "30 min", // Cook time
+    totalTime: "1 hr", // Total time
+    servingsLabel: "4 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 4, // Default serving count for ingredient scaling
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Caramelised miso glaze on a blushing salmon fillet, ready in fifteen minutes. Weeknight-fast, restaurant-good, and easy to follow.", // Summary
+    image: "assets/milanesas.webp", // Update to match your assets/ image filename
+    summary: "Crispy, golden-fried thinly sliced beef cutlets breaded in Italian-style crumbs—a beloved Mexican family classic.", // Short summary
     ingredients: [ // Scalable ingredient list
-      { amount: 4, unit: "", item: "salmon fillets (placeholder)" }, // Ingredient 1
-      { amount: 2, unit: "tbsp", item: "white miso paste (placeholder)" }, // Ingredient 2
-      { amount: 2, unit: "tbsp", item: "unsalted butter (placeholder)" }, // Ingredient 3
-      { amount: 1, unit: "tbsp", item: "honey or maple syrup (placeholder)" } // Ingredient 4
+      { amount: 2, unit: "lbs", item: "beef, thinly sliced" },
+      { amount: 2, unit: "cups", item: "Italian-style bread crumbs" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.25, unit: "tsp", item: "black pepper" },
+      { amount: 4, unit: "cups", item: "frying oil (avocado oil recommended)" }
     ], // Ends ingredients
-    steps: [ // Numbered cooking steps
-      "Placeholder step 1: Whisk miso paste, melted butter, and honey in a small bowl.", // Step 1
-      "Placeholder step 2: Sear salmon fillets in a skillet over medium-high heat until golden.", // Step 2
-      "Placeholder step 3: Spoon glaze over the salmon during the final 2 minutes and serve warm." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 1
-  { // Recipe 2: Breakfast
-    id: "shakshuka-with-feta", // Unique URL slug
-    title: "Shakshuka with Feta", // Title
-    category: "breakfast", // Category slug
-    tags: ["#Breakfast", "#One-pan", "#Placeholder"], // Tags
-    prepTime: "10 min", // Prep time
-    cookTime: "25 min", // Cook time
-    difficulty: "Medium", // Difficulty
-    baseServings: 4, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Eggs poached in a spiced tomato-pepper sauce, topped with creamy feta and fresh herbs (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 4, unit: "", item: "large eggs (placeholder)" }, // Ingredient 1
-      { amount: 2, unit: "cups", item: "crushed tomatoes (placeholder)" }, // Ingredient 2
-      { amount: 1, unit: "", item: "red bell pepper, diced (placeholder)" }, // Ingredient 3
-      { amount: 80, unit: "g", item: "feta cheese, crumbled (placeholder)" } // Ingredient 4
+    steps: [ // Short, clear cooking steps
+      "Set Up Breading Station: Spread bread crumbs on a plate. In a mixing bowl, beat the eggs with salt and pepper.",
+      "Prep Beef: Ensure the beef cutlets are sliced thinly so they cook quickly and evenly without burning.",
+      "Bread the Cutlets: Dip each slice into the egg mixture, then press into the bread crumbs until both sides are evenly coated (for extra crispiness, double-coat by repeating the egg and crumb dip). Stack on a plate with parchment paper between layers to prevent sticking.",
+      "Pan-Fry: Heat oil in a frying pan over medium heat until hot. Fry one milanesa at a time for 3–4 minutes per side until golden brown and crispy.",
+      "Drain & Serve: Drain on paper towels to absorb excess oil and serve immediately with fresh lemon wedges, rice, beans, or a crisp salad."
+    ], // Ends steps
+    funFact: "Milanesas trace their roots to breaded cutlets from Italy and Spain before becoming a staple in Mexican home cooking—traditionally created as a delicious way to turn stale leftover bread into crispy, golden crumbs." // Fun fact
+  }, // Ends Beef Milanesas
+
+  { // Recipe 5: Dinner / Italian Comfort Classic
+    id: "classic-beef-lasagna", // Unique URL slug (#recipe=classic-beef-lasagna)
+    title: "Classic Beef Lasagna", // Recipe title
+    category: "dinner", // Matches dinner category slug
+    tags: ["#Dinner", "#Italian", "#ComfortFood"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "1 hr", // Cook time
+    totalTime: "2 hrs", // Total time
+    servingsLabel: "6 Servings", // Display servings label
+    calories: "600 kcal", // Calories per serving
+    cuisine: "Italian", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 6, // Default serving count for ingredient scaling
+    image: "assets/lasagna.webp", // Update to match your assets/ image filename
+    summary: "Hearty layers of tender lasagna pasta, savory beef marinara, and rich ricotta, parmesan, and melted mozzarella cheese.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "box", item: "lasagna pasta (add 1–1½ cups water before baking if using oven-ready noodles)" },
+      { amount: 1, unit: "lb", item: "ground beef (meat filling)" }, // Meat filling
+      { amount: 2, unit: "tsp", item: "oil (meat filling)" },
+      { amount: 0.5, unit: "cup", item: "chopped onion (meat filling)" },
+      { amount: 1, unit: "clove", item: "garlic, finely chopped (meat filling)" },
+      { amount: 1, unit: "jar (8 oz)", item: "your favorite marinara/pasta sauce" },
+      { amount: 0.25, unit: "cup", item: "water (for meat sauce)" },
+      { amount: 1, unit: "pinch", item: "sugar (for meat sauce)" },
+      { amount: 0.5, unit: "lb", item: "ricotta cheese (cheese filling)" }, // Cheese filling
+      { amount: 4, unit: "cups", item: "mozzarella cheese (divided: 2 cups in filling, 2 cups for topping)" },
+      { amount: 1, unit: "cup", item: "grated Parmesan cheese (cheese filling)" },
+      { amount: 1, unit: "", item: "egg (cheese filling)" },
+      { amount: 2, unit: "tsp", item: "salt (divided: 1 tsp for meat, 1 tsp for cheese)" },
+      { amount: 2, unit: "tsp", item: "black pepper (divided: 1 tsp for meat, 1 tsp for cheese)" }
     ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Sauté diced pepper and aromatics in olive oil until softened.", // Step 1
-      "Placeholder step 2: Pour in crushed tomatoes and simmer until slightly thickened.", // Step 2
-      "Placeholder step 3: Make small wells, crack in eggs, cover until set, and top with feta." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 2
-  { // Recipe 3: Lunch
-    id: "green-goddess-crunch-salad", // Unique URL slug
-    title: "Green Goddess Crunch Salad", // Title
-    category: "lunch", // Category slug
-    tags: ["#Lunch", "#Meal-prep", "#Placeholder"], // Tags
+    steps: [ // Short, clear cooking steps
+      "Cook Noodles: Boil the lasagna noodles according to package directions, then lay them flat on parchment paper so they don't stick. (If using oven-ready noodles, skip boiling and add 1 to 1½ cups of water before baking.)",
+      "Cook Meat Sauce: Heat 2 tsp oil in a medium pot, sauté chopped garlic and onion for 1–2 minutes, then add ground beef, 1 tsp salt, and 1 tsp pepper and cook until browned. Stir in half the jar of sauce, ¼ cup water, and a pinch of sugar; bring to a low boil, turn off heat, and set aside (reserve the remaining sauce for layering).",
+      "Mix Cheese Filling: In a large bowl, mix ricotta cheese, egg, 1 tsp salt, and 1 tsp pepper until smooth, then fold in Parmesan and 2 cups of the mozzarella (save the remaining 2 cups for the top).",
+      "Assemble Layers: Spread ¼ of the reserved sauce on the bottom of a lasagna pan, followed by a layer of noodles, a layer of cheese mixture, another layer of noodles, and a layer of meat sauce. Repeat layers, finishing with noodles, remaining sauce, and the reserved 2 cups of mozzarella on top.",
+      "Bake: Cover with foil and bake at 350°F for 30 minutes, then uncover and bake 10 more minutes until bubbly and golden. (For oven-ready noodles, bake at 375°F for 45–60 minutes per package directions.)",
+      "Cool & Serve: Let the lasagna rest for a few minutes before slicing so the layers set cleanly. (To freeze, assemble with room-temperature ingredients in an aluminum pan, chill a few hours, then wrap tightly.)"
+    ], // Ends steps
+    funFact: "Lasagna originated in Italy during the Middle Ages, and its name comes from the Greek word “Laganon”—the earliest known form of flat pasta sheets." // Fun fact
+  }, // Ends Classic Beef Lasagna
+
+  { // Recipe 6: Breakfast / Fluffy Buttermilk Pancakes
+    id: "fluffy-buttermilk-pancakes", // Unique URL slug (#recipe=fluffy-buttermilk-pancakes)
+    title: "Fluffy Buttermilk Pancakes", // Recipe title
+    category: "breakfast", // Matches breakfast category slug
+    tags: ["#Breakfast", "#Quick", "#Family-Favorite"], // Tag pills
     prepTime: "15 min", // Prep time
-    cookTime: "0 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 4, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Crisp greens, cucumber, and fresh herbs tossed in a bright, creamy dressing for easy lunches (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 4, unit: "cups", item: "chopped greens and cabbage (placeholder)" }, // Ingredient 1
-      { amount: 1, unit: "", item: "cucumber, diced (placeholder)" }, // Ingredient 2
-      { amount: 1, unit: "", item: "ripe avocado, sliced (placeholder)" }, // Ingredient 3
-      { amount: 0.5, unit: "cup", item: "herb dressing (placeholder)" } // Ingredient 4
+    cookTime: "20 min", // Cook time
+    totalTime: "35 min", // Total time
+    servingsLabel: "10 Pancakes", // Display servings label
+    calories: "90 kcal", // Calories per pancake
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 10, // Default serving count for ingredient scaling
+    image: "assets/pancakes.WEBP", // Existing pancakes photo in assets/ (match exact case)
+    summary: "Light, fluffy golden buttermilk pancakes made from scratch in 35 minutes—delicious with butter, syrup, honey, or strawberry jelly.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "all-purpose flour (unbleached recommended)" },
+      { amount: 2, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 5, unit: "tsp", item: "granulated sugar" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 2, unit: "cups", item: "buttermilk (or regular milk)" },
+      { amount: 2, unit: "large", item: "eggs" },
+      { amount: 2, unit: "tsp", item: "vegetable oil or melted butter" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" }
     ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Prep and chop all crisp vegetables and greens into bite-sized pieces.", // Step 1
-      "Placeholder step 2: Toss base ingredients together in a large mixing bowl.", // Step 2
-      "Placeholder step 3: Drizzle with dressing right before serving so everything stays crunchy." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 3
-  { // Recipe 4: Seasonal
-    id: "roasted-tomato-basil-soup", // Unique URL slug
-    title: "Roasted Tomato & Basil Soup", // Title
-    category: "seasonal", // Category slug
-    tags: ["#Seasonal", "#Cozy", "#Placeholder"], // Tags
+    steps: [ // Short, clear cooking steps
+      "Whisk Dry Ingredients: In a large bowl, whisk together the flour, sugar, baking powder, baking soda, and salt.",
+      "Whisk Wet Ingredients: In a separate bowl, whisk the buttermilk (or milk), eggs, vegetable oil or melted butter, and vanilla extract.",
+      "Combine Gently: Pour the wet mixture into the dry ingredients and stir just until combined—leave a few small lumps so the pancakes stay tender instead of tough.",
+      "Heat Griddle: Heat a lightly greased non-stick skillet or griddle over medium-high heat.",
+      "Cook Pancakes: Pour ¼-cup portions of batter onto the hot skillet, cook until bubbles form on the surface, then flip and cook until golden brown on both sides.",
+      "Keep Warm & Serve: Hold finished pancakes in a low oven while you finish the batch, then serve hot with butter, syrup, honey, or strawberry jelly."
+    ], // Ends steps
+    funFact: "The tallest stack of pancakes ever recorded stood 3 feet 4 inches high (213 pancakes) in the UK in 2016, while the largest single pancake ever made measured over 49 feet across and weighed more than 6,000 pounds in Rochdale, Manchester in 1994." // Fun fact
+  }, // Ends Fluffy Buttermilk Pancakes
+
+  { // Recipe 7: Breakfast / Mom's French Toast
+    id: "moms-french-toast", // Unique URL slug (#recipe=moms-french-toast)
+    title: "Mom's French Toast", // Recipe title
+    category: "breakfast", // Matches breakfast category slug
+    tags: ["#Breakfast", "#Quick", "#Family-Favorite"], // Tag pills
     prepTime: "10 min", // Prep time
-    cookTime: "45 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 4, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Slow-roasted tomatoes blended smooth with sweet basil for cozy weather days (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 8, unit: "", item: "roma tomatoes, halved (placeholder)" }, // Ingredient 1
-      { amount: 3, unit: "cups", item: "vegetable or chicken broth (placeholder)" }, // Ingredient 2
-      { amount: 0.5, unit: "cup", item: "fresh basil leaves (placeholder)" }, // Ingredient 3
-      { amount: 2, unit: "tbsp", item: "olive oil (placeholder)" } // Ingredient 4
+    cookTime: "15 min", // Cook time
+    totalTime: "25 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "French", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/french_toast.webp", // Update to match your assets/ image filename
+    summary: "Thick Texas toast dipped in a rich vanilla-orange custard, pan-seared in butter until golden brown, and dusted with powdered sugar.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 8, unit: "slices", item: "thick-cut bread (such as Texas toast)" },
+      { amount: 4, unit: "", item: "eggs" },
+      { amount: 0.25, unit: "cup", item: "heavy cream" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" },
+      { amount: 0.25, unit: "cup", item: "orange juice" },
+      { amount: 0.25, unit: "tsp", item: "ground cinnamon" },
+      { amount: 1, unit: "pinch", item: "salt" },
+      { amount: 0.5, unit: "stick", item: "unsalted butter (cut into 8 small slices)" },
+      { amount: 0.33, unit: "cup", item: "powdered sugar (for dusting before serving)" }
     ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Toss halved tomatoes with olive oil and roast until caramelized.", // Step 1
-      "Placeholder step 2: Transfer roasted tomatoes and broth to a pot and simmer gently.", // Step 2
-      "Placeholder step 3: Stir in basil and blend until velvety smooth before serving." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 4
-  { // Recipe 5: Vegan
-    id: "crispy-avocado-toast-bowl", // Unique URL slug
-    title: "Crispy Avocado & Seed Toast", // Title
-    category: "vegan", // Category slug
-    tags: ["#Vegan", "#Plant-based", "#Placeholder"], // Tags
-    prepTime: "8 min", // Prep time
-    cookTime: "5 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 2, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Toasted rustic bread topped with smashed avocado, lemon, and toasted seeds (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 2, unit: "slices", item: "thick crusty bread (placeholder)" }, // Ingredient 1
-      { amount: 1, unit: "", item: "ripe avocado (placeholder)" }, // Ingredient 2
-      { amount: 1, unit: "tbsp", item: "lemon juice (placeholder)" }, // Ingredient 3
-      { amount: 2, unit: "tbsp", item: "mixed toasted seeds (placeholder)" } // Ingredient 4
-    ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Toast bread slices until golden and crisp.", // Step 1
-      "Placeholder step 2: Mash avocado with lemon juice, salt, and pepper.", // Step 2
-      "Placeholder step 3: Spread over toast and finish with toasted seeds." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 5
-  { // Recipe 6: Desserts
-    id: "dark-chocolate-berry-bark", // Unique URL slug
-    title: "Dark Chocolate & Berry Bark", // Title
-    category: "desserts", // Category slug
-    tags: ["#Desserts", "#Sweet", "#Placeholder"], // Tags
+    steps: [ // Short, clear cooking steps
+      "Whisk Custard Mixture: In a shallow dish wide enough for bread slices, whisk together the eggs, heavy cream, vanilla extract, orange juice, ground cinnamon, and salt until smooth.",
+      "Preheat Skillet: Heat a pancake griddle or small frying pan over medium heat until hot so the bread forms a golden-brown crust.",
+      "Dip Bread: Dip each thick slice of Texas toast into the egg mixture, coating both sides evenly.",
+      "Cook in Butter: Melt one small slice of butter on the hot skillet, lay in the dipped bread, and cook for 1–2 minutes per side until golden brown.",
+      "Dust & Serve: Serve immediately dusted with powdered sugar alongside syrup, fresh fruit, whipped cream, nuts, or a drizzle of honey."
+    ], // Ends steps
+    funFact: "French toast dates back to ancient Rome—where it was called “Pan Dulcis”—and is known in France as “pain perdu” (“lost bread”), originally created to transform day-old bread into a warm, golden breakfast treat." // Fun fact
+  }, // Ends Mom's French Toast
+
+  { // Recipe 8: Dessert / Chocolate Chip Cookies
+    id: "chocolate-chip-cookies", // Unique URL slug (#recipe=chocolate-chip-cookies)
+    title: "Chocolate Chip Cookies", // Recipe title
+    category: "desserts", // Matches desserts category slug
+    tags: ["#Desserts", "#Baking", "#Quick"], // Tag pills
     prepTime: "10 min", // Prep time
-    cookTime: "5 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 6, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Melted dark chocolate swirled and topped with fresh berries and sea salt (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 200, unit: "g", item: "dark chocolate, chopped (placeholder)" }, // Ingredient 1
-      { amount: 1, unit: "cup", item: "fresh strawberries or raspberries (placeholder)" }, // Ingredient 2
-      { amount: 1, unit: "tsp", item: "flaky sea salt (placeholder)" } // Ingredient 3
+    cookTime: "40 min", // Total batch bake time across trays
+    totalTime: "55 min", // Total time
+    servingsLabel: "45 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    baseServings: 45, // Default serving count for ingredient scaling
+    image: "assets/chocolatechipcokies.webp", // Update to match your assets/ image filename
+    summary: "Chewy, golden-edged chocolate chip cookies inspired by the classic back-of-the-bag Kirkland Signature recipe—great on their own or sandwiched with ice cream.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1.5, unit: "sticks", item: "butter, melted and cooled slightly (not hot)" },
+      { amount: 0.5, unit: "cup", item: "granulated sugar" },
+      { amount: 1, unit: "cup", item: "light brown sugar, packed" },
+      { amount: 2, unit: "large", item: "eggs (room temperature)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 2, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "cups", item: "semi-sweet chocolate chips (Kirkland Signature)" }
     ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Melt chopped chocolate gently until smooth and glossy.", // Step 1
-      "Placeholder step 2: Spread thinly onto parchment paper and scatter sliced berries on top.", // Step 2
-      "Placeholder step 3: Chill until firm, sprinkle sea salt, and break into pieces." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 6
-  { // Recipe 7: Snacks
-    id: "mini-cinnamon-oat-bites", // Unique URL slug
-    title: "Mini Cinnamon Oat Bites", // Title
-    category: "snacks", // Category slug
-    tags: ["#Snacks", "#Grab-and-go", "#Placeholder"], // Tags
-    prepTime: "10 min", // Prep time
-    cookTime: "10 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 4, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Quick bite-sized snacks with warm cinnamon and tender texture for afternoon cravings (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 1.5, unit: "cups", item: "rolled oats (placeholder)" }, // Ingredient 1
-      { amount: 2, unit: "", item: "ripe bananas (placeholder)" }, // Ingredient 2
-      { amount: 1, unit: "tsp", item: "ground cinnamon (placeholder)" } // Ingredient 3
-    ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Mash bananas and combine with oats and cinnamon in a bowl.", // Step 1
-      "Placeholder step 2: Shape into bite-sized rounds on a lined baking sheet or skillet.", // Step 2
-      "Placeholder step 3: Cook until golden and set, then cool slightly before serving." // Step 3
-    ] // Ends steps
-  }, // Ends Recipe 7
-  { // Recipe 8: Healthy
-    id: "morning-berry-protein-bowl", // Unique URL slug
-    title: "Morning Berry Protein Bowl", // Title
-    category: "healthy", // Category slug
-    tags: ["#Healthy", "#High-protein", "#Placeholder"], // Tags
-    prepTime: "7 min", // Prep time
-    cookTime: "0 min", // Cook time
-    difficulty: "Easy", // Difficulty
-    baseServings: 2, // Servings
-    image: "assets/pancakes.WEBP", // Temporary shared recipe photo in assets/
-    summary: "Thick, refreshing berry bowl topped with fresh fruit and crunchy seeds (placeholder recipe).", // Summary
-    ingredients: [ // Ingredients
-      { amount: 1.5, unit: "cups", item: "mixed berries (placeholder)" }, // Ingredient 1
-      { amount: 1, unit: "cup", item: "thick yogurt or high-protein base (placeholder)" }, // Ingredient 2
-      { amount: 2, unit: "tbsp", item: "chia or hemp seeds (placeholder)" } // Ingredient 3
-    ], // Ends ingredients
-    steps: [ // Steps
-      "Placeholder step 1: Blend or stir the base with most of the berries until thick and smooth.", // Step 1
-      "Placeholder step 2: Spoon into bowls and arrange remaining berries on top.", // Step 2
-      "Placeholder step 3: Sprinkle seeds over the top and enjoy immediately." // Step 3
-    ] // Ends steps
-  } // Ends Recipe 8
+    steps: [ // Short, clear cooking steps
+      "Preheat & Prep: Preheat your oven to 375°F (190°C) and line a baking sheet with parchment paper.",
+      "Mix Butter & Sugars: In a large mixing bowl, whisk melted (not hot) butter, granulated sugar, and packed light brown sugar until smooth.",
+      "Add Wet Ingredients: Whisk in room-temperature eggs and vanilla extract until fully incorporated.",
+      "Combine Dry Ingredients: Add baking soda, salt, and flour, mixing just until a dough forms without over-mixing.",
+      "Fold in Chocolate Chips: Stir in the 2 cups of chocolate chips until evenly distributed (avoid adding extra chips so the cookies bake evenly without getting dense).",
+      "Scoop & Bake: Drop dough balls about 2 inches apart onto the parchment-lined sheet and bake for 10–12 minutes until the edges turn golden brown. (Tip: Scoop extra dough balls to freeze and bake straight from frozen with 1–2 extra minutes.)",
+      "Cool & Serve: Let cookies set on the baking sheet for a few minutes before transferring to a wire rack—or sandwich ice cream between two cooled cookies."
+    ], // Ends steps
+    funFact: "Chocolate chip cookies were invented by accident in the 1930s by Ruth Wakefield at the Toll House Inn in Massachusetts, and today they are one of the most popular cookies worldwide." // Fun fact
+  }, // Ends Chocolate Chip Cookies
+
 ]; // Ends DEFAULT_RECIPES array
 
 /* ==================== ABOUT US DATA (GINA, MOM, MARTIN) ==================== */
