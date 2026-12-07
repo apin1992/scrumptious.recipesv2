@@ -125,7 +125,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
       { amount: 1, unit: "", item: "egg (for egg wash)" },
       { amount: 2, unit: "tbsp", item: "grated Parmesan cheese (optional, for sprinkling)" }
     ], // Ends ingredients
-    
+
     steps: [ // Short, clear cooking steps
       "Preheat Oven: Preheat your oven to the temperature listed on the pizza dough package (usually 375°F / 190°C) and line a baking sheet with parchment paper.",
       "Cut Octopus Arms: Slice each hotdog lengthwise about ¾ of the way up into strips to form the octopus legs, leaving the top uncut.",
@@ -262,7 +262,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     cuisine: "French", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
     baseServings: 8, // Default serving count for ingredient scaling
-    image: "assets/french_toast.webp", // Update to match your assets/ image filename
+    image: "assets/french-toast.webp", // Update to match your assets/ image filename
     summary: "Thick Texas toast dipped in a rich vanilla-orange custard, pan-seared in butter until golden brown, and dusted with powdered sugar.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 8, unit: "slices", item: "thick-cut bread (such as Texas toast)" },
