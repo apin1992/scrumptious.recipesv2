@@ -11,6 +11,7 @@ const CATEGORIES = [ // Begins CATEGORIES array
   { slug: "healthy", name: "Healthy", footerLabel: "Healthy & Protein", description: "High-protein bowls, fresh seafood and balanced plates." } // Category 8
 ]; // Ends CATEGORIES array
 
+
 /* ==================== RECIPES DATA (1 PLACEHOLDER PER CATEGORY) ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
 const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
