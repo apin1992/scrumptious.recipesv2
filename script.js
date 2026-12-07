@@ -333,24 +333,25 @@ const ABOUT_TEAM = [ // Begins ABOUT_TEAM array
     id: "gina", // Identifier
     heading: "About Me — Gina", // Heading
     roleBadge: "The Owner", // Role pill
-    photo: "assets/gina.WEBP", // Gina's photo in assets/
+    photo: "assets/gina.webp", // Gina's photo in assets/
     bio: "I’m Gina, a hobby chef who’s always thinking about what to cook or bake next. I created Scrumptious Recipes to share the homemade dishes friends and family ask for again and again—easy, crowd-pleasing recipes anyone can enjoy." // Bio paragraph
   }, // Ends Gina
   { // Person 2: Mom
     id: "mom", // Identifier
     heading: "Mom — The Muse", // Heading
     roleBadge: "The Muse / The Inspiration", // Role pill
-    photo: "assets/mom.WEBP", // Mom's photo in assets/
+    photo: "assets/mom.webp", // Mom's photo in assets/
     bio: "The inspiration behind it all. The industry knowledge and experience that bring depth and authenticity to every recipe." // Bio paragraph
   }, // Ends Mom
   { // Person 3: Martin
     id: "martin", // Identifier
     heading: "Martin — The IT Guy", // Heading
     roleBadge: "The IT Guy", // Role pill
-    photo: "assets/martin.WEBP", // Martin's photo in assets/
+    photo: "assets/martin.webp", // Martin's photo in assets/
     bio: "The brains behind the tech and creative challenges, ensuring the site runs smoothly and efficiently." // Bio paragraph
   } // Ends Martin
 ]; // Ends ABOUT_TEAM array
+
 
 /* ==================== SOCIAL MEDIA LINKS DATA ==================== */
 // Circular buttons matching Screenshot 2026-12-06 084602: Facebook, Instagram, Pinterest, TikTok, YouTube
