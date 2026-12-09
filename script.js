@@ -11,6 +11,35 @@ const CATEGORIES = [ // Begins CATEGORIES array
   { slug: "healthy", name: "Healthy", footerLabel: "Healthy & Protein", description: "High-protein bowls, fresh seafood and balanced plates." } // Category 8
 ]; // Ends CATEGORIES array
 
+const THEME_STORAGE_KEY = "scrumptious_theme";
+
+function applyTheme(isDark) {
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+  const themeToggle = document.getElementById("themeToggle");
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+}
+
+function initThemeToggle() {
+  let isDark = false;
+  try {
+    isDark = localStorage.getItem(THEME_STORAGE_KEY) === "dark";
+  } catch (err) {
+    console.warn("Could not load theme preference from localStorage:", err);
+  }
+
+  applyTheme(isDark);
+  document.getElementById("themeToggle").addEventListener("click", () => {
+    isDark = document.documentElement.dataset.theme !== "dark";
+    applyTheme(isDark);
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+    } catch (err) {
+      console.warn("Could not save theme preference to localStorage:", err);
+    }
+  });
+}
+
 
 /* ==================== RECIPES DATA (1 PLACEHOLDER PER CATEGORY) ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
@@ -1089,7 +1118,8 @@ function handleSearchInput(rawValue) { // Updates search query and opens All Rec
   } // Ends if/else
 } // Ends handleSearchInput
 
-function initSite() { // Initializes footer year, social links, policy tabs, search, router, and initial render
+function initSite() { // Initializes theme, footer, social links, policy tabs, search, router, and initial render
+  initThemeToggle(); // Restores and wires the color theme toggle
   document.getElementById("currentYear").textContent = String(new Date().getFullYear()); // Sets current year in footer
   renderFooterCategories(); // Populates footer category columns
   renderSocialLinks(); // Populates circular social media buttons

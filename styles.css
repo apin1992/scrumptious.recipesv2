@@ -2,6 +2,7 @@
 :root { /* Central color, typography, and spacing variables */
   --bg-page: #fdfbfc; /* Warm off-white main page background */
   --bg-surface: #ffffff; /* Pure white card and navbar surface */
+  --bg-header: rgba(255, 255, 255, 0.96); /* Translucent navbar surface */
   --bg-blush: #fbf1f4; /* Soft rose/blush tint used in hero, footer, and logo circle */
   --bg-blush-soft: #fcf6f8; /* Lighter blush tint for step boxes and hover states */
   --bg-pill: #f6f3f6; /* Light neutral pill background */
@@ -22,6 +23,26 @@
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif; /* Clean UI sans-serif */
   --container-max: 1240px; /* Wide desktop container width to fit About Us in navbar cleanly */
 } /* End :root */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0b090c;
+  --bg-surface: #171318;
+  --bg-header: rgba(11, 9, 12, 0.96);
+  --bg-blush: #21151c;
+  --bg-blush-soft: #241a21;
+  --bg-pill: #211a22;
+  --text-primary: #fff8fb;
+  --text-secondary: #e4cbd5;
+  --text-muted: #b89eaa;
+  --accent-berry: #f276a4;
+  --accent-berry-hover: #ff98bb;
+  --accent-berry-soft: #3a1c2a;
+  --border-subtle: #44303a;
+  --border-pink: #9f536f;
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.24);
+  --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.38);
+}
 
 /* ==================== RESET & BASE STYLES ==================== */
 *, *::before, *::after { /* Universal box-sizing */
@@ -70,11 +91,11 @@ button, input { /* Consistent form control typography */
 } /* End .container */
 
 /* ==================== TOP NAVIGATION BAR ==================== */
-.site-header { /* Sticky white navbar */
+.site-header { /* Sticky navbar */
   position: sticky; /* Sticks to top on scroll */
   top: 0; /* Top edge */
   z-index: 100; /* Above page content */
-  background-color: rgba(255, 255, 255, 0.96); /* Crisp white with slight translucency */
+  background-color: var(--bg-header); /* Slightly translucent surface */
   backdrop-filter: blur(8px); /* Subtle frosted blur */
   border-bottom: 1px solid var(--border-subtle); /* Thin bottom hairline */
 } /* End .site-header */
@@ -199,6 +220,71 @@ button, input { /* Consistent form control typography */
   box-shadow: 0 0 0 3px rgba(224, 106, 148, 0.15); /* Soft pink glow */
 } /* End .search-input:focus */
 
+.theme-toggle {
+  position: relative;
+  flex-shrink: 0;
+  width: 68px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--border-pink);
+  border-radius: 999px;
+  background-color: var(--accent-berry-soft);
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.theme-toggle-thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--bg-surface);
+  color: var(--accent-berry-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 4px rgba(31, 27, 36, 0.16);
+  transition: transform 0.2s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.theme-toggle-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.theme-icon-moon {
+  display: none;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-berry);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--accent-berry);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background-color: var(--bg-blush);
+}
+
+html[data-theme="dark"] .theme-toggle-thumb {
+  transform: translateX(30px);
+  color: var(--accent-berry);
+}
+
+html[data-theme="dark"] .theme-icon-sun {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-icon-moon {
+  display: block;
+}
+
 /* ==================== HERO SECTION (HOME PAGE) ==================== */
 .hero-section { /* Blush hero band at top of Home page */
   background-color: var(--bg-blush); /* Soft blush background */
@@ -305,8 +391,8 @@ button, input { /* Consistent form control typography */
 } /* End .btn-secondary */
 
 .btn-secondary:hover { /* Secondary button hover */
-  border-color: #d6cdd8; /* Slightly darker border */
-  background-color: #faf8fa; /* Subtle tint */
+  border-color: var(--border-pink); /* Slightly darker border */
+  background-color: var(--bg-blush-soft); /* Subtle tint */
 } /* End .btn-secondary:hover */
 
 .hero-img { /* Hero featured photo */
@@ -529,7 +615,7 @@ button, input { /* Consistent form control typography */
 .recipe-card:hover { /* Recipe card hover */
   transform: translateY(-3px); /* Subtle lift */
   box-shadow: var(--shadow-hover); /* Elevated shadow */
-  border-color: #dfd6e1; /* Slightly richer border */
+  border-color: var(--border-pink); /* Slightly richer border */
 } /* End .recipe-card:hover */
 
 .recipe-card-img-wrap { /* Card image wrapper */
@@ -1126,8 +1212,8 @@ button, input { /* Consistent form control typography */
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 32px;
   align-items: center;
-  background: #ffffff;
-  border: 1px solid #f3e8ec;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
   border-radius: 22px;
   padding: 28px;
   margin-bottom: 32px;
@@ -1154,20 +1240,20 @@ button, input { /* Consistent form control typography */
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #e57a95;
+  color: var(--accent-berry-hover);
   margin-bottom: 6px;
 }
 
 .about-why-content h2 {
   margin: 0 0 12px;
   font-size: clamp(1.6rem, 3vw, 2.1rem);
-  color: #111827;
+  color: var(--text-primary);
 }
 
 .about-why-content p {
   margin: 0 0 14px;
   line-height: 1.7;
-  color: #374151;
+  color: var(--text-secondary);
 }
 
 .about-why-content p:last-child {
