@@ -56,6 +56,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "200 kcal", // Calories per serving
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "yEwwK1vHNrc", // YouTube video ID
     baseServings: 8, // Default serving count for ingredient scaling
     image: "assets/sourcream-cinnamon-cake.webp", // Update to match your assets/ image filename
     summary: "Tender, moist Bundt coffee cake made with tangy sour cream and layered with a warm cinnamon-sugar swirl.", // Short summary
@@ -98,6 +99,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "200 kcal", // Calories per serving
     cuisine: "American", // Cuisine type
     difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "aIGPVa0AHhY", // YouTube video ID
     baseServings: 8, // Default serving count for ingredient scaling
     image: "assets/cinnamon-rolls.webp", // Main cinnamon rolls photo in assets/
     summary: "Soft, fluffy homemade cinnamon rolls swirled with buttery cinnamon sugar and topped with rich cream cheese icing.", // Short summary
@@ -146,6 +148,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "—", // Calories (fill in later if desired)
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "hMKN88P-61g", // YouTube video ID
     baseServings: 8, // Default serving count for ingredient scaling
     image: "assets/octopus-hotdogs.webp", // Update to match your assets/ image filename
     summary: "Fun, golden-baked pizza-dough octopus hotdogs brushed with egg wash and Parmesan—ready in 25 minutes.", // Short summary
@@ -179,6 +182,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "—", // Calories (fill in later if desired)
     cuisine: "Mexican", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "enkuhB0QSZE", // YouTube video ID
     baseServings: 4, // Default serving count for ingredient scaling
     image: "assets/milanesas.webp", // Update to match your assets/ image filename
     summary: "Crispy, golden-fried thinly sliced beef cutlets breaded in Italian-style crumbs—a beloved Mexican family classic.", // Short summary
@@ -212,6 +216,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "600 kcal", // Calories per serving
     cuisine: "Italian", // Cuisine type
     difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "M3mkTRLAGRY", // YouTube video ID
     baseServings: 6, // Default serving count for ingredient scaling
     image: "assets/lasagna.webp", // Update to match your assets/ image filename
     summary: "Hearty layers of tender lasagna pasta, savory beef marinara, and rich ricotta, parmesan, and melted mozzarella cheese.", // Short summary
@@ -254,6 +259,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "90 kcal", // Calories per pancake
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "qLAVQvrZnLg", // YouTube video ID
     baseServings: 10, // Default serving count for ingredient scaling
     image: "assets/pancakes.webp", // Existing pancakes photo in assets/ (match exact case)
     summary: "Light, fluffy golden buttermilk pancakes made from scratch in 35 minutes—delicious with butter, syrup, honey, or strawberry jelly.", // Short summary
@@ -291,6 +297,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "—", // Calories (fill in later if desired)
     cuisine: "French", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "2LjIc_ojiw4", // YouTube video ID
     baseServings: 8, // Default serving count for ingredient scaling
     image: "assets/french-toast.webp", // Update to match your assets/ image filename
     summary: "Thick Texas toast dipped in a rich vanilla-orange custard, pan-seared in butter until golden brown, and dusted with powdered sugar.", // Short summary
@@ -327,6 +334,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     calories: "—", // Calories (fill in later if desired)
     cuisine: "American", // Cuisine type
     difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "xs12SqwEPrA", // YouTube video ID
     baseServings: 45, // Default serving count for ingredient scaling
     image: "assets/chocolate-chip-cookies.webp", // Update to match your assets/ image filename
     summary: "Chewy, golden-edged chocolate chip cookies inspired by the classic back-of-the-bag Kirkland Signature recipe—great on their own or sandwiched with ice cream.", // Short summary
@@ -942,6 +950,21 @@ function renderSingleRecipePage(recipeId) { // Populates and displays individual
   document.getElementById("detailTags").innerHTML = (recipe.tags || []) // Renders #tag pills
     .map((tag) => `<span class="tag-pill">${escapeHtml(tag)}</span>`) // Pill HTML
     .join(""); // Joins tags
+
+  const defaultRecipe = DEFAULT_RECIPES.find((item) => item.id === recipe.id); // Finds default data for older saved recipes
+  const videoId = recipe.videoId || (defaultRecipe && defaultRecipe.videoId); // Uses the default video when storage predates this field
+  const videoFrame = document.getElementById("detailVideo");
+  const videoPlaceholder = document.getElementById("detailVideoPlaceholder");
+  if (videoId) {
+    videoFrame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}`;
+    videoFrame.title = `${recipe.title} recipe video`;
+    videoFrame.classList.remove("hidden");
+    videoPlaceholder.classList.add("hidden");
+  } else {
+    videoFrame.removeAttribute("src");
+    videoFrame.classList.add("hidden");
+    videoPlaceholder.classList.remove("hidden");
+  }
 
   renderIngredientsAndSteps(recipe); // Populates scalable ingredients and numbered method steps
   renderRelatedRecipes(recipe); // Populates "You might also like" cards

@@ -303,6 +303,24 @@
 
         </div> <!-- End .detail-body-grid -->
 
+        <section class="recipe-video-section" aria-labelledby="detailVideoHeading">
+          <h2 class="section-title recipe-video-title" id="detailVideoHeading">Recipe video</h2>
+          <div class="recipe-video-frame">
+            <iframe
+              id="detailVideo"
+              class="recipe-video-embed hidden"
+              title="Recipe video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <div class="recipe-video-placeholder" id="detailVideoPlaceholder" role="status">
+              Video coming soon
+            </div>
+          </div>
+        </section>
+
         <!-- YOU MIGHT ALSO LIKE -->
         <section class="related-section" aria-label="You might also like"> <!-- Related recipes row -->
           <h2 class="section-title related-title">You might also like</h2> <!-- Heading -->
