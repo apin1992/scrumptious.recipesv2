@@ -2,7 +2,7 @@
 // Categories used across the navbar, All Recipes filter pills, Homepage cards, and Footer columns
 const CATEGORIES = [ // Begins CATEGORIES array
   { slug: "seasonal", name: "Seasonal", footerLabel: "Seasonal", description: "Recipes tuned to the weather outside and the holidays ahead." }, // Category 1
-  { slug: "vegan", name: "Vegan", footerLabel: "Vegan", description: "Plant-based meals and clever swaps that never taste like compromise." }, // Category 2
+  { slug: "vegetarian", name: "Vegetarian", footerLabel: "Vegetarian", description: "Meat-free meals made with satisfying vegetables, grains, and more." }, // Category 2
   { slug: "desserts", name: "Desserts", footerLabel: "Desserts", description: "Sweet treats, cakes and pastries worth the extra spoon." }, // Category 3
   { slug: "lunch", name: "Lunch", footerLabel: "Lunch", description: "Quick mid-day meals and meal-prep that reheats beautifully." }, // Category 4
   { slug: "dinner", name: "Dinner", footerLabel: "Dinner", description: "Hearty mains and family dinners for the end of the day." }, // Category 5
@@ -101,7 +101,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
     videoId: "aIGPVa0AHhY", // YouTube video ID
     baseServings: 8, // Default serving count for ingredient scaling
-    image: "assets/cinnamon-rolls.webp", // Main cinnamon rolls photo in assets/
+    image: "assets/cinnamon-roll.webp", // Main cinnamon rolls photo in assets/
     summary: "Soft, fluffy homemade cinnamon rolls swirled with buttery cinnamon sugar and topped with rich cream cheese icing.", // Short summary
     ingredients: [ // Scalable ingredient list
       { amount: 4.5, unit: "cups", item: "all-purpose flour (dough)" }, // Dough
@@ -360,6 +360,229 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     ], // Ends steps
     funFact: "Chocolate chip cookies were invented by accident in the 1930s by Ruth Wakefield at the Toll House Inn in Massachusetts, and today they are one of the most popular cookies worldwide." // Fun fact
   }, // Ends Chocolate Chip Cookies
+
+  { // Recipe 9: Lunch / Healthy / Cilantro Lime Chicken
+    id: "cilantro-lime-chicken", // Unique URL slug (#recipe=cilantro-lime-chicken)
+    title: "Cilantro Lime Chicken", // Recipe title
+    categories: ["lunch", "healthy"], // Category slugs
+    tags: ["#Lunch", "#Healthy", "#Mexican", "#Grilling"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "1 hr 30 min", // Total time (includes 1 hr marinade)
+    servingsLabel: "10 Servings", // Display servings label
+    calories: "269 kcal", // Per serving (2,691 kcal total ÷ 10 servings)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "QTTw5zhrVF4", // YouTube video ID
+    baseServings: 10, // Default serving count for ingredient scaling
+    image: "assets/cilantro-lime-chicken.webp", // Update to match your assets/ image filename
+    summary: "Zesty, flavorful grilled chicken marinated in a fresh blend of cilantro, jalapeños, lime juice, and garlic—great on its own, in tacos, or served with rice and sides.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 5, unit: "lbs", item: "chicken breast (cut in half for faster cooking)" },
+      { amount: 4, unit: "", item: "jalapeños" },
+      { amount: 2, unit: "cloves", item: "garlic" },
+      { amount: 1, unit: "bunch", item: "cilantro" },
+      { amount: 0.25, unit: "small", item: "onion" },
+      { amount: 4, unit: "", item: "limes (juiced)" },
+      { amount: 4, unit: "tbsp", item: "white vinegar" },
+      { amount: 3, unit: "tbsp", item: "chicken bouillon" },
+      { amount: 1, unit: "cup", item: "vegetable oil or olive oil" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Get Ready: Gather all your ingredients and juice the limes.",
+      "Blend Marinade: In a blender, combine jalapeños, garlic, onion, cilantro, lime juice, white vinegar, chicken bouillon, and oil. Blend for 1–2 minutes until smooth.",
+      "Marinate Chicken: Place the halved chicken breasts in a large mixing bowl and pour the blended mixture over the chicken, coating evenly.",
+      "Refrigerate: Cover and refrigerate for at least 1 hour—or overnight—for the best flavor.",
+      "Grill: Preheat your grill to medium heat. Grill the chicken for about 7 minutes per side, or until cooked through. (Tip: Grilling works best since the chicken releases water as it cooks.)"
+    ], // Ends steps
+    funFact: "Cilantro and lime have been paired in Latin American cooking since limes arrived in the New World during the Columbian Exchange, and ancient Egyptians, Greeks, and Romans prized cilantro as both a culinary herb and medicine." // Fun fact
+  }, // Ends Cilantro Lime Chicken
+
+  { // Recipe 10: Lunch / Vegetarian / Mexican Squash Sauté
+    id: "mexican-squash-saute", // Unique URL slug (#recipe=mexican-squash-saute)
+    title: "Mexican Squash Sauté", // Recipe title
+    categories: ["lunch", "vegetarian"], // Category slugs
+    tags: ["#Lunch", "#Mexican", "#Vegetarian", "#SideDish"], // Tag pills
+    prepTime: "13 min", // Prep time
+    cookTime: "15 min", // Cook time
+    totalTime: "32 min", // Total time
+    servingsLabel: "2 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "vMuA7k98vyU", // YouTube video ID
+    baseServings: 2, // Default serving count for ingredient scaling
+    image: "assets/mexican-squash-saute.webp", // Update to match your assets/ image filename
+    summary: "Simple, flavorful Mexican calabacitas sautéed with onion, garlic, and fire-roasted tomatoes, topped with fresh queso and sour cream.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "", item: "Mexican squash (or green/Mexican zucchini)" },
+      { amount: 0.25, unit: "", item: "onion, chopped" },
+      { amount: 1, unit: "clove", item: "garlic, chopped" },
+      { amount: 2, unit: "pinches", item: "salt" },
+      { amount: 1, unit: "tsp", item: "chicken bouillon" },
+      { amount: 1, unit: "can", item: "Ro*Tel fire-roasted tomatoes (or 1 chopped fresh tomato)" },
+      { amount: 1, unit: "cup", item: "fresh queso (for topping)" },
+      { amount: 0.5, unit: "cup", item: "sour cream (for topping)" },
+      { amount: 2, unit: "tsp", item: "cooking oil (for sautéing)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Sauté Aromatics: Heat 2 teaspoons of oil in a frying pan over medium heat, then add the chopped garlic and onion and sauté for 1–2 minutes until fragrant. (Optional: Sauté diced chicken with the onion and garlic first and cook through before adding the squash.)",
+      "Cook Mexican Squash: Add the chopped calabacitas to the pan and sauté for 2 minutes.",
+      "Add Tomatoes and Seasoning: Stir in the fire-roasted tomatoes (or chopped fresh tomato), salt, and chicken bouillon, then bring to a boil and lower the heat to a simmer.",
+      "Simmer: Cook for about 15 minutes, stirring occasionally, until the squash is tender.",
+      "Serve: Remove from heat and serve warm topped with fresh queso and sour cream."
+    ], // Ends steps
+    funFact: "Zucchini and Mexican squash are low in calories while offering vitamins A and C, potassium, and fiber to support digestion, vision, and immune health." // Fun fact
+  }, // Ends Mexican Squash Sauté
+
+  { // Recipe 11: Lunch / Dinner / Homemade Pizza
+    id: "homemade-pizza", // Unique URL slug (#recipe=homemade-pizza)
+    title: "Homemade Pizza", // Recipe title
+    categories: ["lunch", "dinner"], // Category slugs
+    tags: ["#Lunch", "#Dinner", "#Italian", "#Baking"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "30 min", // Cook time
+    totalTime: "1 hr 5 min", // Total time
+    servingsLabel: "12 Slices", // Display servings label
+    calories: "180 kcal", // Calories per slice
+    cuisine: "Italian", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "3xOnpNXgzT4", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/pizza.webp", // Update to match your assets/ image filename
+    summary: "Homemade pizza with a crispy or chewy crust, melted mozzarella, and customizable toppings—great for family meals, parties, or freezing ahead.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1.33, unit: "cups", item: "warm water (100–110°F / 38–43°C; keep under 130°F so yeast does not die)" },
+      { amount: 1, unit: "packet", item: "Red Star Platinum instant yeast or Fleischmann's RapidRise instant yeast" },
+      { amount: 1, unit: "tbsp", item: "granulated sugar" },
+      { amount: 0.33, unit: "cup", item: "oil (avocado oil or any cooking oil), plus 4 tsp for brushing dough" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 3.5, unit: "cups", item: "unbleached all-purpose flour" },
+      { amount: 2, unit: "tsps", item: "cornmeal for dusting the pan (optional)" },
+      { amount: 1, unit: "lb", item: "mozzarella cheese" },
+      { amount: 1, unit: "jar", item: "pizza sauce or spaghetti sauce (about 1 cup used)" },
+      { amount: 1, unit: "serving", item: "pepperonis or favorite toppings (wash and pat veggies dry)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Activate Yeast: Stir warm water, yeast, and sugar together in a bowl and let sit for 5–10 minutes until bubbly and doubled.",
+      "Mix Dry Ingredients: Add flour and salt to a large mixing bowl while waiting for the yeast mixture.",
+      "Combine Ingredients: Pour the risen yeast mixture and oil into the flour and mix by hand, spatula, or wooden spoon until a dough forms.",
+      "Knead Dough: Transfer to a floured surface and knead until it is no longer sticky and the dough springs back when you press it with your fingers. Rub a little oil on your hands and coat the dough, then cover with plastic wrap or a kitchen towel.",
+      "Let Dough Rest: Let the dough rest for about 1 hour until doubled in size.",
+      "Prepare Dough for Baking: Make 1 thick-crust pizza or divide into 2 portions for thin crust. Roll out slightly larger than your pan to allow for shrinkage, dust or lightly oil the pan, and transfer the dough.",
+      "Assemble Pizza: Poke random holes in the dough with a fork, brush lightly with olive oil, spread about 5 large spoonfuls of sauce, and add cheese and toppings. Keep toppings light so the cheese stays visible and the crust does not get soggy.",
+      "Bake: Bake at 450°F for about 17–20 minutes for thick crust or 14–16 minutes for thin crust (or bake from frozen at 425°F for about 17 minutes), watching closely for oven differences.",
+      "Serve or Freeze: Serve hot from the oven. To freeze, cool all ingredients completely, wrap in plastic wrap, and freeze flat for 1–2 hours before stacking."
+    ], // Ends steps
+    funFact: "While flatbreads go back to ancient times, modern pizza originated in Naples, Italy, and has since become a global favorite with endless topping combinations." // Fun fact
+  }, // Ends Homemade Pizza
+
+  { // Recipe 12: Healthy / Lunch / Avocado Oil Flour Tortillas
+    id: "avocado-oil-flour-tortillas", // Unique URL slug (#recipe=avocado-oil-flour-tortillas)
+    title: "Avocado Oil Flour Tortillas", // Recipe title
+    categories: ["healthy", "lunch"], // Category slugs
+    tags: ["#Healthy", "#Lunch", "#Mexican", "#Baking"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "45 min", // Total time
+    servingsLabel: "24 Tortillas", // Display servings label
+    calories: "80 kcal", // Calories per tortilla
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "ZX2b9AqW56A", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/avocado-oil-flour-tortillas.webp", // Update to match your assets/ image filename
+    summary: "Soft, flexible homemade flour tortillas made with heart-healthy avocado oil—great for burritos, breakfast wraps, quesadillas, and everyday meals.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 3, unit: "cups", item: "all-purpose flour (unbleached all-purpose flour preferred)" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.33, unit: "cup", item: "avocado oil (plus extra oil for coating dough)" },
+      { amount: 1.25, unit: "cups", item: "warm water (microwaved about 30 seconds)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Measure Dry Ingredients: Add flour, salt, and baking powder to a large mixing bowl (or make a flour volcano on a clean counter with salt and baking powder in the center).",
+      "Measure Oil & Warm Water: Measure out the avocado oil and warm the water (about 30 seconds in the microwave).",
+      "Mix & Knead Dough: Add the avocado oil and warm water to the dry ingredients and mix with a wooden spoon until a dough forms. Knead in the bowl or on a floured counter for about 10–15 minutes until smooth and shiny, then rub a little oil on your hands and the dough ball.",
+      "Rest Dough: Cover with plastic wrap or a clean kitchen towel and rest for at least 30 minutes (or up to a few hours, or overnight covered in plastic wrap).",
+      "Divide & Roll: Divide the dough into 16 portions (per recipe instructions), shape into balls, and roll each out on a floured surface with a rolling pin into a round tortilla.",
+      "Cook Tortillas: Preheat a skillet or griddle over medium heat for 2–3 minutes. Cook each tortilla until bubbles form (about 30 seconds), flip, and cook another 30 seconds until lightly browned spots appear.",
+      "Store Warm & Enjoy: Stack cooked tortillas inside a clean kitchen towel or aluminum foil to keep warm while cooking the rest, and serve with burritos, breakfast wraps, or quesadillas."
+    ], // Ends steps
+    funFact: "Avocado oil brings heart-healthy monounsaturated fats to traditional flour tortillas, giving a modern health-minded twist to a versatile staple used across Mexican and global dishes." // Fun fact
+  }, // Ends Avocado Oil Flour Tortillas
+  { // Recipe 13: Lunch / Dinner / Chicken Milanesas
+    id: "chicken-milanesas", // Unique URL slug (#recipe=chicken-milanesas)
+    title: "Chicken Milanesas", // Recipe title
+    categories: ["lunch", "dinner"], // Category slugs
+    tags: ["#Lunch", "#Dinner", "#Chicken", "#Crispy"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "30 min", // Cook time
+    totalTime: "1 hr", // Total time
+    servingsLabel: "4 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "KqH5NF6K00c", // YouTube video ID
+    baseServings: 4, // Default serving count for ingredient scaling
+    image: "assets/chicken-milanesa.webp", // Update to match your assets/ image filename
+    summary: "Crispy, golden-fried Chicken Milanesas breaded in seasoned Italian breadcrumbs—a traditional Mexican family favorite great with rice, beans, salad, or sandwiches.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "lbs", item: "chicken breast, cut into thin slices" },
+      { amount: 2, unit: "cups", item: "Italian-style bread crumbs (seasoned Italian crumbs recommended)" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.25, unit: "tsp", item: "pepper" },
+      { amount: 4, unit: "cups", item: "oil for frying (avocado oil recommended)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Ingredients: Pour the bread crumbs onto a plate and set aside. In a mixing bowl, beat the eggs with salt and pepper and set aside.",
+      "Slice Chicken Thinly: Slice the chicken breasts in half or into thin cutlets so they cook quickly and evenly without burning.",
+      "Bread the Chicken: Dip each chicken slice into the beaten egg mixture, then coat both sides in bread crumbs. Place on a plate, using parchment paper between layers if stacking or prepping ahead. (Optional: Double-dip in egg and bread crumbs for extra crunch.)",
+      "Pan-Fry: Heat oil in a frying pan over medium heat. Once hot, fry one milanesa at a time for about 3–4 minutes per side until golden brown and crispy.",
+      "Drain & Serve: Transfer cooked milanesas to paper towels to drain excess oil, then serve immediately with your favorite sides or lemon wedges."
+    ], // Ends steps
+    funFact: "Chicken Milanesas trace their roots to Milan, Italy's Cotoletta alla Milanese and were adapted across Mexico and Latin America, where home cooks traditionally used stale bread for crumbs and served the cutlets with rice, beans, salad, or sandwiches." // Fun fact
+  }, // Ends Chicken Milanesas
+
+  { // Recipe 14: American / Baking / Perfect White Bread Dough
+    id: "perfect-white-bread-dough", // Unique URL slug (#recipe=perfect-white-bread-dough)
+    title: "Perfect White Bread Dough", // Recipe title
+    categories: ["breakfast", "lunch"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Baking", "#Bread", "#Breakfast", "#Lunch"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "45 min", // Cook time (includes 2 hr resting/rising time in source)
+    totalTime: "3 hr 15 min", // Total active + resting time
+    servingsLabel: "12 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "", // Add YouTube video ID when available
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/perfect-white-bread-dough.webp", // Update to match your assets/ image filename
+    summary: "Soft, fluffy homemade white bread made with bread flour, dry milk, butter, and a touch of ground ginger—great for sandwiches, toast, or everyday meals.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "pack", item: "active dry yeast" },
+      { amount: 3, unit: "cups", item: "warm water (105–115°F)" },
+      { amount: 3, unit: "tbsp", item: "sugar" },
+      { amount: 1, unit: "pinch", item: "ground ginger" },
+      { amount: 7, unit: "cups", item: "bread flour (plus extra for shaping)" },
+      { amount: 0.5, unit: "cup", item: "dry powder milk" },
+      { amount: 2, unit: "tsp", item: "salt" },
+      { amount: 0.25, unit: "cup", item: "unsalted butter, softened (plus 1/4 cup melted butter for brushing)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Activate Yeast: Combine warm water, sugar, and yeast in a mixing bowl, stir, and let sit for 5–10 minutes until bubbly.",
+      "Mix Dry Ingredients: Combine bread flour, dry milk, salt, and ground ginger in a stand mixer bowl.",
+      "Combine & Knead: Add the activated yeast mixture to the dry ingredients and mix on low speed. Gradually add softened butter, then knead for 10 minutes until soft and elastic.",
+      "First Rise: Place the dough in a greased bowl, cover with plastic wrap and a kitchen towel, and let rise in a warm spot for 1–2 hours until doubled in size. (Tip: In a cool kitchen, warm the oven for 1 minute and turn it off before placing dough inside.)",
+      "Shape Loaves: Punch down the dough, divide into two equal parts, shape into loaves, and place in greased 9×5-inch loaf pans.",
+      "Second Rise: Cover the loaf pans with a kitchen towel and let rise for another 1–2 hours until doubled in size.",
+      "Bake: Preheat oven to 350°F and bake the loaves for 35–40 minutes until golden brown.",
+      "Butter & Cool: Brush immediately with melted butter after baking, remove from pans, and cool completely on a rack before slicing so the loaves do not squish."
+    ], // Ends steps
+    funFact: "Yeast-fermented bread dates back over 6,000 years to ancient Egypt, and white bread became a major American household staple in the 1920s when pre-sliced bread was introduced." // Fun fact
+  }, // Ends Perfect White Bread Dough
 
 ]; // Ends DEFAULT_RECIPES array
 
@@ -1110,7 +1333,7 @@ function renderFooterCategories() { // Populates two side-by-side category colum
   col2.innerHTML = ""; // Clears col 2
 
   const leftOrder = ["seasonal", "desserts", "dinner", "snacks"]; // Left column slugs
-  const rightOrder = ["vegan", "lunch", "breakfast", "healthy"]; // Right column slugs
+  const rightOrder = ["vegetarian", "lunch", "breakfast", "healthy"]; // Right column slugs
 
   leftOrder.forEach((slug) => { // Populates left column
     const cat = CATEGORIES.find((c) => c.slug === slug); // Finds category object
