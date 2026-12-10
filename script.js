@@ -910,6 +910,177 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     funFact: "Gravy traces back to medieval England, with its name coming from the French word “grané,” describing a grainy sauce made from meat drippings." // Fun fact
   }, // Ends Brown Gravy
 
+  { // Recipe 23: Lunch / Breakfast / English Scones
+    id: "english-scones", // Unique URL slug (#recipe=english-scones)
+    title: "English Scones", // Recipe title
+    categories: ["lunch", "breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Lunch", "#Breakfast", "#European", "#Baking"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "30 min", // Total time
+    servingsLabel: "8 Scones", // Display servings label
+    calories: "280 kcal", // Calories per scone
+    cuisine: "European", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "0Hf0L15zhUM", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/english-scones.webp", // Update to match your assets/ image filename
+    summary: "Tender, buttery English scones made with flour, baking powder, buttermilk, and egg—great warm for afternoon tea or breakfast with jam or clotted cream.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "all-purpose flour (plus extra for rolling and cutter)" },
+      { amount: 3, unit: "tsps", item: "baking powder" },
+      { amount: 0.25, unit: "cup", item: "sugar" },
+      { amount: 0.25, unit: "cup", item: "unsalted butter, cut into small cubes (cold butter recommended)" },
+      { amount: 0.33, unit: "cup", item: "buttermilk" },
+      { amount: 0.25, unit: "tsp", item: "salt (for dough)" },
+      { amount: 1, unit: "", item: "egg (for dough)" },
+      { amount: 1, unit: "", item: "egg yolk plus pinch of salt (for egg wash)" },
+      { amount: 1, unit: "serving", item: "favorite jam or jelly (or clotted cream / whipped cream)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Preheat Oven: Preheat the oven to 425°F and line or grease a baking tray (parchment paper or non-stick spray helps prevent sticking).",
+      "Sift Dry Ingredients: Sift the flour, baking powder, sugar, and salt into a large mixing bowl.",
+      "Cut In Butter: Add the cubed unsalted butter and rub with your fingertips until incorporated into the dry mix.",
+      "Combine Dough: Add the buttermilk and egg, mixing gently just until a slightly sticky dough forms without overmixing.",
+      "Roll & Cut: Transfer to a lightly floured surface, dust a rolling pin with a little flour, and roll to an even 2 cm thickness. Dip the cutter in flour, cut out scones, space them about 2 inches apart on the tray (inverting them as placed can help promote even rising), and brush tops with egg wash without brushing the sides.",
+      "Bake & Serve: Bake at 425°F for about 12 minutes, then enjoy warm on the day of baking with your favorite jam, jelly, or cream."
+    ], // Ends steps
+    funFact: "Scones became an afternoon tea staple in Britain in the early 1800s after originating in Scotland as oat dough cooked on a griddle, evolving into oven-baked flour scones paired with jam and cream." // Fun fact
+  }, // Ends English Scones
+
+  { // Recipe 24: Breakfast / Cheesy Bacon Egg Cups
+    id: "cheesy-bacon-egg-cups", // Unique URL slug (#recipe=cheesy-bacon-egg-cups)
+    title: "Cheesy Bacon Egg Cups", // Recipe title
+    categories: ["breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Breakfast", "#Eggs", "#Bacon", "#QuickMeal"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "15 min", // Cook time
+    totalTime: "35 min", // Total time
+    servingsLabel: "8 Egg Cups", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "RZWjei2vwcw", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/cheesy-bacon-egg-cups.webp", // Update to match your assets/ image filename
+    summary: "Fluffy baked Cheesy Bacon Egg Cups made with eggs, milk, shredded cheese, and cooked bacon—great for busy mornings, brunch, or grab-and-go breakfasts.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 6, unit: "", item: "eggs (add 2 more eggs if making a full 12-cup batch)" },
+      { amount: 0.25, unit: "cup", item: "milk (or heavy cream for extra fluffiness)" },
+      { amount: 1, unit: "pinch", item: "salt" },
+      { amount: 1, unit: "pinch", item: "ground pepper" },
+      { amount: 1.5, unit: "cups", item: "shredded cheese (half mixed in, half sprinkled on top)" },
+      { amount: 4, unit: "pieces", item: "cooked bacon, chopped" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Preheat Oven: Preheat your oven to 400°F (200°C).",
+      "Mix Egg Batter: Whisk together eggs, milk (or heavy cream), salt, and pepper in a bowl, then stir in half of the shredded cheese and all of the cooked bacon pieces.",
+      "Prep Muffin Pan: Grease a 12-count muffin pan with non-stick spray or oil (grease 8 cups for the standard 8-cup batch).",
+      "Fill & Top: Scoop the egg mixture into each greased cup about 3/4 full using an ice cream scoop, then sprinkle the remaining shredded cheese on top.",
+      "Bake & Serve: Bake at 400°F for 15 minutes until set and golden brown on top, then serve hot."
+    ], // Ends steps
+    funFact: "Muffin-tin egg bakes gained popularity in the early 2000s as a convenient, portable breakfast option tailored to busy mornings." // Fun fact
+  }, // Ends Cheesy Bacon Egg Cups
+
+  { // Recipe 25: Breakfast / Vegetarian / Breakfast Potatoes
+    id: "breakfast-potatoes", // Unique URL slug (#recipe=breakfast-potatoes)
+    title: "Breakfast Potatoes", // Recipe title
+    categories: ["breakfast", "vegetarian"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Breakfast", "#Vegetarian", "#Potatoes", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "40 min", // Cook time
+    totalTime: "1 hr 10 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "hGm5PBXto4A", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/breakfast-potatoes.webp", // Update to match your assets/ image filename
+    summary: "Crispy, oven-roasted russet breakfast potatoes seasoned with garlic powder, onion powder, salt, and pepper—great alongside eggs and bacon or inside breakfast burritos.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "lbs", item: "russet potatoes, cut into 1/2-inch squares (use 2 baking sheets if scaling to 5 lbs)" },
+      { amount: 3, unit: "tbsps", item: "oil (mix seasonings into oil before tossing for even coverage)" },
+      { amount: 0.5, unit: "tsp", item: "garlic powder" },
+      { amount: 0.5, unit: "tsp", item: "onion powder" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 0.25, unit: "tsp", item: "ground pepper" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Preheat & Prep Pan: Preheat the oven to 425°F and line a baking sheet with parchment paper.",
+      "Cut & Season Potatoes: Wash and cut russet potatoes into 1/2-inch squares, then toss in a bowl with oil, garlic powder, onion powder, salt, and pepper until evenly coated.",
+      "First Bake: Spread the seasoned potatoes evenly on the prepared baking sheet and bake at 425°F for 20 minutes.",
+      "Toss & Crisp: Toss with a spatula, raise the oven temperature to 475°F, and bake for another 15–20 minutes until crispy, watching closely near the end so they do not burn.",
+      "Serve: Cool slightly and serve fresh out of the oven for breakfast plates or breakfast burritos."
+    ], // Ends steps
+    funFact: "Roasted breakfast potatoes anchor American diner plates and appear worldwide in variations like Spanish patatas bravas and Swiss rösti." // Fun fact
+  }, // Ends Breakfast Potatoes
+
+  { // Recipe 26: Breakfast / Scrambled Eggs
+    id: "scrambled-eggs", // Unique URL slug (#recipe=scrambled-eggs)
+    title: "Scrambled Eggs", // Recipe title
+    categories: ["breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Breakfast", "#Eggs", "#MealPrep", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "19 min", // Cook time
+    totalTime: "29 min", // Total time
+    servingsLabel: "12 Burritos", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "PubWI88nGvU", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/scrambled-eggs.webp", // Update to match your assets/ image filename
+    summary: "Soft, fluffy scrambled eggs cooked low and slow with milk or heavy cream—ideal for breakfast burritos, weekly meal prep, toast, or wraps.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 14, unit: "", item: "eggs" },
+      { amount: 0.25, unit: "tsp", item: "ground pepper" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 2, unit: "tsps", item: "whole milk or heavy cream" },
+      { amount: 3, unit: "tsps", item: "oil (2–3 tsp for pan)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Whisk Eggs: Crack eggs into a mixing bowl, add salt, pepper, and milk (or heavy cream), and whisk until smooth and well combined.",
+      "Heat Pan: Warm 2–3 teaspoons of oil in a medium-sized pan over medium-low heat.",
+      "Cook Low & Slow: Pour in the egg mixture and cook over low heat, gently pushing eggs from the edges toward the center with a spatula so they stay tender and do not burn.",
+      "Serve or Prep: Remove from heat once fluffy and cooked through, then wrap into breakfast burritos, add cheese/bacon/veggies, or store for make-ahead meals."
+    ], // Ends steps
+    funFact: "Breakfast burritos adapt traditional Mexican burritos into a portable morning favorite in the U.S., and cooked scrambled eggs freeze well for quick make-ahead meals." // Fun fact
+  }, // Ends Scrambled Eggs
+
+  { // Recipe 27: Breakfast / Breakfast Burritos
+    id: "breakfast-burritos", // Unique URL slug (#recipe=breakfast-burritos)
+    title: "Breakfast Burritos", // Recipe title
+    categories: ["breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Breakfast", "#MealPrep", "#Burritos", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time (assembly)
+    cookTime: "0 min", // Cook time (uses pre-cooked fillings; ~2–3 min if reheating)
+    totalTime: "10 min", // Total time
+    servingsLabel: "12 Burritos", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "YXL0ZZhnDCw", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/breakfast-burritos.webp", // Update to match your assets/ image filename
+    summary: "Hearty, customizable breakfast burritos wrapped in flour tortillas with scrambled eggs, crispy breakfast potatoes, bacon, and shredded cheese—great for meal prep or freezing.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "batch", item: "breakfast potatoes" },
+      { amount: 1, unit: "batch", item: "bacon" },
+      { amount: 1, unit: "batch", item: "scrambled eggs" },
+      { amount: 1, unit: "batch", item: "flour tortillas (homemade or store-bought)" },
+      { amount: 2.5, unit: "cups", item: "shredded melting cheese (2–3 cups)" },
+      { amount: 1, unit: "gallon", item: "freezer Ziploc bag (or foil/plastic wrap if freezing)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Components: Have your breakfast potatoes, scrambled eggs, chopped bacon, shredded cheese, and flour tortillas ready.",
+      "Fill Tortilla: Place a flour tortilla on a plate and spoon about 2 spoonfuls of scrambled eggs and 2 spoonfuls of breakfast potatoes in the center, then top with about 1 strip's worth of chopped bacon and a sprinkle of shredded cheese.",
+      "Fold & Roll: Fold the sides of the tortilla inward and roll tightly into a burrito.",
+      "Freeze or Reheat: For meal prep, wrap tightly in foil or plastic wrap and store in a gallon freezer bag; reheat directly from frozen in the microwave with no thawing needed, or add optional salsa, avocado, onions, or peppers when serving."
+    ], // Ends steps
+    funFact: "Breakfast burritos adapt traditional Mexican burritos into a portable morning staple in the U.S., and wrapping batches in foil or plastic wrap lets you freeze them and microwave straight from frozen." // Fun fact
+  }, // Ends Breakfast Burritos
+
 ]; // Ends DEFAULT_RECIPES array
 
 /* ==================== ABOUT US DATA (GINA, MOM, MARTIN) ==================== */
