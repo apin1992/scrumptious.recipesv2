@@ -584,6 +584,332 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     funFact: "Yeast-fermented bread dates back over 6,000 years to ancient Egypt, and white bread became a major American household staple in the 1920s when pre-sliced bread was introduced." // Fun fact
   }, // Ends Perfect White Bread Dough
 
+  { // Recipe 15: Lunch / Dinner / Shredded Beef Rolled Tacos
+    id: "shredded-beef-rolled-tacos", // Unique URL slug (#recipe=shredded-beef-rolled-tacos)
+    title: "Shredded Beef Rolled Tacos", // Recipe title
+    categories: ["lunch", "dinner"], // Category slugs
+    tags: ["#Lunch", "#Dinner", "#Mexican", "#PartyFood"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "40 min", // Total time
+    servingsLabel: "20 Flautas", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "ZrrFLleWejI", // YouTube video ID
+    baseServings: 20, // Default serving count for ingredient scaling
+    image: "assets/rolled-tacos.webp", // Update to match your assets/ image filename
+    summary: "Crispy, golden-fried shredded beef rolled tacos (flautas) seasoned with cumin and chili powder, served hot with cheese, lettuce, sour cream, and salsa.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "cooked shredded beef" },
+      { amount: 20, unit: "", item: "corn tortillas" },
+      { amount: 1, unit: "cup", item: "shredded cheese" },
+      { amount: 1, unit: "cup", item: "sour cream" },
+      { amount: 2, unit: "cups", item: "shredded lettuce" },
+      { amount: 1, unit: "", item: "potato, cooked and mashed" },
+      { amount: 0.5, unit: "cup", item: "onion, diced" },
+      { amount: 2, unit: "cloves", item: "garlic, minced" },
+      { amount: 1, unit: "tsp", item: "ground cumin" },
+      { amount: 1, unit: "tsp", item: "chili powder" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "serving", item: "salt and pepper to taste" },
+      { amount: 1, unit: "liter", item: "vegetable oil for frying" },
+      { amount: 1, unit: "serving", item: "optional toppings: salsa, sour cream, guacamole, diced tomatoes" },
+      { amount: 1, unit: "box", item: "toothpicks (for securing while frying; remove before serving)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prepare Filling: Heat a little oil in a skillet over medium heat and sauté diced onion and minced garlic until soft. Stir in cooked shredded beef, ground cumin, chili powder, salt, and pepper, cooking until heated through and combined.",
+      "Warm Tortillas: Place corn tortillas in a plastic bag and microwave for 1–2 minutes so they stay pliable and do not crack when rolled.",
+      "Assemble Flautas: Spoon beef mixture and a sprinkle of cheese onto each tortilla, roll tightly, and secure with a toothpick.",
+      "Fry in Batches: Heat oil in a pan over medium-high heat and fry rolled tacos in batches until golden and crispy, turning occasionally for even browning. Drain on paper towels.",
+      "Serve: Remove toothpicks carefully before serving, then top with shredded lettuce, cheese, sour cream, salsa, guacamole, or diced tomatoes."
+    ], // Ends steps
+    funFact: "“Rolled tacos” is the English name for “flautas” (meaning “flutes”), referring to their long rolled shape—traditionally made with corn tortillas in Mexico and enjoyed with a variety of fillings and toppings." // Fun fact
+  }, // Ends Shredded Beef Rolled Tacos
+
+  { // Recipe 16: Lunch / Dinner / Red Rice
+    id: "red-rice", // Unique URL slug (#recipe=red-rice)
+    title: "Red Rice", // Recipe title
+    categories: ["lunch", "dinner"], // Category slugs
+    tags: ["#Lunch", "#Dinner", "#Mexican", "#SideDish"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "25 min", // Cook time
+    totalTime: "39 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "GcGUhh-OoPw", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/red-rice.webp", // Update to match your assets/ image filename
+    summary: "Traditional Mexican red rice (arroz rojo) toasted in oil with onion and garlic, then simmered in tomato sauce and chicken bouillon—a classic side for everyday meals or gatherings.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "rice" },
+      { amount: 4, unit: "cups", item: "water" },
+      { amount: 1, unit: "clove", item: "garlic, chopped" },
+      { amount: 0.25, unit: "", item: "onion" },
+      { amount: 1, unit: "can (8 oz)", item: "tomato sauce (Hunts tomato sauce with basil, garlic, and oregano used)" },
+      { amount: 3, unit: "tsp", item: "chicken bouillon" },
+      { amount: 2, unit: "tsp", item: "oil (for toasting rice)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Heat Pan & Toast Rice: Heat a frying pan over medium heat, add 2 teaspoons of oil, and stir in the rice frequently to toast evenly.",
+      "Sauté Aromatics: After a few minutes, add the chopped garlic and onion and stir for 2–3 minutes until fragrant.",
+      "Add Sauce, Water & Bouillon: Pour in the tomato sauce, 4 cups of water, and chicken bouillon, stirring to combine, then bring to a boil.",
+      "Simmer Covered: Once boiling, cover with a lid, turn the heat to low, and simmer for 10–15 minutes until the rice is cooked and liquid is absorbed. (Tip: Do not stir once covered and turned down, and let it rest a few minutes before fluffing so it does not turn mushy.)",
+      "Fluff & Serve: Remove from heat, fluff gently with a fork, and serve warm."
+    ], // Ends steps
+    funFact: "Known as “Arroz Rojo” in Mexico, red rice is a staple side dish at family tables and festive occasions, getting its color from tomato sauce and optional heat from chopped chili peppers." // Fun fact
+  }, // Ends Red Rice
+
+  { // Recipe 17: Lunch / Vegetarian / Chipotle Mushroom Fajitas
+    id: "chipotle-mushroom-fajitas", // Unique URL slug (#recipe=chipotle-mushroom-fajitas)
+    title: "Chipotle Mushroom Fajitas", // Recipe title
+    categories: ["lunch", "vegetarian", "dinner"], // Category slugs
+    tags: ["#Lunch", "#Vegetarian", "#Mexican", "#Healthy"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "40 min", // Cook time
+    totalTime: "1 hr 4 min", // Total time
+    servingsLabel: "4 Servings", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "L91UpulhUhs", // YouTube video ID
+    baseServings: 4, // Default serving count for ingredient scaling
+    image: "assets/chipotle-mushroom-fajitas.webp", // Update to match your assets/ image filename
+    summary: "Smoky, savory chipotle mushroom fajitas made with portabella mushrooms, bell peppers, and onions marinated in chipotle sauce—great with tortillas, guacamole, and toppings.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "large", item: "portabella mushrooms, stems removed and sliced into long strips" },
+      { amount: 1, unit: "", item: "red bell pepper, seeded and sliced into long strips" },
+      { amount: 1, unit: "", item: "green bell pepper, seeded and sliced into long strips" },
+      { amount: 1, unit: "", item: "orange or yellow bell pepper, seeded and sliced into long strips" },
+      { amount: 0.5, unit: "", item: "yellow or white onion, quartered slices" },
+      { amount: 2, unit: "tbsps", item: "oil (avocado oil recommended)" },
+      { amount: 1, unit: "can (220g)", item: "La Costeña salsa de chipotle" },
+      { amount: 1, unit: "serving", item: "avocado oil spray (for baking)" },
+      { amount: 1, unit: "gallon", item: "Ziploc bag (for marinating)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Marinade Base: Add 2 tablespoons of avocado oil and the full 220g can of La Costeña salsa de chipotle to a 1-gallon Ziploc bag.",
+      "Slice Vegetables: Wash and slice the portabella mushrooms (remove stems first), red, green, and orange/yellow bell peppers into long strips, and slice the onion into 4–5 rounds then cut into quarters.",
+      "Marinate & Preheat: Add all sliced vegetables to the Ziploc bag, seal, and shake for 1–2 minutes until well coated. Let sit for 20 minutes while preheating your oven to 425°F.",
+      "Bake: Spread the marinated vegetable mixture evenly on a parchment-lined baking sheet, lightly spray with avocado oil spray, and bake at 425°F for about 30 minutes.",
+      "Rest & Serve: Remove from the oven, cover with aluminum foil for 5–10 minutes to keep the vegetables juicy, and serve with warm tortillas, guacamole, and your favorite fajita toppings."
+    ], // Ends steps
+    funFact: "Portabella mushrooms bring a meaty texture and umami richness with a smaller land and water footprint than traditional livestock, while chipotle peppers get their smoky depth from dried, smoked jalapeños (from the Nahuatl word “chilpoctli”)." // Fun fact
+  }, // Ends Chipotle Mushroom Fajitas
+
+  { // Recipe 18: Lunch / Healthy / Lentil Soup
+    id: "lentil-soup", // Unique URL slug (#recipe=lentil-soup)
+    title: "Lentil Soup", // Recipe title
+    categories: ["lunch", "healthy", "dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Lunch", "#Healthy", "#Mexican", "#Soup"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "45 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "6U1lLjQMTl8", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/lentils.webp", // Update to match your assets/ image filename
+    summary: "Hearty, nutritious lentil soup simmered with onion, garlic, celery, tomato, and chicken bouillon—great for everyday meals, cozy nights, or meal prep.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "lb", item: "uncooked lentils" },
+      { amount: 8, unit: "cups", item: "water" },
+      { amount: 2, unit: "tsp", item: "oil" },
+      { amount: 1, unit: "", item: "tomato, chopped into small cubes" },
+      { amount: 2, unit: "stalks", item: "celery, chopped" },
+      { amount: 0.25, unit: "", item: "onion, chopped" },
+      { amount: 1, unit: "clove", item: "garlic, chopped" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 4, unit: "tsp", item: "chicken bouillon" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Sauté Aromatics: Heat 2 teaspoons of oil in a large pot over medium heat. Once hot, add the chopped onion and garlic and sauté for 1 minute.",
+      "Add Celery: Stir in the chopped celery and sauté for 2 minutes until the onion and celery look shiny and slightly translucent.",
+      "Add Tomatoes: Stir in the chopped tomato and cook for 1 more minute.",
+      "Add Lentils and Liquids: Add the lentils, water, salt, and chicken bouillon, then bring to a boil.",
+      "Simmer: Lower the heat to low and cover the pot with a small crack for steam to escape. Simmer for 10–15 minutes until the lentils are soft and tender when pressed with a spoon or fork.",
+      "Cool and Serve: Turn off the heat and let the soup sit for a few minutes to cool slightly before serving."
+    ], // Ends steps
+    funFact: "Lentils have been cultivated for over 9,000 years as one of the earliest domesticated crops, and they pack protein, fiber, iron, and folate across green, brown, red, and black varieties." // Fun fact
+  }, // Ends Lentil Soup
+
+  { // Recipe 19: Lunch / Dinner / Spicy Chicken Wraps
+    id: "spicy-chicken-wraps", // Unique URL slug (#recipe=spicy-chicken-wraps)
+    title: "Spicy Chicken Wraps", // Recipe title
+    categories: ["lunch", "dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Lunch", "#Dinner", "#Chicken", "#Wraps"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "15 min", // Cook time
+    totalTime: "45 min", // Total time
+    servingsLabel: "2 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Chinese", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "HHcwn3PLwB0", // YouTube video ID
+    baseServings: 2, // Default serving count for ingredient scaling
+    image: "assets/spicy-chicken-wraps.webp", // Update to match your assets/ image filename
+    summary: "Quick, savory Spicy Chicken Wraps with serrano heat, bell peppers, basil, soy sauce, dark brown sugar, and fresh lime—great in lettuce wraps or over rice.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "tsp", item: "vegetable oil (avocado oil recommended)" },
+      { amount: 3, unit: "", item: "green onions, chopped (plus 2 green onions chopped for garnish)" },
+      { amount: 0.25, unit: "", item: "red bell pepper, sliced into long strips and cut in half" },
+      { amount: 2, unit: "cloves", item: "garlic, chopped" },
+      { amount: 1, unit: "lb", item: "chicken breast (about 2 large chicken breasts), chopped into small pieces" },
+      { amount: 1, unit: "", item: "serrano pepper (add 1 more for extra spice, or remove seeds for less heat)" },
+      { amount: 2, unit: "tsp", item: "dark brown sugar" },
+      { amount: 4, unit: "tsp", item: "soy sauce" },
+      { amount: 0.25, unit: "tsp", item: "black pepper" },
+      { amount: 1, unit: "cup", item: "basil, chopped" },
+      { amount: 0.5, unit: "", item: "lime juice" },
+      { amount: 4, unit: "", item: "limes cut into wedges (for garnishing)" },
+      { amount: 1, unit: "tsp", item: "salt (or 2 tsp fish sauce)" },
+      { amount: 1, unit: "head", item: "lettuce (for lettuce wraps)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Ingredients: Wash and chop the vegetables. Chop garlic and green onions into small pieces, slice bell pepper into long strips and halve them, chop basil, and cut limes into 4 wedges. Chop chicken breast into small pieces and stir together soy sauce and dark brown sugar.",
+      "Cook Veggies: Heat oil in a skillet, add chopped green onions and garlic, and sauté for 1 minute until the garlic looks shiny. Stir in chopped chiles for 30 seconds, then bell pepper for 30 seconds, and transfer the veggies to a plate.",
+      "Cook Chicken: Return the skillet to the stove, add the chopped chicken, and cook for about 5 minutes until done.",
+      "Combine & Finish: Return the green onion mixture to the pan along with the soy sauce mixture, black pepper, and salt (or fish sauce), stirring to coat. Remove from heat and stir in chopped basil and lime juice.",
+      "Serve: Spoon onto lettuce leaves with a lime wedge, garnish with chopped green onions (or optional chopped walnuts), or serve over rice."
+    ], // Ends steps
+    funFact: "Basil adds bright aroma and rich flavor to the dish and is prized for its anti-inflammatory properties." // Fun fact
+  }, // Ends Spicy Chicken Wraps
+
+  { // Recipe 20: Dinner / Red Beef Tamales
+    id: "red-beef-tamales", // Unique URL slug (#recipe=red-beef-tamales)
+    title: "Red Beef Tamales", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Dinner", "#Mexican", "#Tamales", "#HolidayMeals"], // Tag pills
+    prepTime: "2 hr", // Prep time
+    cookTime: "8 hr", // Cook time
+    totalTime: "10 hr 10 min", // Total time (includes 10 min resting time)
+    servingsLabel: "1 Dozen", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Hard", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "DFHn0xYNptM", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/red-beef-tamales.webp", // Update to match your assets/ image filename
+    summary: "Traditional Red Beef Tamales with fluffy masa, savory strained New Mexico red chile sauce, and tender shredded beef steamed in corn husks—great for gatherings, holidays, or batch freezing.", // Short summary
+    ingredients: [ // Scalable ingredient list (Masa, Red Chile, Meat, and Other)
+      { amount: 20, unit: "lbs", item: "masa para tamales sin preparar (unprepared tamale masa at room temperature)" },
+      { amount: 2, unit: "lbs", item: "manteca morreal or animal lard (vegetable lard substitute makes tamales less fluffy)" },
+      { amount: 7, unit: "tsps", item: "salt for masa (6–8 tsp or to taste)" },
+      { amount: 4, unit: "tsps", item: "garlic powder (for masa)" },
+      { amount: 2, unit: "tsps", item: "baking powder (for masa)" },
+      { amount: 0.5, unit: "tsp", item: "baking soda (for masa)" },
+      { amount: 2, unit: "tbsps", item: "chicken bouillon (or miso for vegan substitute if not using meat cooking liquid)" },
+      { amount: 2.5, unit: "cups", item: "lukewarm water for masa (2–3 cups; never hot so raising agents stay active)" },
+      { amount: 2, unit: "bags", item: "New Mexico red chile pods, stemmed and seeded" },
+      { amount: 1, unit: "", item: "white or yellow medium onion (or 1/2 large onion) for red chile" },
+      { amount: 4, unit: "cloves", item: "garlic (for red chile)" },
+      { amount: 0.5, unit: "tsp", item: "dried oregano (for red chile)" },
+      { amount: 3, unit: "tsps", item: "salt (for red chile)" },
+      { amount: 1, unit: "tsp", item: "ground cumin (for red chile)" },
+      { amount: 2, unit: "tsps", item: "chicken bouillon (for red chile)" },
+      { amount: 1, unit: "tsp", item: "black pepper (for red chile)" },
+      { amount: 2, unit: "", item: "green bell peppers (for red chile)" },
+      { amount: 1, unit: "stalk", item: "celery (for red chile)" },
+      { amount: 2, unit: "tsps", item: "oil (for red chile)" },
+      { amount: 2.5, unit: "cups", item: "water for red chile (2–3 cups, about 1 cup per blender batch)" },
+      { amount: 10, unit: "lbs", item: "beef for shredding (such as pot roast or roast beef chunks)" },
+      { amount: 2, unit: "cloves", item: "garlic (for meat)" },
+      { amount: 1, unit: "", item: "white or yellow medium onion (or 1/2 large onion) for meat" },
+      { amount: 1, unit: "stalk", item: "celery (for meat)" },
+      { amount: 1, unit: "serving", item: "carrot or a handful of bite-size carrots (for meat)" },
+      { amount: 2, unit: "tsps", item: "salt (for meat)" },
+      { amount: 1, unit: "tsp", item: "pepper (for meat)" },
+      { amount: 2, unit: "", item: "bay leaves (2 large or 3 medium)" },
+      { amount: 3, unit: "cups", item: "water (for cooking meat)" },
+      { amount: 3, unit: "packs", item: "corn husks" },
+      { amount: 1, unit: "gallon", item: "freezer-safe Ziploc bags (about 12 tamales per bag for freezing)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Cook Meat (Day 1): Place beef chunks in a large baking pan with 2 garlic cloves, 1 medium (or 1/2 large) onion, 1 celery stalk, carrots, 2 tsp salt, 1 tsp pepper, 2–3 bay leaves, and 3 cups water. Bake at 200°F for 8–10 hours (or overnight / pressure cooker) until fork-tender, then shred and set aside to cool.",
+      "Soak Chiles & Husks (Day 1): Remove stems and seeds from the New Mexico chiles, submerge in a large pot of water under a weighted lid for 6–8 hours or overnight so they soften evenly. In a sink or large bucket, submerge 3 packs of corn husks under a weighted lid so they stay underwater.",
+      "Make Red Chile Sauce (Day 2): Blend soaked chiles with the chile aromatics, chicken bouillon, and water in batches (about 5 minutes per blender load, ~3 batches total), then strain thoroughly. Warm 2 tsp oil in a large pan over medium heat, remove from heat, pour in the strained chile, and stir continuously over medium heat for 5–10 minutes until darkened and boiling, then remove from heat.",
+      "Combine Beef & Chile: Mix the shredded beef with the red chile sauce and let cool while preparing the masa.",
+      "Make Masa: Beat lard in an electric mixer on level 2–3 for about 15 minutes until fluffy. Add room-temperature masa, remaining masa seasonings, and fluffy lard to a large bowl, then mix by hand for 10–20 minutes with 2–3 cups lukewarm water until light and fluffy (a small test piece should float for a couple of seconds).",
+      "Rinse Husks & Assemble: Rinse each corn husk individually to remove silk, dirt, or debris and drain. Spread a spoonful of masa onto a husk, add a scoop of red chile beef, fold both sides in, fold the tail end toward the seam, and pack into a bag or container.",
+      "Steam & Freeze: Stand tamales in a double steamer pot over water (with a penny in the bottom water to listen for boiling—refill if silent), cover with leftover husks or a kitchen/paper towel to trap moisture, and steam over medium heat for 25–35 minutes. Freeze uncooked tamales (about 12 per bag) for up to 6 months and steam frozen for 45–60 minutes, or thaw cooked frozen tamales in the fridge before steaming warm."
+    ], // Ends steps
+    funFact: "Tamales trace back to ancient Mesoamerican civilizations like the Maya and Aztecs as practical, portable food for travelers and warriors, and remain a staple for holidays and family gatherings like Christmas and Día de los Muertos." // Fun fact
+  }, // Ends Red Beef Tamales
+
+  { // Recipe 21: Dinner / Creamy Mashed Potatoes
+    id: "creamy-mashed-potatoes", // Unique URL slug (#recipe=creamy-mashed-potatoes)
+    title: "Creamy Mashed Potatoes", // Recipe title
+    categories: ["dinner"], // Category slugs
+    tags: ["#Dinner", "#ComfortFood", "#SideDish", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "25 min", // Cook time
+    totalTime: "45 min", // Total time (includes 5 min resting time)
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "y1KhAz258jU", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/mashed-potatoes.webp", // Update to match your assets/ image filename
+    summary: "Smooth, buttery mashed potatoes made with russet potatoes, butter, heavy cream, salt, pepper, and optional garlic powder—a classic comfort side dish.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 8, unit: "servings", item: "russet potatoes (peeled and cut into evenly sized chunks; ~4–5 lbs)" },
+      { amount: 1, unit: "stick", item: "butter (plus optional pinch of nutmeg or drizzle of truffle oil)" },
+      { amount: 0.5, unit: "cup", item: "heavy cream (plus extra heavy cream or milk to adjust consistency if needed)" },
+      { amount: 1, unit: "tsp", item: "salt (adjust to taste)" },
+      { amount: 0.5, unit: "tsp", item: "ground pepper" },
+      { amount: 0.5, unit: "tsp", item: "garlic powder (optional)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prepare the Potatoes: Wash and peel the russet potatoes, then cut them into evenly sized chunks so they cook uniformly.",
+      "Boil the Potatoes: Place the cut potatoes in a large pot, cover with water, bring to a boil, and boil for about 20 minutes until fork-tender.",
+      "Drain and Mash: Turn off the heat, drain the water, return the potatoes to the pot, and mash with a potato masher (or heavy-duty plastic cup) without over-mashing so they do not become gluey.",
+      "Add Butter, Cream & Seasonings: Stir in the stick of butter, heavy cream, salt, ground pepper, and optional garlic powder until combined. (Tip: Briefly use a hand mixer only if you want an extra-smooth finish without lumps.)",
+      "Gentle Reheat & Adjust: Return the pot to medium heat, stirring occasionally to absorb flavors without burning, and add a splash more heavy cream or milk if you want a looser consistency.",
+      "Serve Warm: Spoon into a serving dish (or portion with an ice cream scoop) and serve warm—great on its own or with gravy."
+    ], // Ends steps
+    funFact: "Potatoes supply potassium and have been a global food staple for centuries, while mashed potatoes are believed to have originated in the United Kingdom in the late 17th century." // Fun fact
+  }, // Ends Creamy Mashed Potatoes
+
+  { // Recipe 22: Dinner / Brown Gravy
+    id: "brown-gravy", // Unique URL slug (#recipe=brown-gravy)
+    title: "Brown Gravy", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Dinner", "#ComfortFood", "#Sauce", "#American"], // Tag pills
+    prepTime: "5 min", // Prep time
+    cookTime: "10 min", // Cook time
+    totalTime: "15 min", // Total time
+    servingsLabel: "8 Servings (1/4 cup each)", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "irjzGkwbT08", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/brown-gravy.webp", // Update to match your assets/ image filename
+    summary: "Rich, savory dark brown gravy made with beef broth, Worcestershire sauce, garlic powder, and cornstarch—great over mashed potatoes, roasted meats, or holiday sides.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "beef broth" },
+      { amount: 2, unit: "tsps", item: "Worcestershire sauce" },
+      { amount: 2, unit: "tsps", item: "garlic powder" },
+      { amount: 1, unit: "pinch", item: "ground pepper" },
+      { amount: 0.5, unit: "tsp", item: "salt (adjust to taste based on broth saltiness)" },
+      { amount: 0.5, unit: "cup", item: "water (for mixing cornstarch slurry)" },
+      { amount: 3, unit: "tsps", item: "cornstarch" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prepare the Broth: Add the beef broth to a small saucepan over medium heat and bring to a boil.",
+      "Add Seasonings: Stir in garlic powder, salt, ground pepper, and Worcestershire sauce until well combined.",
+      "Mix Cornstarch Slurry: Whisk water and cornstarch together in a glass until completely smooth with no lumps.",
+      "Thicken the Gravy: Slowly pour the cornstarch mixture into the saucepan while stirring constantly. Lower heat to low and cook for 2–5 minutes until thickened to your liking (add a splash of water to thin or a little extra cornstarch to thicken).",
+      "Serve Warm: Remove from heat and pour hot over mashed potatoes, meat, or dinner sides."
+    ], // Ends steps
+    funFact: "Gravy traces back to medieval England, with its name coming from the French word “grané,” describing a grainy sauce made from meat drippings." // Fun fact
+  }, // Ends Brown Gravy
+
 ]; // Ends DEFAULT_RECIPES array
 
 /* ==================== ABOUT US DATA (GINA, MOM, MARTIN) ==================== */
