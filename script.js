@@ -41,14 +41,14 @@ function initThemeToggle() {
 }
 
 
-/* ==================== RECIPES DATA (1 PLACEHOLDER PER CATEGORY) ==================== */
+/* ==================== RECIPE DATA ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
 const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
 { // Recipe 1: Breakfast / Coffee Cake
     id: "sour-cream-cinnamon-cake", // Unique URL slug (#recipe=sour-cream-cinnamon-cake)
     title: "Sour Cream Cinnamon Cake", // Recipe title
-    category: "breakfast", // Matches breakfast category slug
-    tags: ["#Breakfast", "#Baking", "#CoffeeCake"], // Tag pills
+    categories: ["desserts", "seasonal"], // Category slugs
+    tags: ["#Desserts", "#Baking", "#CoffeeCake"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "40 min", // Cook time (matches 350°F for ~40 min in instructions)
     totalTime: "50 min", // Total time
@@ -90,7 +90,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 2: Dessert (featured on Home hero)
     id: "homemade-cinnamon-rolls", // Unique URL slug (#recipe=homemade-cinnamon-rolls)
     title: "Homemade Cinnamon Rolls", // Recipe title
-    category: "desserts", // Matches desserts category slug
+    categories: ["desserts", "seasonal"], // Category slugs
     tags: ["#Desserts", "#Baking", "#Family-Favorite"], // Tag pills
     prepTime: "30 min", // Prep time
     cookTime: "25 min", // Cook time
@@ -139,7 +139,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 3: Lunch / Kid-Friendly Snack
     id: "octopus-hotdogs", // Unique URL slug (#recipe=octopus-hotdogs)
     title: "Octopus Hotdogs", // Recipe title
-    category: "lunch", // Matches lunch category slug
+    categories: ["lunch", "snacks"], // Category slugs
     tags: ["#Lunch", "#Kid-Friendly", "#Quick"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "15 min", // Cook time
@@ -173,7 +173,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 4: Lunch / Mexican Classic
     id: "beef-milanesas", // Unique URL slug (#recipe=beef-milanesas)
     title: "Beef Milanesas", // Recipe title
-    category: "lunch", // Matches lunch category slug
+    categories: ["lunch", "dinner"], // Category slugs
     tags: ["#Lunch", "#Mexican", "#Family-Favorite"], // Tag pills
     prepTime: "30 min", // Prep time
     cookTime: "30 min", // Cook time
@@ -207,7 +207,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 5: Dinner / Italian Comfort Classic
     id: "classic-beef-lasagna", // Unique URL slug (#recipe=classic-beef-lasagna)
     title: "Classic Beef Lasagna", // Recipe title
-    category: "dinner", // Matches dinner category slug
+    categories: ["dinner"], // Category slugs
     tags: ["#Dinner", "#Italian", "#ComfortFood"], // Tag pills
     prepTime: "30 min", // Prep time
     cookTime: "1 hr", // Cook time
@@ -250,7 +250,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 6: Breakfast / Fluffy Buttermilk Pancakes
     id: "fluffy-buttermilk-pancakes", // Unique URL slug (#recipe=fluffy-buttermilk-pancakes)
     title: "Fluffy Buttermilk Pancakes", // Recipe title
-    category: "breakfast", // Matches breakfast category slug
+    categories: ["breakfast"], // Category slugs
     tags: ["#Breakfast", "#Quick", "#Family-Favorite"], // Tag pills
     prepTime: "15 min", // Prep time
     cookTime: "20 min", // Cook time
@@ -288,7 +288,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 7: Breakfast / Mom's French Toast
     id: "moms-french-toast", // Unique URL slug (#recipe=moms-french-toast)
     title: "Mom's French Toast", // Recipe title
-    category: "breakfast", // Matches breakfast category slug
+    categories: ["breakfast"], // Category slugs
     tags: ["#Breakfast", "#Quick", "#Family-Favorite"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "15 min", // Cook time
@@ -325,7 +325,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 8: Dessert / Chocolate Chip Cookies
     id: "chocolate-chip-cookies", // Unique URL slug (#recipe=chocolate-chip-cookies)
     title: "Chocolate Chip Cookies", // Recipe title
-    category: "desserts", // Matches desserts category slug
+    categories: ["desserts"], // Category slugs
     tags: ["#Desserts", "#Baking", "#Quick"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "40 min", // Total batch bake time across trays
@@ -503,14 +503,17 @@ function addRecipe(newRecipeInput) { // Adds a normalized recipe object to the t
     .replace(/^-+|-+$/g, ""); // Trims leading/trailing hyphens
 
   const uniqueId = newRecipeInput.id || `${slugBase}-${Date.now().toString().slice(-4)}`; // Ensures unique ID
+  const categories = Array.isArray(newRecipeInput.categories) && newRecipeInput.categories.length > 0
+    ? newRecipeInput.categories.map((category) => String(category).toLowerCase())
+    : [(newRecipeInput.category || "dinner").toLowerCase()];
 
   const recipeToAdd = { // Normalized recipe object
     id: uniqueId, // Unique ID for URL (#recipe=<id>)
     title: newRecipeInput.title || "Untitled Recipe", // Title
-    category: (newRecipeInput.category || "dinner").toLowerCase(), // Category slug
+    categories, // Category slugs
     tags: Array.isArray(newRecipeInput.tags) && newRecipeInput.tags.length > 0 // Uses custom tags if provided
       ? newRecipeInput.tags // Custom tags
-      : [`#${capitalizeWord(newRecipeInput.category || "Dinner")}`], // Default tag
+      : [`#${capitalizeWord(categories[0])}`], // Default tag
     prepTime: newRecipeInput.prepTime || "10 min", // Prep time
     cookTime: newRecipeInput.cookTime || "15 min", // Cook time
     difficulty: newRecipeInput.difficulty || "Easy", // Difficulty
@@ -563,7 +566,16 @@ function loadRecipesFromStorage() { // Loads recipes from localStorage or falls 
     const raw = localStorage.getItem(STORAGE_KEY); // Reads storage
     if (!raw) return DEFAULT_RECIPES.map((r) => ({ ...r })); // Returns defaults if empty
     const parsed = JSON.parse(raw); // Parses JSON
-    return Array.isArray(parsed) && parsed.length > 0 ? parsed : DEFAULT_RECIPES.map((r) => ({ ...r })); // Validates array
+    if (!Array.isArray(parsed) || parsed.length === 0) return DEFAULT_RECIPES.map((r) => ({ ...r }));
+    return parsed.map((recipe) => {
+      if (Array.isArray(recipe.categories)) return recipe;
+      const defaultRecipe = DEFAULT_RECIPES.find((item) => item.id === recipe.id);
+      const defaultCategories = defaultRecipe ? getRecipeCategories(defaultRecipe) : [];
+      const categories = defaultCategories[0] === recipe.category
+        ? defaultCategories
+        : [recipe.category];
+      return { ...recipe, categories };
+    });
   } catch (err) { // Fallback on error
     return DEFAULT_RECIPES.map((r) => ({ ...r })); // Returns defaults
   } // Ends try/catch
@@ -573,6 +585,15 @@ function capitalizeWord(str) { // Capitalizes first letter
   if (!str) return ""; // Empty guard
   return str.charAt(0).toUpperCase() + str.slice(1); // Capitalizes first char
 } // Ends capitalizeWord
+
+function getRecipeCategories(recipe) {
+  const categories = Array.isArray(recipe.categories) && recipe.categories.length > 0
+    ? recipe.categories
+    : [recipe.category];
+  return categories
+    .filter((category) => typeof category === "string" && category.trim())
+    .map((category) => category.toLowerCase());
+}
 
 function formatScaledAmount(amount, scaleFactor) { // Scales ingredient quantities cleanly
   const scaled = amount * scaleFactor; // Multiplies amount by serving ratio
@@ -597,7 +618,7 @@ function matchesSearchQuery(recipe, rawQuery) { // Matches any single letter, pa
 
   const searchableText = [ // Combines all searchable recipe text
     recipe.title || "", // Title
-    recipe.category || "", // Category slug
+    ...getRecipeCategories(recipe), // Category slugs
     recipe.summary || "", // Summary
     ...(recipe.tags || []), // Tag pills
     ...(recipe.ingredients || []).map((ing) => `${ing.amount || ""} ${ing.unit || ""} ${ing.item || ""}`), // Ingredients
@@ -847,7 +868,7 @@ function renderAllRecipesPage() { // Renders full filterable All Recipes page
   // Filter recipes by Category + Difficulty + Flexible Search Query
   const filtered = recipes.filter((recipe) => { // Evaluates each recipe
     const hasSearch = Boolean(searchQuery.trim()); // Checks if user typed any search text
-    const matchesCat = activeCategory === "all" || recipe.category === activeCategory; // Category match
+    const matchesCat = activeCategory === "all" || getRecipeCategories(recipe).includes(activeCategory); // Category match
     if (!matchesCat) return false; // Excludes non-matching category
 
     const matchesDiff =
@@ -938,10 +959,16 @@ function renderSingleRecipePage(recipeId) { // Populates and displays individual
   document.getElementById("detailCook").textContent = recipe.cookTime; // Cook time
   document.getElementById("detailDifficulty").textContent = recipe.difficulty; // Difficulty
 
-  const catObj = CATEGORIES.find((c) => c.slug === recipe.category); // Finds category object
-  const catLink = document.getElementById("detailCategoryLink"); // Category pill link
-  catLink.textContent = `More ${catObj ? catObj.name.toLowerCase() : recipe.category} recipes →`; // Pill label
-  catLink.href = `#category=${encodeURIComponent(recipe.category)}`; // Links to category page
+  const catLinks = document.getElementById("detailCategoryLinks"); // Category pill links
+  catLinks.innerHTML = "";
+  getRecipeCategories(recipe).forEach((categorySlug) => {
+    const catObj = CATEGORIES.find((category) => category.slug === categorySlug);
+    const catLink = document.createElement("a");
+    catLink.className = "detail-category-pill";
+    catLink.textContent = `More ${catObj ? catObj.name.toLowerCase() : categorySlug} recipes →`;
+    catLink.href = `#category=${encodeURIComponent(categorySlug)}`;
+    catLinks.appendChild(catLink);
+  });
 
   const detailImg = document.getElementById("detailImage"); // Detail image element
   detailImg.src = recipe.image; // Image path in /assets
