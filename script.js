@@ -44,6 +44,8 @@ function initThemeToggle() {
 /* ==================== RECIPE DATA ==================== */
 // Master list of recipes: every recipe automatically gets its own dedicated page (#recipe=<id>)
 const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
+  
+  //(featured on Home hero)
 { // Recipe 1: Breakfast / Coffee Cake
     id: "sour-cream-cinnamon-cake", // Unique URL slug (#recipe=sour-cream-cinnamon-cake)
     title: "Sour Cream Cinnamon Cake", // Recipe title
@@ -87,7 +89,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     funFact: "Sour cream adds a subtle tang that balances sweetness while keeping baked goods extra moist and tender, and cinnamon has been used in both sweet and savory dishes for thousands of years." // Fun fact
   }, // Ends Sour Cream Cinnamon Cake
 
-  { // Recipe 2: Dessert (featured on Home hero)
+  { // Recipe 2: Dessert 
     id: "homemade-cinnamon-rolls", // Unique URL slug (#recipe=homemade-cinnamon-rolls)
     title: "Homemade Cinnamon Rolls", // Recipe title
     categories: ["desserts", "seasonal"], // Category slugs
