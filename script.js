@@ -401,7 +401,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 10: Lunch / Vegetarian / Mexican Squash Sauté
     id: "mexican-squash-saute", // Unique URL slug (#recipe=mexican-squash-saute)
     title: "Mexican Squash Sauté", // Recipe title
-    categories: ["lunch", "vegetarian"], // Category slugs
+    categories: ["lunch", "vegetarian", "healthy"], // Category slugs
     tags: ["#Lunch", "#Mexican", "#Vegetarian", "#SideDish"], // Tag pills
     prepTime: "13 min", // Prep time
     cookTime: "15 min", // Cook time
@@ -480,7 +480,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 12: Healthy / Lunch / Avocado Oil Flour Tortillas
     id: "avocado-oil-flour-tortillas", // Unique URL slug (#recipe=avocado-oil-flour-tortillas)
     title: "Avocado Oil Flour Tortillas", // Recipe title
-    categories: ["healthy", "lunch"], // Category slugs
+    categories: ["healthy", "lunch", "vegetarian"],//ugs
     tags: ["#Healthy", "#Lunch", "#Mexican", "#Baking"], // Tag pills
     prepTime: "20 min", // Prep time
     cookTime: "20 min", // Cook time
@@ -548,7 +548,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 14: American / Baking / Perfect White Bread Dough
     id: "perfect-white-bread-dough", // Unique URL slug (#recipe=perfect-white-bread-dough)
     title: "Perfect White Bread Dough", // Recipe title
-    categories: ["breakfast", "lunch"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    categories: ["breakfast", "lunch", "vegetarian"],//lugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
     tags: ["#Baking", "#Bread", "#Breakfast", "#Lunch"], // Tag pills
     prepTime: "30 min", // Prep time
     cookTime: "45 min", // Cook time (includes 2 hr resting/rising time in source)
@@ -630,7 +630,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 16: Lunch / Dinner / Red Rice
     id: "red-rice", // Unique URL slug (#recipe=red-rice)
     title: "Red Rice", // Recipe title
-    categories: ["lunch", "dinner"], // Category slugs
+    categories: ["lunch", "dinner", "vegetarian"] , //slugs
     tags: ["#Lunch", "#Dinner", "#Mexican", "#SideDish"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "25 min", // Cook time
@@ -665,7 +665,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 17: Lunch / Vegetarian / Chipotle Mushroom Fajitas
     id: "chipotle-mushroom-fajitas", // Unique URL slug (#recipe=chipotle-mushroom-fajitas)
     title: "Chipotle Mushroom Fajitas", // Recipe title
-    categories: ["lunch", "vegetarian", "dinner"], // Category slugs
+    categories: ["lunch", "vegetarian", "dinner", "healthy"], // Category slugs
     tags: ["#Lunch", "#Vegetarian", "#Mexican", "#Healthy"], // Tag pills
     prepTime: "20 min", // Prep time
     cookTime: "40 min", // Cook time
@@ -702,7 +702,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 18: Lunch / Healthy / Lentil Soup
     id: "lentil-soup", // Unique URL slug (#recipe=lentil-soup)
     title: "Lentil Soup", // Recipe title
-    categories: ["lunch", "healthy", "dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    categories: ["lunch", "healthy", "dinner", "vegetarian"], //gs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
     tags: ["#Lunch", "#Healthy", "#Mexican", "#Soup"], // Tag pills
     prepTime: "20 min", // Prep time
     cookTime: "20 min", // Cook time
@@ -843,7 +843,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 21: Dinner / Creamy Mashed Potatoes
     id: "creamy-mashed-potatoes", // Unique URL slug (#recipe=creamy-mashed-potatoes)
     title: "Creamy Mashed Potatoes", // Recipe title
-    categories: ["dinner"], // Category slugs
+    categories: ["dinner", "vegetarian"],//slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
     tags: ["#Dinner", "#ComfortFood", "#SideDish", "#American"], // Tag pills
     prepTime: "15 min", // Prep time
     cookTime: "25 min", // Cook time
@@ -913,7 +913,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 23: Lunch / Breakfast / English Scones
     id: "english-scones", // Unique URL slug (#recipe=english-scones)
     title: "English Scones", // Recipe title
-    categories: ["lunch", "breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    categories: ["lunch", "breakfast", "vegetarian"], //gs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
     tags: ["#Lunch", "#Breakfast", "#European", "#Baking"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "20 min", // Cook time
@@ -1019,7 +1019,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 26: Breakfast / Scrambled Eggs
     id: "scrambled-eggs", // Unique URL slug (#recipe=scrambled-eggs)
     title: "Scrambled Eggs", // Recipe title
-    categories: ["breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    categories: ["breakfast", "healthy", "vegetarian"], //gs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
     tags: ["#Breakfast", "#Eggs", "#MealPrep", "#American"], // Tag pills
     prepTime: "10 min", // Prep time
     cookTime: "19 min", // Cook time
@@ -1234,7 +1234,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 32: Dinner / Dinner Rolls
     id: "dinner-rolls", // Unique URL slug (#recipe=dinner-rolls)
     title: "Dinner Rolls", // Recipe title
-    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    categories: ["dinner", "vegetarian"],//lugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
     tags: ["#Dinner", "#Baking", "#Bread", "#American"], // Tag pills
     prepTime: "20 min", // Prep time (plus rising time)
     cookTime: "20 min", // Cook time
@@ -1731,7 +1731,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 45: Desserts / Apple Oat Mini Muffins
     id: "apple-oat-mini-muffins", // Unique URL slug (#recipe=apple-oat-mini-muffins)
     title: "Apple Oat Mini Muffins", // Recipe title
-    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    categories: ["desserts", "healthy"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
     tags: ["#Desserts", "#Muffins", "#Oats", "#Mexican"], // Tag pills
     prepTime: "10 min", // Prep time (plus cooling time)
     cookTime: "15 min", // Cook time
@@ -1817,7 +1817,7 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
   { // Recipe 47: Desserts / Seasonal / Pumpkin Puree
     id: "pumpkin-puree", // Unique URL slug (#recipe=pumpkin-puree)
     title: "Pumpkin Puree", // Recipe title
-    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    categories: ["desserts", "seasonal", "healthy"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
     tags: ["#Desserts", "#Seasonal", "#Pumpkin", "#American"], // Tag pills
     prepTime: "45 min", // Prep time
     cookTime: "45 min", // Cook time (45 min to 1 hr at 350°F, longer for larger pumpkins)
