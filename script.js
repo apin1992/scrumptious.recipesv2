@@ -1656,6 +1656,1166 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     funFact: "Pumpkin is a fall baking staple across pies, cakes, and breads, while warming spices like cinnamon, ginger, and cloves have anchored holiday and autumn treats for centuries." // Fun fact
   }, // Ends Pumpkin Mini Loaves
 
+  { // Recipe 43: Desserts / Sugar Jelly Cookies
+    id: "sugar-jelly-cookies", // Unique URL slug (#recipe=sugar-jelly-cookies)
+    title: "Sugar Jelly Cookies", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cookies", "#Jelly", "#Mexican"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "45 min", // Cook time (15–18 min bake per batch at 350°F; plus cooling time)
+    totalTime: "1 hr 10 min", // Total time
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "XkktDNz-lMU", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/sugar-jelly-cookies.webp", // Update to match your assets/ image filename
+    summary: "Soft thumbprint sugar cookies nicknamed 'volcanes'—made with butter, sour cream, and milk, filled warm with your favorite jelly or jam like strawberry.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 3, unit: "sticks", item: "butter, softened (originally margarine, better with butter)" },
+      { amount: 1, unit: "cup", item: "sugar" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream (or Greek yogurt substitute)" },
+      { amount: 0.33, unit: "cup", item: "milk" },
+      { amount: 1, unit: "cup", item: "jelly or jam of choice (such as strawberry)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Dough: Beat softened butter and sugar with an electric mixer until creamy, mix in eggs and vanilla until smooth, gradually add flour, baking powder, and salt until just combined, then fold in sour cream and milk until soft (optionally chill 15–20 minutes for extra stability).",
+      "Shape & Bake: Preheat oven to 350°F (175°C). Scoop dough onto parchment-lined baking sheets or a sprayed cupcake pan, press a thumb into the center of each ball to make a well, and bake for about 15–18 minutes until edges are lightly golden.",
+      "Fill & Cool: Spoon a small amount of jelly or jam into the center of each cookie immediately while warm, then let cool on a cooling rack for at least 10 minutes before serving (store in an airtight container at room temperature for up to 5 days)."
+    ], // Ends steps
+    funFact: "Similar to Eastern European thumbprint cookies, these treats earned the family nickname 'Volcanes' because the jam center resembles bubbling lava and oozes when bitten into." // Fun fact
+  }, // Ends Sugar Jelly Cookies
+
+  { // Recipe 44: Desserts / Sprinkle Cookies
+    id: "sprinkle-cookies", // Unique URL slug (#recipe=sprinkle-cookies)
+    title: "Sprinkle Cookies", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cookies", "#Sprinkles", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time (plus resting/cooling time)
+    cookTime: "15 min", // Cook time (12–15 min bake at 350°F)
+    totalTime: "45 min", // Total time (includes 15 min resting time)
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "zWi-dlfUL_A", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/sprinkle-cookies.webp", // Update to match your assets/ image filename
+    summary: "Soft, buttery sugar cookies dipped in colorful sprinkles and lightly pressed before baking—great for celebrations, kids and adults alike, or storing up to a week.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 3, unit: "sticks", item: "butter, softened" },
+      { amount: 1, unit: "cup", item: "sugar" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream (or Greek yogurt substitute)" },
+      { amount: 0.33, unit: "cup", item: "milk" },
+      { amount: 1, unit: "serving", item: "assorted colorful sprinkles (for coating)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Mix Dough: Preheat oven to 350°F (175°C) and line a baking sheet with parchment paper. Beat softened butter and sugar with an electric mixer until light and fluffy, mix in eggs and vanilla extract until smooth, gradually mix in flour, baking powder, and salt until just combined, then fold in sour cream and milk until soft (optionally chill 15–20 minutes for extra shape stability).",
+      "Shape & Coat: Scoop dough with a cookie scoop, gently dip into colorful sprinkles, press down slightly so sprinkles adhere, and place sprinkle-side up about 2 inches apart on the prepared baking sheet.",
+      "Bake & Cool: Bake for 12–15 minutes until edges turn lightly golden, let cool on the baking sheet for a few minutes, then transfer to a cooling rack to cool completely before serving (store in an airtight container at room temperature for up to a week)."
+    ], // Ends steps
+    funFact: "Sprinkles have decorated festive baked goods for decades, making them an easy way to customize sugar cookies for birthdays, holidays, or any celebration." // Fun fact
+  }, // Ends Sprinkle Cookies
+
+  { // Recipe 45: Desserts / Apple Oat Mini Muffins
+    id: "apple-oat-mini-muffins", // Unique URL slug (#recipe=apple-oat-mini-muffins)
+    title: "Apple Oat Mini Muffins", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Muffins", "#Oats", "#Mexican"], // Tag pills
+    prepTime: "10 min", // Prep time (plus cooling time)
+    cookTime: "15 min", // Cook time
+    totalTime: "55 min", // Total time (includes 30 min cooling time; cool 30–60 min in tin before removing)
+    servingsLabel: "39 Muffins", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "qJ5oMtGGSsI", // YouTube video ID
+    baseServings: 39, // Default serving count for ingredient scaling
+    image: "assets/apple-oat-mini-muffins.webp", // Update to match your assets/ image filename
+    summary: "Wholesome oat-flour mini muffins sweetened with ripe banana and chopped apple, topped with shaved almonds and turbinado sugar—great for breakfast, snacks, light dessert, or freezing up to 3 months.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2.5, unit: "cups", item: "oats, blended into oat flour (measure after blending)" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 3, unit: "tsps", item: "cornstarch" },
+      { amount: 0.25, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "cup", item: "turbinado or brown sugar" },
+      { amount: 0.5, unit: "tsp", item: "ground cinnamon" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" },
+      { amount: 0.5, unit: "cup", item: "avocado oil (or preferred oil)" },
+      { amount: 0.5, unit: "cup", item: "plain yogurt" },
+      { amount: 1, unit: "", item: "apple, peeled and cut into small pieces" },
+      { amount: 1, unit: "", item: "ripe banana, mashed smooth" },
+      { amount: 0.5, unit: "cup", item: "shaved almonds (or walnuts/pecans for topping)" },
+      { amount: 0.25, unit: "cup", item: "turbinado sugar (for topping)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Oven & Ingredients: Preheat oven to 375°F (190°C), blend oats into oat flour and measure 2 1/2 cups, peel and finely chop the apple, and mash the banana smooth with a fork.",
+      "Mix Batter: Mash banana smooth in a medium bowl, mix in vanilla, sugar, cinnamon, oil, and eggs, stir in baking powder, baking soda, cornstarch, salt, and oat flour, then stir in plain yogurt and fold in chopped apple.",
+      "Top & Bake: Spray mini muffin tins with non-stick spray, scoop batter into cups, top with shaved almonds and turbinado sugar, and bake for about 15 minutes until tops bounce back when lightly pressed.",
+      "Cool & Store: Cool in the tin for 30–60 minutes before removing since delicate when warm; freeze in an airtight container for up to 3 months as needed."
+    ], // Ends steps
+    funFact: "Using blended oats adds fiber and heartiness while apples and ripe bananas contribute natural sweetness and moisture without refined flour." // Fun fact
+  }, // Ends Apple Oat Mini Muffins
+
+  { // Recipe 46: Desserts / Blueberry Muffins
+    id: "blueberry-muffins", // Unique URL slug (#recipe=blueberry-muffins)
+    title: "Blueberry Muffins", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Muffins", "#Blueberries", "#English"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "20 min", // Cook time (5 min at 425°F, then 18–20 min at 350°F)
+    totalTime: "35 min", // Total time
+    servingsLabel: "14 Muffins", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "English", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "KWWIoHzwOXs", // YouTube video ID
+    baseServings: 14, // Default serving count for ingredient scaling
+    image: "assets/blueberry-muffins.webp", // Update to match your assets/ image filename
+    summary: "Soft, fluffy blueberry muffins topped with a crumbly cinnamon-brown sugar streusel—baked with an initial high-heat burst for a tall rise, great for breakfast, brunch, or snacking.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 0.5, unit: "cup", item: "flour (for streusel topping)" },
+      { amount: 0.5, unit: "cup", item: "brown sugar (for streusel topping)" },
+      { amount: 1, unit: "tsp", item: "cinnamon (for streusel topping)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (for streusel topping)" },
+      { amount: 0.5, unit: "stick", item: "butter (for streusel topping)" },
+      { amount: 1.75, unit: "cups", item: "all-purpose flour (for batter)" },
+      { amount: 1, unit: "tsp", item: "baking powder (for batter)" },
+      { amount: 1, unit: "tsp", item: "baking soda (for batter)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for batter)" },
+      { amount: 1, unit: "stick", item: "butter, at room temperature (for batter)" },
+      { amount: 0.75, unit: "cup", item: "granulated sugar (for batter)" },
+      { amount: 0.25, unit: "cup", item: "brown sugar (for batter)" },
+      { amount: 2, unit: "", item: "large eggs, at room temperature (for batter)" },
+      { amount: 0.5, unit: "cup", item: "sour cream (for batter)" },
+      { amount: 0.5, unit: "cup", item: "whole milk, at room temperature (for batter)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (for batter)" },
+      { amount: 1.5, unit: "cups", item: "frozen blueberries (or fresh blueberries)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Topping & Dry Mix: Mix 1/2 cup flour, 1/2 cup brown sugar, 1 tsp cinnamon, 1 tsp vanilla, and 1/2 stick butter until crumbly; separately whisk 1 3/4 cups flour, baking powder, baking soda, and salt.",
+      "Mix Batter & Fold Berries: Cream room-temperature butter, granulated sugar, and 1/4 cup brown sugar until light and fluffy, mix in eggs, sour cream, milk, and 1 tsp vanilla, gently mix in dry ingredients just until combined, and fold in blueberries with a spatula.",
+      "Fill & Bake: Line a muffin pan, fill cups about 3/4 full, top generously with streusel, and bake at 425°F (220°C) for 5 minutes before lowering heat to 350°F (175°C) for another 18–20 minutes until a toothpick comes out clean.",
+      "Cool & Serve: Cool in the pan for 5 minutes, then transfer to a wire rack to cool completely."
+    ], // Ends steps
+    funFact: "Starting muffins at high heat creates steam for a taller dome rise, while blueberries have been a native staple in American baking since colonial times and have their own holiday on July 11." // Fun fact
+  }, // Ends Blueberry Muffins
+
+  { // Recipe 47: Desserts / Seasonal / Pumpkin Puree
+    id: "pumpkin-puree", // Unique URL slug (#recipe=pumpkin-puree)
+    title: "Pumpkin Puree", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#Pumpkin", "#American"], // Tag pills
+    prepTime: "45 min", // Prep time
+    cookTime: "45 min", // Cook time (45 min to 1 hr at 350°F, longer for larger pumpkins)
+    totalTime: "1 hr 30 min", // Total time
+    servingsLabel: "16 Cups", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "_QNHXbQ3YMw", // YouTube video ID
+    baseServings: 16, // Default serving count for ingredient scaling
+    image: "assets/pumpkin-puree.webp", // Update to match your assets/ image filename
+    summary: "Smooth homemade pumpkin puree roasted from fresh baking or sugar pumpkins and brushed with avocado oil—ideal for fall baking, freezing in 1–2 cup portions for up to 3 months, or saving seeds to roast.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "", item: "whole pumpkin (5–10 lbs; sugar or pie pumpkins recommended over large carving pumpkins)" },
+      { amount: 2, unit: "tbsps", item: "avocado oil (or olive or coconut oil)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Oil Pumpkin: Preheat oven to 350°F (175°C), wash and dry the pumpkin, halve and seed it, cut into quarters, brush evenly with avocado oil including edges, and poke holes in the skin with a fork.",
+      "Roast & Peel: Place quarters flesh-side down on a parchment-lined baking sheet and bake for 45–60 minutes (longer for larger pumpkins) until tender; cool for 10–15 minutes or until cold, then peel off the skin.",
+      "Blend & Store: Blend the pumpkin flesh in small batches until smooth (adding a splash of water if needed), then portion into 1–2 cup amounts to refrigerate up to 5 days or freeze up to 3 months."
+    ], // Ends steps
+    funFact: "Roasting fresh pumpkins peaks during fall and early winter for holiday baking, and portioning puree into 1- or 2-cup freezer packs keeps seasonal ingredients ready for up to 3 months." // Fun fact
+  }, // Ends Pumpkin Puree
+
+  { // Recipe 48: Desserts / Seasonal / Old Fashion Apple Pie
+    id: "old-fashion-apple-pie", // Unique URL slug (#recipe=old-fashion-apple-pie)
+    title: "Old Fashion Apple Pie", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#ApplePie", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "30 min", // Cook time (25 min covered sides + 25 min uncovered at 375°F)
+    totalTime: "50 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "pWsjB2lgTDE", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/old-fashioned-apple-pie.jpg", // Update to match your assets/ image filename
+    summary: "Classic double-crust apple pie inspired by a 1965 cookbook with spiced sliced apples, lemon juice, and butter—great for holidays like Thanksgiving and Christmas.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "crusts", item: "pastry for a double-crust pie (pre-baked bottom crust and top crust)" },
+      { amount: 1, unit: "cup", item: "sugar" },
+      { amount: 2, unit: "tbsps", item: "all-purpose flour" },
+      { amount: 2, unit: "tsps", item: "cornstarch" },
+      { amount: 2, unit: "tsps", item: "cinnamon" },
+      { amount: 0.5, unit: "tsp", item: "ginger" },
+      { amount: 0.25, unit: "tsp", item: "nutmeg" },
+      { amount: 0.25, unit: "tsp", item: "salt" },
+      { amount: 6.5, unit: "apples", item: "peeled, sliced apples (6–7 apples, about 2–2.5 lbs; Granny Smith or Honeycrisp recommended)" },
+      { amount: 2, unit: "tsps", item: "lemon juice" },
+      { amount: 2, unit: "tbsps", item: "butter (dotted on top of filling)" },
+      { amount: 1, unit: "serving", item: "egg wash (for brushing crust)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Spices & Apples: Mix sugar, flour, cornstarch, cinnamon, ginger, nutmeg, and salt in a bowl; peel and slice the apples, toss with the spice mixture and lemon juice.",
+      "Assemble Pie: Spoon spiced apple filling into the bottom crust in a 9-inch pie dish, dot with butter, place the top crust over the filling, crimp/shape edges as desired, brush with egg wash, and poke steam vents with a fork.",
+      "Bake & Cool: Bake at 375°F with foil shielding the outer crust edges for the first 25 minutes, then uncover and bake for another 25 minutes until golden and bubbly (or prep ahead and refrigerate or freeze before baking)."
+    ], // Ends steps
+    funFact: "Although deeply tied to American holiday traditions like Thanksgiving and Christmas, apple pie recipes date back to medieval Europe and originated in England before becoming a classic across the U.S." // Fun fact
+  }, // Ends Old Fashion Apple Pie
+
+  { // Recipe 49: Desserts / Seasonal / Pumpkin Pie
+    id: "pumpkin-pie", // Unique URL slug (#recipe=pumpkin-pie)
+    title: "Pumpkin Pie", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#Pumpkin", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "55 min", // Cook time
+    totalTime: "1 hr 10 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "VwYei_bjOOw", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/pumpkin-pie.webp", // Update to match your assets/ image filename
+    summary: "Spiced pumpkin pie with heavy cream, whole milk, brown and granulated sugars, and cornstarch in a pie crust with an egg wash—ideal for fall and holiday tables using canned or drained homemade puree.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 15, unit: "oz", item: "pumpkin puree (one 15 oz can, or 2 cups well-drained homemade pumpkin puree)" },
+      { amount: 1, unit: "cup", item: "heavy cream" },
+      { amount: 0.25, unit: "cup", item: "whole milk" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 0.25, unit: "cup", item: "granulated sugar" },
+      { amount: 1, unit: "cup", item: "brown sugar" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "tbsp", item: "cornstarch" },
+      { amount: 1.5, unit: "tsps", item: "ground cinnamon" },
+      { amount: 0.5, unit: "tsp", item: "ground ginger" },
+      { amount: 0.25, unit: "tsp", item: "ground cloves" },
+      { amount: 1, unit: "pinch", item: "ground black pepper" },
+      { amount: 1, unit: "", item: "egg, beaten (for egg wash)" },
+      { amount: 1, unit: "tbsp", item: "milk or water (for egg wash)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Crust & Filling: Chill the pie crust beforehand so it stays crisp, and whisk together pumpkin puree (drain well if homemade), heavy cream, whole milk, eggs, granulated sugar, brown sugar, vanilla extract, salt, cornstarch, cinnamon, ginger, cloves, and a pinch of black pepper until smooth.",
+      "Brush & Pour: Brush the chilled crust edge with the beaten egg and milk or water wash, then pour in the spiced pumpkin filling.",
+      "Bake & Cool: Bake until set around the edges with a slight jiggle in the center—it will continue firming up as it cools completely before slicing."
+    ], // Ends steps
+    funFact: "Pumpkin pie has been a staple of American Thanksgiving feasts since the 18th century, tracing back to medieval European baked squash and spice traditions." // Fun fact
+  }, // Ends Pumpkin Pie
+
+  { // Recipe 50: Desserts / Seasonal / Apple Pie
+    id: "apple-pie", // Unique URL slug (#recipe=apple-pie)
+    title: "Apple Pie", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#ApplePie", "#American"], // Tag pills
+    prepTime: "25 min", // Prep time (plus resting/cooling time)
+    cookTime: "40 min", // Cook time (35–40 min at 375°F / 190°C)
+    totalTime: "1 hr 20 min", // Total time (includes 15 min resting time)
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "_AgVieuVP6w", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/apple-pie.jpg", // Update to match your assets/ image filename
+    summary: "Classic spiced apple pie with brown sugar, cinnamon, nutmeg, allspice, and lemon juice in a homemade or store-bought crust—great with vanilla ice cream or frozen up to 3 months.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "crusts", item: "pie crusts, homemade or store-bought (top and bottom)" },
+      { amount: 7, unit: "apples", item: "peeled, thinly sliced apples (6–8 apples; Granny Smith recommended for tartness)" },
+      { amount: 0.5, unit: "cup", item: "brown sugar" },
+      { amount: 0.25, unit: "cup", item: "flour" },
+      { amount: 2.5, unit: "tsps", item: "lemon juice (2–3 tsps)" },
+      { amount: 2, unit: "tsps", item: "ground cinnamon" },
+      { amount: 0.25, unit: "tsp", item: "ground nutmeg" },
+      { amount: 0.25, unit: "tsp", item: "allspice" },
+      { amount: 1, unit: "", item: "egg (for egg wash)" },
+      { amount: 1, unit: "tbsp", item: "milk (for egg wash)" },
+      { amount: 1, unit: "serving", item: "coarse sugar (optional, for sprinkling crust)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Apples & Oven: Preheat oven to 375°F (190°C); wash, peel, and thinly slice the apples, then toss in a large bowl with brown sugar, flour, lemon juice, cinnamon, nutmeg, and allspice (filling can be made 1 day ahead and refrigerated).",
+      "Assemble Crusts: Roll bottom crust into a ~12-inch circle to fit the pie dish, poke holes with a fork to prevent a soggy bottom, add apple filling, and top with a whole crust or lattice strips.",
+      "Egg Wash & Bake: Brush top crust with beaten egg and milk wash, optionally sprinkle coarse sugar, place on a baking sheet to catch drips, and bake for 35–40 minutes until golden and bubbly.",
+      "Cool & Serve: Let cool before slicing and serving with vanilla ice cream or whipped cream; cool completely, wrap, and freeze for up to 3 months if desired."
+    ], // Ends steps
+    funFact: "Although widely considered an American classic, apple pie roots trace back centuries to Europe and gained popularity in the United States with early settlers." // Fun fact
+  }, // Ends Apple Pie
+
+  { // Recipe 51: Desserts / Pie Crust
+    id: "pie-crust", // Unique URL slug (#recipe=pie-crust)
+    title: "Pie Crust", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#PieCrust", "#Baking", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time (plus optional 30 min chilling time for butter/lard)
+    cookTime: "45 min", // Cook time (or blind bake 15 min weighted + 5–7 min uncovered at 375°F)
+    totalTime: "1 hr 15 min", // Total time
+    servingsLabel: "2 Pie Crusts", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "VwYei_bjOOw", // YouTube video ID (Pumpkin Pie video)
+    baseServings: 2, // Default serving count for ingredient scaling
+    image: "assets/pie-crust2.webp", // Update to match your assets/ image filename
+    summary: "Versatile double pie crust recipe offering three fat options—chilled lard for maximum flakiness, chilled unsalted butter for rich flavor, or oil for a quick, tender crust with no chilling needed.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2.5, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "cup", item: "fat option: chilled unsalted butter (cubed), chilled lard (cut into small pieces), OR 1/2 cup oil" },
+      { amount: 7, unit: "tbsps", item: "ice-cold water (6–8 tbsps for lard/butter crust, OR 4–5 tbsps for oil crust)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Dry & Fat: Stir all-purpose flour and salt together in a large bowl, then cut or mix in your chosen fat (chilled lard, chilled unsalted butter, or oil).",
+      "Add Water & Form Dough: Gradually stir in ice-cold water with a fork (6–8 tbsps for butter/lard; 4–5 tbsps for oil) until crumbly yet cohesive; shape into a disc, wrap in plastic, and chill at least 30 minutes for butter or lard (skip chilling for oil).",
+      "Roll & Fit Pan: Roll dough on a lightly floured surface (or between parchment/wax paper) to about 1/8-inch thick, transfer to a pie pan, trim and crimp edges, and optionally chill 10–15 minutes before filling.",
+      "Bake or Blind Bake: Fill and bake per your pie recipe—or to blind bake, prick the bottom with a fork, line with parchment and pie weights or dried beans, bake at 375°F (190°C) for 15 minutes, then remove weights and bake 5–7 minutes until golden."
+    ], // Ends steps
+    funFact: "Pie crusts date back thousands of years to ancient Egypt and medieval Europe, where early flour-and-water crusts served as sturdy baking containers called 'coffins' before evolving into flaky pastries." // Fun fact
+  }, // Ends Pie Crust
+
+  { // Recipe 52: Lunch / Vegetarian / Potato Patties
+    id: "potato-patties", // Unique URL slug (#recipe=potato-patties)
+    title: "Potato Patties", // Recipe title
+    categories: ["lunch", "vegetarian"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Lunch", "#Vegetarian", "#Potatoes", "#Mexican"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "20 min", // Cook time (about 3–4 min per side over medium heat)
+    totalTime: "45 min", // Total time
+    servingsLabel: "8 Patties", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "KuXs9A43r2o", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/potato-patties.jpg", // Update to match your assets/ image filename
+    summary: "Golden, crispy pan-fried potato patties bound with egg and Italian-style bread crumbs—great for lunch, Lenten meatless meals, or serving with sour cream, salsa, cheese, or jalapeños.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4.5, unit: "potatoes", item: "cooked and smashed potatoes (4–5 potatoes)" },
+      { amount: 1, unit: "", item: "egg" },
+      { amount: 0.5, unit: "cup", item: "Italian-style bread crumbs" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "tsp", item: "black pepper" },
+      { amount: 0.25, unit: "tsp", item: "garlic powder" },
+      { amount: 1, unit: "cup", item: "oil (for frying)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Patty Base: Mash cooked potatoes until smooth and creamy, then mix in the egg, Italian-style bread crumbs, salt, black pepper, and garlic powder until well combined (optionally mix in cheese or minced jalapeños).",
+      "Shape Patties: Scoop small handfuls of the potato mixture and shape into small round patties roughly the size of the palm of your hand.",
+      "Fry & Drain: Heat frying oil in a pan over medium heat until hot enough to sizzle on contact, fry patties for about 3–4 minutes per side until golden brown and crispy, then drain on paper towels.",
+      "Serve: Serve hot on their own or with sour cream, salsa, or a favorite dipping sauce."
+    ], // Ends steps
+    funFact: "Potato patties are a traditional Mexican meatless favorite during Lent and can be customized with cheese, herbs, or a melty cheese center." // Fun fact
+  }, // Ends Potato Patties
+
+  { // Recipe 53: Dinner / Beef Stew
+    id: "beef-stew", // Unique URL slug (#recipe=beef-stew)
+    title: "Beef Stew", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Dinner", "#BeefStew", "#ComfortFood", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "2 hr 30 min", // Cook time (listed as 2 min in header; instructions specify 2–3 hr slow simmer)
+    totalTime: "3 hr", // Total time
+    servingsLabel: "7 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "k_jZ0Xsl69U", // YouTube video ID
+    baseServings: 7, // Default serving count for ingredient scaling
+    image: "assets/beef-stew2.webp", // Update to match your assets/ image filename
+    summary: "Hearty slow-simmered beef stew with chuck or pot roast, onion, garlic, bell pepper, jalapeño, potatoes, and chicken bouillon—great for chilly days with crusty bread or rice.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "lbs", item: "beef roast (pot roast, chuck roast, or preferred slow-roast meat)" },
+      { amount: 0.5, unit: "", item: "onion" },
+      { amount: 2, unit: "cloves", item: "garlic, peeled" },
+      { amount: 1, unit: "", item: "bell pepper (any color, or 1/2 red and 1/2 green)" },
+      { amount: 1, unit: "", item: "jalapeño" },
+      { amount: 1.5, unit: "", item: "small potatoes, halved or quartered" },
+      { amount: 2, unit: "tsps", item: "salt" },
+      { amount: 0.5, unit: "tsp", item: "ground pepper" },
+      { amount: 1, unit: "tsp", item: "chicken bouillon" },
+      { amount: 4, unit: "cups", item: "water" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Produce: Wash peppers and potatoes, cut potatoes into halves or quarters so they keep their shape during slow cooking, and prep the onion and peeled garlic cloves.",
+      "Sear Base & Meat: Heat oil in a large pot over medium heat, brown the onion and garlic, then add the beef and sear for 1–2 minutes (smaller cubes cook faster than larger chunks).",
+      "Simmer Stew: Add chopped peppers, jalapeño, potatoes, salt, ground pepper, and chicken bouillon without needing to stir, pour in 4 cups water, bring to a boil, cover with a lid, lower heat, and simmer for 2–3 hours until tender.",
+      "Finish & Serve: Remove whole onion and garlic pieces if desired, then serve hot with crusty bread or over rice (flavors also deepen as leftovers)."
+    ], // Ends steps
+    funFact: "Slow-cooked one-pot stews evolved from open-fire meals across many cultures and often taste even better the next day as flavors meld." // Fun fact
+  }, // Ends Beef Stew
+
+  { // Recipe 54: Breakfast / Bacon
+    id: "bacon", // Unique URL slug (#recipe=bacon)
+    title: "Bacon", // Recipe title
+    categories: ["breakfast"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Breakfast", "#Bacon", "#OvenBaked", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "20 min", // Cook time (15 min at 400°F, plus up to 5 min extra for extra crispy; check around 12 min for softer)
+    totalTime: "30 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "CatNjw5y8i0", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/bacon.jpg", // Update to match your assets/ image filename
+    summary: "Mess-free oven-baked bacon cooked on parchment-lined sheets at 400°F—easy to customize from softer to extra crispy without stovetop grease splatter.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "lb", item: "bacon" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Arrange: Line two baking sheets with parchment paper and lay out the bacon slices without overlapping for even cooking.",
+      "Bake & Swap Trays: Bake at 400°F for 15 minutes (check around 12 minutes for softer bacon), then swap the trays' positions in the oven and bake up to 5 additional minutes for extra crispy bacon.",
+      "Watch & Drain: Watch closely near the end so it does not burn, then remove and enjoy."
+    ], // Ends steps
+    funFact: "Tracing back to ancient Roman references and Old High German roots, bacon has global cousins like Italian pancetta and British rashers and appears in everything from breakfast plates to desserts." // Fun fact
+  }, // Ends Bacon
+
+  { // Recipe 55: Desserts / Seasonal / Pan de Muerto
+    id: "pan-de-muerto", // Unique URL slug (#recipe=pan-de-muerto)
+    title: "Pan de Muerto", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#PanDeMuerto", "#Mexican"], // Tag pills
+    prepTime: "20 min", // Prep time (plus two 1–2 hr rise periods)
+    cookTime: "15 min", // Cook time (15–17 min at 350°F)
+    totalTime: "2 hr 45 min", // Total time
+    servingsLabel: "8 People", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "-lVnTJ5y4-s", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/pan-de-muerto2.webp", // Update to match your assets/ image filename
+    summary: "Soft, citrus-scented traditional Mexican Día de los Muertos bread decorated with dough 'bones' and a tear/skull center—sweetened with sugar or optionally sesame seeds.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "packet", item: "active dry yeast" },
+      { amount: 0.5, unit: "cup", item: "sugar" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "stick", item: "butter (plus 1/4 stick butter for brushing)" },
+      { amount: 4, unit: "", item: "large eggs, at room temperature" },
+      { amount: 2, unit: "oranges", item: "zest of 2 oranges" },
+      { amount: 60, unit: "ml", item: "warm water (about 110°F)" },
+      { amount: 1, unit: "tsp", item: "orange extract" },
+      { amount: 1, unit: "", item: "large egg (for brushing/egg wash)" },
+      { amount: 1, unit: "pinch", item: "salt" },
+      { amount: 1, unit: "serving", item: "sugar (for decoration; or sesame seeds in some regions)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix & Knead Dough: Combine flour, yeast, and salt in a bowl, warm the butter and orange extract (plus warm water/liquid as needed), add to the dry ingredients with eggs and sugar, knead with a stand mixer, add orange zest, and knead until smooth (gradually adding a touch of flour only if too sticky).",
+      "First Rise: Cover the dough and let it rise in a warm place for 1–2 hours until doubled in size.",
+      "Shape & Decorate: Reserve 1/3 of the dough for decoration, shape the rest into balls (or halves for larger loaves), roll reserved dough into 'bone' strips in a cross pattern with a small dough ball on top, and let rise another 1–2 hours.",
+      "Brush & Bake: Brush loaves with egg wash right before baking for a shiny finish and bake at 350°F for 15–17 minutes, then brush with melted butter/finish with sugar as desired."
+    ], // Ends steps
+    funFact: "Placed on family altars for Día de los Muertos, Pan de Muerto's circular shape and bone motif symbolize the cycle of life and death, with regional variations using anise or sesame seeds." // Fun fact
+  }, // Ends Pan de Muerto
+
+  { // Recipe 56: Desserts / Blueberry Cream Cheese Braid
+    id: "blueberry-cream-cheese-braid", // Unique URL slug (#recipe=blueberry-cream-cheese-braid)
+    title: "Blueberry Cream Cheese Braid", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Blueberries", "#CreamCheese", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "25 min", // Cook time (20–25 min at 375°F)
+    totalTime: "55 min", // Total time
+    servingsLabel: "3 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "hW8mUkUdU64", // YouTube video ID
+    baseServings: 3, // Default serving count for ingredient scaling
+    image: "assets/blueberry-braid2.webp", // Update to match your assets/ image filename
+    summary: "Flaky puff pastry braided around a sweet-tangy cream cheese and fresh blueberry filling, topped with shaved almonds and a vanilla glaze—great warm or stored up to 2 days.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "sheet", item: "puff pastry (chill briefly in the fridge if it softens while handling)" },
+      { amount: 1, unit: "", item: "egg yolk (for egg wash; mixed with 1 tsp milk and brushed twice)" },
+      { amount: 0.25, unit: "cup", item: "shaved almonds (for topping)" },
+      { amount: 0.5, unit: "cup", item: "cream cheese" },
+      { amount: 1, unit: "tsp", item: "cornstarch" },
+      { amount: 1, unit: "tsp", item: "sugar" },
+      { amount: 0.25, unit: "tsp", item: "lemon juice" },
+      { amount: 0.25, unit: "tsp", item: "vanilla extract" },
+      { amount: 1, unit: "cup", item: "fresh blueberries (or raspberries, strawberries, or mixed berries)" },
+      { amount: 0.5, unit: "cup", item: "blueberry jam or jelly" },
+      { amount: 0.5, unit: "cup", item: "powdered sugar (for glaze)" },
+      { amount: 2, unit: "tbsps", item: "milk (for glaze)" },
+      { amount: 0.5, unit: "tsp", item: "vanilla (for glaze)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Filling & Oven: Preheat oven to 375°F, mix cream cheese, sugar, and vanilla extract until smooth, and toss blueberries with cornstarch/flour and lemon juice/zest (plus jam/jelly as listed).",
+      "Shape & Braid Pastry: Roll puff pastry on a lightly floured surface into roughly a 12x9-inch rectangle, spread cream cheese filling down the center with blueberries on top, cut diagonal 1-inch strips along both sides, and fold alternating strips over the filling to braid.",
+      "Brush, Top & Bake: Brush braid twice with egg yolk mixed with 1 tsp milk, sprinkle shaved almonds on top, and bake for 20–25 minutes until golden brown.",
+      "Glaze & Serve: Whisk powdered sugar, milk, and vanilla until smooth, drizzle over the cooled pastry, and enjoy fresh or store in an airtight container up to 2 days (reheat slightly for best texture)."
+    ], // Ends steps
+    funFact: "Puff pastry traces back to 17th-century France, while cream cheese has been a staple in American desserts since the late 19th century." // Fun fact
+  }, // Ends Blueberry Cream Cheese Braid
+
+  { // Recipe 57: Desserts / Apple Pastry Rings
+    id: "apple-pastry-rings", // Unique URL slug (#recipe=apple-pastry-rings)
+    title: "Apple Pastry Rings", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Apples", "#PuffPastry", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "23 min", // Cook time (typically 17–20 min at 375°F / 190°C or per package instructions)
+    totalTime: "53 min", // Total time
+    servingsLabel: "3 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "4DtHw-tGwvo", // YouTube video ID
+    baseServings: 3, // Default serving count for ingredient scaling
+    image: "assets/apple-pastry-rings.webp", // Update to match your assets/ image filename
+    summary: "Cinnamon-sugar coated apple rings wrapped in flaky puff pastry and baked until golden—great warm with vanilla ice cream and caramel sauce.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "apples", item: "apples, peeled and sliced horizontally into rings with centers removed (firm tart apples like Granny Smith recommended)" },
+      { amount: 1, unit: "sheet", item: "puff pastry (store-bought, cut into strips)" },
+      { amount: 0.25, unit: "cup", item: "sugar" },
+      { amount: 0.25, unit: "cup", item: "brown sugar" },
+      { amount: 2, unit: "tsps", item: "ground cinnamon" },
+      { amount: 0.25, unit: "cup", item: "unsalted butter, melted" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Apples & Mixings: Clean and peel the apples, slice horizontally into rings and remove the centers, melt the butter in a small bowl, and mix sugar, brown sugar, and ground cinnamon in another bowl.",
+      "Coat & Wrap: Slice puff pastry into strips, dip each apple ring into melted butter, coat in the cinnamon-sugar mixture, and wrap 1–2 pastry strips around each ring (optionally sprinkle chopped nuts or oats on top).",
+      "Bake & Serve: Bake on a baking sheet per puff pastry package instructions—typically around 375°F (190°C) for 17–20 minutes until golden brown—and serve warm with vanilla ice cream and a drizzle of caramel sauce."
+    ], // Ends steps
+    funFact: "Cinnamon was once valued higher than gold in ancient trade, apples carry centuries of mythological symbolism, and flaky puff pastry traces back to 17th-century France." // Fun fact
+  }, // Ends Apple Pastry Rings
+
+  { // Recipe 58: Desserts / Chocolate Zucchini Cake
+    id: "chocolate-zucchini-cake", // Unique URL slug (#recipe=chocolate-zucchini-cake)
+    title: "Chocolate Zucchini Cake", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Chocolate", "#Zucchini", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "45 min", // Cook time
+    totalTime: "1 hr 15 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "jaj8T6SHfic", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/chocolate-zuccini-cake.webp", // Update to match your assets/ image filename
+    summary: "Rich, moist chocolate zucchini cake folded with chocolate chips and finished with a glossy chocolate ganache—great for storing up to 3 days at room temperature or 1 week refrigerated.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1.75, unit: "cups", item: "sugar (for cake)" },
+      { amount: 0.5, unit: "cup", item: "vegetable oil (or avocado oil, for cake)" },
+      { amount: 0.5, unit: "stick", item: "unsalted butter (for cake)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (for cake)" },
+      { amount: 2, unit: "", item: "eggs (for cake)" },
+      { amount: 2.5, unit: "cups", item: "all-purpose flour (for cake)" },
+      { amount: 0.25, unit: "cup", item: "Hershey's unsweetened cocoa powder (for cake)" },
+      { amount: 1, unit: "tsp", item: "baking soda (for cake)" },
+      { amount: 1, unit: "tsp", item: "baking powder (for cake)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for cake)" },
+      { amount: 2, unit: "cups", item: "shredded zucchini, excess moisture squeezed out (for cake)" },
+      { amount: 0.5, unit: "cup", item: "semisweet chocolate chips (for cake)" },
+      { amount: 1, unit: "cup", item: "heavy cream (for chocolate ganache topping)" },
+      { amount: 1, unit: "cup", item: "semisweet chocolate chips (for chocolate ganache topping)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Zucchini & Batter: Squeeze excess moisture from the shredded zucchini so the cake does not turn soggy, then mix sugar, oil, butter, vanilla, and eggs, stir in flour, cocoa powder, baking soda, baking powder, and salt, and fold in the zucchini and 1/2 cup chocolate chips.",
+      "Bake Cake: Pour batter into the prepared pan and bake for about 45 minutes until done, then cool as needed.",
+      "Make & Pour Ganache: Heat heavy cream until hot but not boiling, pour over 1 cup semisweet chocolate chips until smooth and glossy, and pour over the cake (store in an airtight container up to 3 days at room temperature or up to 1 week in the fridge)."
+    ], // Ends steps
+    funFact: "Adding vegetables to sweet bakes spans centuries, with zucchini cake rising in popularity during the 1970s health food movement while keeping moisture high without changing the flavor." // Fun fact
+  }, // Ends Chocolate Zucchini Cake
+
+  { // Recipe 59: Desserts / Zucchini Lemon Cake
+    id: "zucchini-lemon-cake", // Unique URL slug (#recipe=zucchini-lemon-cake)
+    title: "Zucchini Lemon Cake", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Lemon", "#Zucchini", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "45 min", // Cook time (at 350°F until a toothpick inserted into the center comes out clean)
+    totalTime: "1 hr 15 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "vteQGMshRVo", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/zucchini-lemon-cake2.webp", // Update to match your assets/ image filename
+    summary: "Bright, moist lemon-scented Bundt cake made with sour cream and finely grated zucchini, finished with a dusting of powdered sugar once cooled—stores up to 3 days at room temperature or longer refrigerated.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "cup", item: "sugar" },
+      { amount: 1, unit: "cup", item: "oil (or avocado oil)" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 2, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream" },
+      { amount: 2, unit: "cups", item: "grated zucchini (finely grated to blend smoothly)" },
+      { amount: 0.33, unit: "cup", item: "powdered sugar (for sprinkling/drizzling on top after baking)" },
+      { amount: 1, unit: "serving", item: "fresh lemon zest and lemon juice (for mixing with sugar)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Lemon Sugar & Wet Ingredients: Mix sugar with fresh lemon zest and lemon juice, then blend in eggs, vanilla extract, oil, and sour cream until combined.",
+      "Fold Dry & Zucchini: Mix in flour, baking powder, baking soda, and salt until just combined, then remove from the mixer and gently fold in the finely grated zucchini.",
+      "Bake & Finish: Generously coat a Bundt pan with non-stick baking spray, spoon in and smooth the batter, bake at 350°F for about 45 minutes until a toothpick comes out clean, cool completely so powdered sugar will not melt, and dust with powdered sugar (store in an airtight container up to 3 days at room temperature or refrigerate for longer freshness)."
+    ], // Ends steps
+    funFact: "Bundt pans were introduced in the 1950s and became a classic baking staple, while grated zucchini adds moisture without extra fat and lemon has brightened European desserts for centuries." // Fun fact
+  }, // Ends Zucchini Lemon Cake
+
+  { // Recipe 60: Desserts / Seasonal / Mini Apple Pies
+    id: "mini-apple-pies", // Unique URL slug (#recipe=mini-apple-pies)
+    title: "Mini Apple Pies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#ApplePie", "#American"], // Tag pills
+    prepTime: "—", // Prep time (not listed in source)
+    cookTime: "23 min", // Cook time (20–25 min at 375°F / 190°C)
+    totalTime: "—", // Total time (not listed in source)
+    servingsLabel: "8 Pies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "BKO9BsSfj6g", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/mini-apple-pie.webp", // Update to match your assets/ image filename
+    summary: "Bite-sized, portable spiced apple pies cut from rolled pie crust rounds, brushed with egg wash, and topped with turbinado sugar—great served with ice cream and caramel sauce.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "crusts", item: "pie crusts (store-bought or homemade)" },
+      { amount: 4, unit: "", item: "baking apples, diced" },
+      { amount: 0.25, unit: "cup", item: "granulated sugar" },
+      { amount: 0.25, unit: "cup", item: "brown sugar" },
+      { amount: 1, unit: "tsp", item: "ground cinnamon" },
+      { amount: 0.25, unit: "tsp", item: "ground ginger" },
+      { amount: 0.25, unit: "tsp", item: "ground nutmeg" },
+      { amount: 1, unit: "pinch", item: "ground cloves" },
+      { amount: 1, unit: "tsp", item: "lemon juice" },
+      { amount: 1, unit: "tbsp", item: "cornstarch" },
+      { amount: 1, unit: "", item: "egg (for egg wash)" },
+      { amount: 0.5, unit: "cup", item: "turbinado sugar (for sprinkling before baking)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Filling & Oven: Preheat oven to 375°F (190°C), then toss diced apples with granulated sugar, brown sugar, cinnamon, ginger, nutmeg, cloves, lemon juice, and cornstarch in a mixing bowl.",
+      "Cut & Assemble Mini Pies: Roll out pie crusts and cut matching pairs of ~4-inch circles for tops and bottoms (optionally cut decorative shapes in top crusts), spoon filling into the center of each bottom circle, cover with a top circle, and crimp edges with a fork.",
+      "Bake & Serve: Brush with 2 coats of egg wash, sprinkle with turbinado sugar, bake for 20–25 minutes until golden brown and bubbling, and serve with ice cream and caramel sauce."
+    ], // Ends steps
+    funFact: "Apple pie dates back to 14th-century England and became an American cultural icon in the 20th century, while mini pies offer a portable modern spin on the classic." // Fun fact
+  }, // Ends Mini Apple Pies
+
+  { // Recipe 61: Dinner / Hamburger Buns
+    id: "hamburger-buns", // Unique URL slug (#recipe=hamburger-buns)
+    title: "Hamburger Buns", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Dinner", "#HamburgerBuns", "#Baking", "#American"], // Tag pills
+    prepTime: "45 min", // Prep time
+    cookTime: "25 min", // Cook time (15–20 min at 375°F / 190°C)
+    totalTime: "3 hr 10 min", // Total time
+    servingsLabel: "8 Buns", // Display servings label
+    calories: "280 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "CI3C1gJWTEw", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/hamburger-buns.webp", // Update to match your assets/ image filename
+    summary: "Soft, homemade hamburger buns made from scratch with rapid-rise yeast and melted butter—great for BBQs, sandwiches, or dinner rolls and freezer-friendly for later.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "packet", item: "rapid rise yeast" },
+      { amount: 3, unit: "tsps", item: "sugar" },
+      { amount: 1, unit: "cup", item: "warm water" },
+      { amount: 4, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "", item: "eggs (plus 1 egg for egg wash)" },
+      { amount: 0.25, unit: "cup", item: "melted butter (plus extra melted butter for brushing after baking if desired)" },
+      { amount: 1.25, unit: "tsps", item: "salt" },
+      { amount: 1, unit: "tsp", item: "oil (for greasing the bowl)" },
+      { amount: 1, unit: "tsp", item: "milk (for egg wash)" },
+      { amount: 1, unit: "serving", item: "sesame seeds (optional, for topping)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Activate Yeast & Mix Dough: Mix warm water, rapid-rise yeast, and sugar and let sit 10 minutes until bubbly, then combine with flour, 2 eggs, melted butter, and salt until a dough ball forms.",
+      "Knead & First Rise: Knead on a floured surface for about 10 minutes until smooth and elastic, place in an oil-greased bowl, cover, and let rise for 30 minutes until doubled in size.",
+      "Shape & Second Rise: Divide dough into 8 equal pieces, shape into buns on a parchment-lined baking sheet, and let rise for another 30 minutes while preheating the oven to 375°F (190°C).",
+      "Bake & Cool: Brush with 1 beaten egg mixed with 1 tsp milk, sprinkle optional sesame seeds, bake 15–20 minutes until golden brown, optionally brush with melted butter right out of the oven, and cool on a wire rack (freeze well for later use)."
+    ], // Ends steps
+    funFact: "The modern bun-and-burger pairing rose in the late 19th to early 20th century in the U.S.—with early claims linked to the 1904 St. Louis World's Fair as well as late-1800s eateries across several states." // Fun fact
+  }, // Ends Hamburger Buns
+
+  { // Recipe 62: Desserts / Strawberry Puff Pastries
+    id: "strawberry-puff-pastries", // Unique URL slug (#recipe=strawberry-puff-pastries)
+    title: "Strawberry Puff Pastries", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Strawberries", "#PuffPastry", "#American"], // Tag pills
+    prepTime: "5 min", // Prep time
+    cookTime: "20 min", // Cook time (17–20 min at 375°F / 190°C)
+    totalTime: "35 min", // Total time
+    servingsLabel: "6 Servings", // Display servings label
+    calories: "180 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "q1GMBZvVMZ4", // YouTube video ID
+    baseServings: 6, // Default serving count for ingredient scaling
+    image: "assets/strawberry-puff-pastry.webp", // Update to match your assets/ image filename
+    summary: "Light, flaky puff pastry squares topped with egg wash and shaved almonds or turbinado sugar, finished once cooled with cream Chantilly, fresh strawberries or fruit, and powdered sugar.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "sheet", item: "puff pastry (or both sheets in the box if making a larger batch)" },
+      { amount: 1, unit: "", item: "egg (for egg wash brushing)" },
+      { amount: 0.5, unit: "cup", item: "shaved almonds" },
+      { amount: 1, unit: "serving", item: "turbinado sugar (optional, for topping)" },
+      { amount: 1, unit: "serving", item: "cream Chantilly and fresh strawberries or fruit (for decorating; or whipped cream, frosting, pudding, cream cheese, custard, or chocolate)" },
+      { amount: 1, unit: "serving", item: "powdered sugar (optional, for dusting before serving)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Cut Pastry: Preheat oven to 375°F (190°C), unfold puff pastry onto parchment paper on a baking sheet, and divide into 6 equal pieces.",
+      "Brush, Top & Bake: Brush each piece with egg wash, top with shaved almonds or optional turbinado sugar, and bake for about 17–20 minutes until golden brown.",
+      "Cool & Decorate: Cool puff pastry pieces completely, top with cream Chantilly and fresh strawberries or preferred fruit/fillings just before serving, and dust lightly with powdered sugar (store in an airtight container for a few days)."
+    ], // Ends steps
+    funFact: "French pastry chef Claude Lorrain is credited with inventing pâte feuilletée (puff pastry) in the 17th century while trying to bake a light bread for his sick father, creating flaky layers from butter expanding in the oven." // Fun fact
+  }, // Ends Strawberry Puff Pastries
+
+  { // Recipe 63: Desserts / Snacks / Cherry Madeleines
+    id: "cherry-madeleines", // Unique URL slug (#recipe=cherry-madeleines)
+    title: "Cherry Madeleines", // Recipe title
+    categories: ["desserts", "snacks"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Snacks", "#Madeleines", "#French"], // Tag pills
+    prepTime: "30 min", // Prep time
+    cookTime: "20 min", // Cook time (about 12–13 min at 375°F)
+    totalTime: "1 hr 50 min", // Total time
+    servingsLabel: "24 Madeleines", // Display servings label
+    calories: "80 kcal", // Calories per serving
+    cuisine: "French", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "jh1ljUyX7FE", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/cherry-madeline.webp", // Update to match your assets/ image filename
+    summary: "Delicate French shell-shaped cakes made with browned butter (beurre noisette), almond flour, and fresh cherry halves—best enjoyed slightly warm on the day of baking (consider doubling the batch).", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 0.5, unit: "cup", item: "sugar" },
+      { amount: 3, unit: "", item: "egg whites" },
+      { amount: 0.5, unit: "stick", item: "unsalted butter (for beurre noisette)" },
+      { amount: 0.25, unit: "cup", item: "ground almonds (almond flour)" },
+      { amount: 0.25, unit: "cup", item: "all-purpose flour" },
+      { amount: 5, unit: "cherries", item: "cherries, washed, pitted, and halved" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Make Beurre Noisette & Batter: Gently heat unsalted butter in a saucepan until lightly browned, remove immediately, and whisk egg whites, sugar, ground almonds, and all-purpose flour until light and fluffy before mixing in the browned butter.",
+      "Chill & Prep Cherries: Refrigerate the batter for 30 minutes while washing, pitting, and halving the cherries.",
+      "Fill Mold & Bake: Stir chilled batter briefly, fill a prepared madeleine mold about 3/4 full, lay half a cherry on top without pressing down (it sinks while baking), and bake at 375°F for about 12–13 minutes.",
+      "Cool & Serve: Cool for a few minutes and serve slightly warm the same day (doubling the recipe is recommended)."
+    ], // Ends steps
+    funFact: "Madeleines earned literary fame through Marcel Proust's novel In Search of Lost Time and are classically paired with tea for their signature shell shape." // Fun fact
+  }, // Ends Cherry Madeleines
+
+  { // Recipe 64: Desserts / Ice Cream Cone Cupcakes
+    id: "ice-cream-cone-cupcakes", // Unique URL slug (#recipe=ice-cream-cone-cupcakes)
+    title: "Ice Cream Cone Cupcakes", // Recipe title
+    categories: ["desserts", "snacks"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cupcakes", "#IceCreamCones", "#PartyTreat"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "25 min", // Cook time (about 20–25 min at 350°F / 175°C)
+    totalTime: "45 min", // Total time
+    servingsLabel: "14 Servings", // Display servings label
+    calories: "220 kcal", // Calories per serving
+    cuisine: "Desserts", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "NhRdKyAvZ38", // YouTube video ID
+    baseServings: 14, // Default serving count for ingredient scaling
+    image: "assets/ice-crem-cone-cupcake.webp", // Update to match your assets/ image filename
+    summary: "Whimsical cupcakes baked directly inside flat-bottom ice cream cones and topped with frosting, sprinkles, and optional cherries—great for parties and kids.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "box", item: "favorite cake mix plus box-directed ingredients (typically ~1 cup water, 1/2 cup oil, and 3 eggs, though box instructions vary)" },
+      { amount: 1, unit: "box", item: "flat-bottom ice cream cones (not sugar cones)" },
+      { amount: 1, unit: "batch", item: "frosting or cream (such as store-bought frosting, Chantilly cream, or buttercream)" },
+      { amount: 1, unit: "serving", item: "sprinkles of choice" },
+      { amount: 1, unit: "serving", item: "cherries (optional, for topping)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Cones & Batter: Preheat oven to 350°F (175°C), stand the flat-bottom ice cream cones upright in cupcake pan wells without non-stick spray, and prepare the cake mix as directed on the box.",
+      "Fill & Bake: Scoop about 2 small scoops of batter into each cone (use extra batter for extra cupcakes or cake donuts), then bake at 350°F (175°C) for about 20–25 minutes until a toothpick inserted into the center comes out clean.",
+      "Cool & Decorate: Let cupcakes cool for 30 minutes, then top with frosting or cream, sprinkles, and an optional cherry."
+    ], // Ends steps
+    funFact: "Baking cake batter inside ice cream cones turned classic cupcakes into an easy-to-serve party favorite that looks like ice cream cones for kids and adults alike." // Fun fact
+  }, // Ends Ice Cream Cone Cupcakes
+
+  { // Recipe 65: Desserts / Blueberry Puff Pastries
+    id: "blueberry-puff-pastries", // Unique URL slug (#recipe=blueberry-puff-pastries)
+    title: "Blueberry Puff Pastries", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Blueberries", "#PuffPastry", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "30 min", // Cook time (about 17–20 min at 375°F / 190°C)
+    totalTime: "50 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "IPS-Kc06SE4", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/blueberry-puff-pastry2.webp", // Update to match your assets/ image filename
+    summary: "Flaky puff pastry hand pies filled with sweetened cream cheese, blueberry jam, and blueberries (fresh or unthawed frozen), crimped and dusted with powdered sugar.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "sheet", item: "puff pastry (or both sheets in the box for 8 hand pies)" },
+      { amount: 4, unit: "oz", item: "cream cheese (for filling)" },
+      { amount: 1, unit: "tbsp", item: "cornstarch (for filling)" },
+      { amount: 1, unit: "tbsp", item: "sugar (for filling)" },
+      { amount: 0.5, unit: "tsp", item: "lemon juice (for filling)" },
+      { amount: 0.5, unit: "tsp", item: "vanilla (for filling)" },
+      { amount: 1, unit: "serving", item: "fresh blueberries or favorite fruit (if using frozen blueberries, do not thaw before filling)" },
+      { amount: 0.5, unit: "cup", item: "blueberry jam or jelly (for filling)" },
+      { amount: 1, unit: "", item: "egg (for brushing/egg wash)" },
+      { amount: 0.5, unit: "cup", item: "shaved almonds (for topping)" },
+      { amount: 1, unit: "serving", item: "turbinado sugar (optional, for topping)" },
+      { amount: 1, unit: "serving", item: "powdered sugar (for dusting after baking)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Oven & Filling: Preheat oven to 375°F (190°C) and whisk cream cheese, cornstarch, sugar, lemon juice, and vanilla until smooth.",
+      "Divide & Fill Pastry: Unfold puff pastry onto parchment paper on a baking sheet, divide into 4 sections with a center fold mark on each, spoon about 2 tsps cream cheese filling into each center, and top with a few blueberries (or fruit) and about 2 tsps blueberry jam.",
+      "Fold, Seal & Bake: Fold pastry over each filling, press around edges, trim/cut cleanly, seal with a fork, poke steam holes on top (repeating for the second sheet), brush with egg wash (and add shaved almonds or optional turbinado sugar if using), and bake at 375°F (190°C) for about 17–20 minutes until golden brown.",
+      "Cool & Dust: Cool completely and lightly dust with powdered sugar before serving."
+    ], // Ends steps
+    funFact: "You can bake with either fresh or frozen blueberries in these puff pastry pies—just add frozen blueberries straight from the freezer without thawing first." // Fun fact
+  }, // Ends Blueberry Puff Pastries
+
+  { // Recipe 66: Desserts / Double Chocolate Muffins
+    id: "double-chocolate-muffins", // Unique URL slug (#recipe=double-chocolate-muffins)
+    title: "Double Chocolate Muffins", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Chocolate", "#Muffins", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time (plus 2–3 hr room-temperature prep for eggs, milk, and sour cream)
+    cookTime: "30 min", // Cook time (5 min at 425°F, then 15 min at 350°F for standard muffins)
+    totalTime: "45 min", // Total time
+    servingsLabel: "12 Muffins", // Display servings label
+    calories: "104 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "S2F-e0bo68w", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/double-chocolate-muffins.webp", // Update to match your assets/ image filename
+    summary: "Rich, moist cocoa and chocolate-chip muffins made with sour cream and milk—great for breakfast or a sweet snack, easily scaled to 24 mini or 6 jumbo muffins, and freezer-friendly.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "cup", item: "granulated sugar" },
+      { amount: 0.5, unit: "cup", item: "Hershey's unsweetened natural cocoa powder" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 1.75, unit: "cups", item: "semi-sweet chocolate chips" },
+      { amount: 2, unit: "", item: "large eggs, room temperature" },
+      { amount: 0.75, unit: "cup", item: "sour cream, room temperature" },
+      { amount: 0.5, unit: "cup", item: "avocado oil (or preferred oil)" },
+      { amount: 0.5, unit: "cup", item: "whole milk, room temperature" },
+      { amount: 1.5, unit: "tsps", item: "vanilla extract" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Mix Batters: Bring eggs, milk, and sour cream to room temperature 2–3 hours ahead, preheat oven to 425°F, whisk flour, sugar, cocoa powder, baking soda, and salt in a large bowl, and combine eggs, oil, milk, and vanilla extract in a separate bowl.",
+      "Combine & Fill Pan: Fold wet ingredients into dry ingredients with a spatula, stir in sour cream, gently mix in semi-sweet chocolate chips, line a 12-cup muffin pan with cupcake liners lightly sprayed with non-stick baking spray, and scoop batter to the top of each liner.",
+      "Bake & Cool: Bake at 425°F for 5 minutes, lower heat to 350°F and bake for about 15 more minutes for standard muffins (or bake mini muffins about 14–15 minutes at 350°F), then cool before eating (freezes well and thaws overnight)."
+    ], // Ends steps
+    funFact: "Ancient Mesoamerican civilizations like the Olmecs, Mayans, and Aztecs first turned cacao into chocolate over 3,000 years ago—using it as a ceremonial drink and currency long before sugar and milk arrived in Europe in the 1500s." // Fun fact
+  }, // Ends Double Chocolate Muffins
+
+  { // Recipe 67: Desserts / Secret Kiss Cookies
+    id: "secret-kiss-cookies", // Unique URL slug (#recipe=secret-kiss-cookies)
+    title: "Secret Kiss Cookies", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cookies", "#HersheysKisses", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus 1 hr dough chill)
+    cookTime: "15 min", // Cook time (15 min at 375°F)
+    totalTime: "1 hr 3 min", // Total time
+    servingsLabel: "5 Servings", // Display servings label
+    calories: "170 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "TMbEuKsdIPs", // YouTube video ID
+    baseServings: 5, // Default serving count for ingredient scaling
+    image: "assets/secret-kiss-cookies.webp", // Update to match your assets/ image filename
+    summary: "Buttery walnut cookies baked around a hidden milk chocolate kiss center and double-coated in powdered sugar (or optional cocoa-sugar) for a sweet surprise.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "sticks", item: "butter" },
+      { amount: 0.5, unit: "cup", item: "granulated sugar" },
+      { amount: 1, unit: "tsp", item: "vanilla extract" },
+      { amount: 1.75, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "cup", item: "finely chopped walnuts" },
+      { amount: 6, unit: "oz", item: "Hershey's Kisses milk chocolates (1 bag, unwrapped)" },
+      { amount: 2, unit: "cups", item: "powdered sugar (for rolling; or 1/3 cup powdered sugar plus 1 tbsp Hershey's cocoa for a cocoa twist)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix & Chill Dough: Cream butter and sugar in a large bowl, mix in vanilla extract, blend in flour and finely chopped walnuts, cover with plastic wrap, and refrigerate for 1 hour.",
+      "Wrap Kisses & Bake: Preheat oven to 375°F, unwrap the Hershey's Kisses, scoop and flatten small circles of chilled dough, enclose a chocolate kiss completely inside each, place on a parchment-lined baking sheet, and bake at 375°F for 15 minutes.",
+      "Double Coat in Sugar: Cool baked cookies for 30 minutes until warm enough to handle without burning, roll in powdered sugar (or cocoa-powdered sugar mix) so the first coat sticks, cool completely, and roll once more in cold powdered sugar before serving so it does not melt."
+    ], // Ends steps
+    funFact: "Hiding chocolate inside cookie dough has long been a baking favorite, and tucking a whole Hershey's Kiss inside gives the classic treat a surprise center." // Fun fact
+  }, // Ends Secret Kiss Cookies
+
+  { // Recipe 68: Desserts / Snacks / Cake Pops
+    id: "cake-pops", // Unique URL slug (#recipe=cake-pops)
+    title: "Cake Pops", // Recipe title
+    categories: ["desserts", "snacks"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Snacks", "#CakePops", "#NoBake", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus 1 hr dough chill)
+    cookTime: "—", // No-bake recipe
+    totalTime: "1 hr 20 min", // Total time
+    servingsLabel: "18 Cake Pops", // Display servings label
+    calories: "150 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "l6bI5yJxQ3o", // YouTube video ID
+    baseServings: 18, // Default serving count for ingredient scaling
+    image: "assets/cake-pops.webp", // Update to match your assets/ image filename
+    summary: "No-bake cake pops made by blending store-bought frosted sugar cookies and cream cheese into chilled balls, dipped in melted chocolate and sprinkles—freezer-friendly anytime treats.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 16, unit: "oz", item: "frosted sugar cookies (1 lb store-bought pack, crushed to fine crumbs)" },
+      { amount: 8, unit: "oz", item: "cream cheese, room temperature (remove foil wrapper before microwaving briefly if cold)" },
+      { amount: 1, unit: "bag", item: "white or dark melting chocolate or chocolate chips (melt in small batches, starting with ~1/3 bag)" },
+      { amount: 18, unit: "sticks", item: "cake pop sticks (plus bags and ties for wrapping)" },
+      { amount: 1, unit: "serving", item: "sprinkles of choice (for decorating)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Crush & Mix Dough: Crush frosted sugar cookies into fine crumbs in a mixing bowl (by hand or with a mixer), add room-temperature cream cheese (unwrapped if warmed briefly in the microwave), and mix into a smooth paste.",
+      "Scoop & Chill: Scoop small dough balls onto a baking sheet, refrigerate for about 1 hour, and set out sprinkles in small bowls while chilling.",
+      "Dip, Decorate & Set: Melt chocolate in small batches in the microwave in 30-second bursts stirring between intervals, dip stick tips in chocolate and insert into chilled balls (let set longer if sticks slip), dip each pop in chocolate to coat while letting excess drip, add sprinkles while wet, and set upright to harden before bagging or freezing."
+    ], // Ends steps
+    funFact: "No-bake cake pops skip the oven altogether while keeping the playful, customizable party appeal that made cake pops a favorite for celebrations." // Fun fact
+  }, // Ends Cake Pops
+
+  { // Recipe 69: Desserts / CheeseCake (NY)
+    id: "cheesecake-ny", // Unique URL slug (#recipe=cheesecake-ny)
+    title: "CheeseCake (NY)", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cheesecake", "#NewYorkStyle", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus 6–8 hr or overnight oven cool)
+    cookTime: "1 hr", // Cook time (8 min crust bake + 45 min filling bake at 325°F)
+    totalTime: "1 hr 40 min", // Total time
+    servingsLabel: "12 Servings", // Display servings label
+    calories: "205 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "_m2003o1EaY", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/cheesecake-ny.webp", // Update to match your assets/ image filename
+    summary: "Rich, creamy New York-style cheesecake with a shortbread cookie crust and sour cream filling, slowly cooled in a cracked oven to prevent surface cracks.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "box", item: "shortbread cookies (Lorna Doone brand recommended, crushed into fine crumbs)" },
+      { amount: 1, unit: "stick", item: "butter, melted (for crust)" },
+      { amount: 32, unit: "oz", item: "cream cheese (four 8 oz packs, for filling)" },
+      { amount: 1, unit: "cup", item: "sugar (for filling)" },
+      { amount: 2, unit: "tsps", item: "lemon juice (for filling)" },
+      { amount: 2, unit: "", item: "eggs (for filling)" },
+      { amount: 16, unit: "oz", item: "full-fat sour cream (1 container, for filling)" },
+      { amount: 2, unit: "tsps", item: "cornstarch (for filling)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for filling)" },
+      { amount: 1, unit: "tsp", item: "vanilla (for filling)" },
+      { amount: 1, unit: "serving", item: "favorite fruits and whipped cream (for decorating after cooling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Bake Crust: Crush shortbread cookies into fine crumbs (in a gallon Ziploc bag with a rolling pin or in a food processor), mix with melted butter, press evenly into the bottom of a cheesecake mold, and bake at 325°F for 8 minutes before setting aside on the stove.",
+      "Mix & Bake Filling: Blend cream cheese and sugar until smooth, mix in lemon juice and eggs until combined, then gently mix in full-fat sour cream, cornstarch, salt, and vanilla without overmixing; pour over the crust and bake at 325°F for 45 minutes.",
+      "Slow Cool & Decorate: Turn off the oven, prop the door open slightly with a wooden spoon without moving the cheesecake, let it cool undisturbed in the oven for at least 6–8 hours or overnight to help prevent cracking, and top with preferred fruits and whipped cream."
+    ], // Ends steps
+    funFact: "While cheesecake dates back to ancient Greece—where it was served to athletes at the first Olympic Games in 776 BC—the dense, creamy New York style was born in the late 1920s when restaurateur Arnold Reuben swapped cottage cheese for cream cheese." // Fun fact
+  }, // Ends CheeseCake (NY)
+
+  { // Recipe 70: Desserts / Seasonal / Sugar Cookies
+    id: "sugar-cookies", // Unique URL slug (#recipe=sugar-cookies)
+    title: "Sugar Cookies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#SugarCookies", "#American"], // Tag pills
+    prepTime: "30 min", // Prep time (plus at least 3 hr room-temp prep and 1 hr to overnight dough chill)
+    cookTime: "40 min", // Cook time (8–10 min at 400°F)
+    totalTime: "1 hr 20 min", // Total time
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "160 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "Uq_zVrXDqhQ", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/sugar-cookies.webp", // Update to match your assets/ image filename
+    summary: "Classic roll-and-cut sugar cookies made for holiday shaping and decorating, or sandwiching with jelly or Nutella and powdered sugar as Linzer-style cookies.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "cup", item: "butter, room temperature (set out at least 3 hours or overnight; or microwave 1 stick at a time for 20–30 seconds)" },
+      { amount: 1, unit: "cup", item: "sugar" },
+      { amount: 2, unit: "", item: "eggs, room temperature (set out at least 3 hours or place in warm water for 30 minutes)" },
+      { amount: 2, unit: "tsps", item: "vanilla" },
+      { amount: 2.75, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "salt" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Bring Ingredients to Room Temp & Mix Dough: Let butter and eggs sit out at least 3 hours (or warm eggs in water for 30 minutes and soften butter in 20–30 second microwave bursts per stick), cream butter and sugar, mix in eggs and vanilla, and blend in flour, baking powder, and salt until combined.",
+      "Chill & Cut Shapes: Refrigerate dough for 1 hour or overnight (let overnight dough sit 30 minutes before rolling so it is not too firm), preheat oven to 400°F, roll dough on parchment paper to 1/8-inch thickness, cut shapes with cookie cutters, and transfer with a spatula to a parchment-lined baking sheet.",
+      "Bake, Cool & Decorate: Bake at 400°F for 8–10 minutes, cool completely, and decorate for holidays or sandwich with jelly or Nutella and a light dusting of confectioners' sugar."
+    ], // Ends steps
+    funFact: "Sugar cookies trace back to German settlers in mid-1700s Nazareth, Pennsylvania—where they were first known as 'Nazareth Cookies'—before becoming a lasting holiday baking tradition." // Fun fact
+  }, // Ends Sugar Cookies
+
+  { // Recipe 71: Desserts / Breakfast / Snacks / Blueberry Scones
+    id: "blueberry-scones", // Unique URL slug (#recipe=blueberry-scones)
+    title: "Blueberry Scones", // Recipe title
+    categories: ["desserts", "breakfast", "snacks"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Breakfast", "#Snacks", "#Blueberries", "#Scottish"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "15 min", // Cook time (25 min at 400°F listed in instructions)
+    totalTime: "30 min", // Total time
+    servingsLabel: "10 Scones", // Display servings label
+    calories: "160 kcal", // Calories per serving
+    cuisine: "Scottish", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "yBChitGawpM", // YouTube video ID
+    baseServings: 10, // Default serving count for ingredient scaling
+    image: "assets/blueberry-scones2.webp", // Update to match your assets/ image filename
+    summary: "Tender, fruit-filled scones made with grated frozen butter to hold their shape, brushed with heavy cream and coarse sugar, and finished with a vanilla glaze.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "all-purpose flour (plus extra for flouring hands/counter if dough is sticky)" },
+      { amount: 0.5, unit: "cup", item: "granulated sugar" },
+      { amount: 2.5, unit: "tsps", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "ground cinnamon" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "unsalted butter, frozen (grated with a cheese grater so scones keep their shape instead of spreading)" },
+      { amount: 0.5, unit: "cup", item: "heavy cream (plus 2 tbsps for brushing scones)" },
+      { amount: 1, unit: "", item: "large egg" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "cup", item: "fresh or frozen blueberries" },
+      { amount: 4, unit: "tsps", item: "turbinado sugar (optional, for sprinkling)" },
+      { amount: 1, unit: "cup", item: "powdered sugar (for vanilla glaze after baking)" },
+      { amount: 4, unit: "tbsps", item: "milk (for vanilla glaze after baking)" },
+      { amount: 0.25, unit: "tsp", item: "vanilla (for vanilla glaze after baking)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Grate Butter & Mix Dough: Grate frozen butter on a cheese grater, whisk flour, sugar, baking powder, cinnamon, and salt in a large bowl, cut in the grated butter with a pastry cutter or fork, and mix in heavy cream, egg, vanilla extract, and blueberries.",
+      "Shape & Prep Pan: Turn dough onto a counter, shape into a ball with floured hands (adding a little flour if sticky), press onto parchment paper into an 8-inch disk, cut into wedges, place 1–2 inches apart on a parchment-lined or sprayed baking sheet, brush with remaining heavy cream, and sprinkle with coarse/turbinado sugar.",
+      "Bake & Glaze: Bake at 400°F for about 25 minutes, cool for a few minutes, whisk powdered sugar, milk, and vanilla into a glaze, and drizzle over the scones with a sprinkle of coarse sugar."
+    ], // Ends steps
+    funFact: "Scones are a classic British and Irish tea-time staple traditionally leavened with baking powder and made with wheat or oatmeal." // Fun fact
+  }, // Ends Blueberry Scones
+
+  { // Recipe 72: Desserts / Breakfast / Snacks / Banana Bread
+    id: "banana-bread", // Unique URL slug (#recipe=banana-bread)
+    title: "Banana Bread", // Recipe title
+    categories: ["desserts", "breakfast", "snacks"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Breakfast", "#Snacks", "#BananaBread", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "1 hr", // Cook time (60 min at 350°F / 175°C)
+    totalTime: "1 hr 15 min", // Total time
+    servingsLabel: "12 Slices", // Display servings label
+    calories: "102 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "", // No YouTube video for this recipe
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/bannana-bread.webp", // Update to match your assets/ image filename
+    summary: "Moist, classic walnut banana bread made with ripe mashed bananas and sour cream, topped with extra walnuts and turbinado sugar before baking.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "stick", item: "unsalted butter" },
+      { amount: 1, unit: "cup", item: "white sugar" },
+      { amount: 2, unit: "", item: "eggs, room temperature" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1.5, unit: "cups", item: "all-purpose flour" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 3, unit: "bananas", item: "ripe bananas with dark spots (3 large or 4 medium)" },
+      { amount: 0.5, unit: "cup", item: "sour cream" },
+      { amount: 1, unit: "cup", item: "chopped walnuts (plus extra for sprinkling on top before baking)" },
+      { amount: 2, unit: "tsps", item: "turbinado sugar (for sprinkling on top)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Mash Bananas: Preheat oven to 350°F (175°C), grease a 9×5-inch non-stick loaf pan, and mash peeled ripe bananas inside a gallon zip-top bag until smooth.",
+      "Mix Batter: Cream butter, sugar, eggs, and vanilla extract in a large bowl, stir in mashed bananas, whisk flour, baking soda, and salt in a smaller bowl and fold into the wet mixture, then mix in sour cream and fold in chopped walnuts.",
+      "Bake & Cool: Pour batter into the greased loaf pan (sprinkle top with extra walnuts and turbinado sugar), bake for 60 minutes until a toothpick inserted in the center comes out clean, cool in the pan for a few minutes (covering loosely with foil helps lock in moisture), and transfer to a wire rack to cool completely before slicing."
+    ], // Ends steps
+    funFact: "Banana bread surged in popularity across the United States in the 1930s as baking soda and baking powder became kitchen staples and home bakers looked for ways to use overripe bananas." // Fun fact
+  }, // Ends Banana Bread
+
+  { // Recipe 73: Desserts / Rustic Apple Tart
+    id: "rustic-apple-tart", // Unique URL slug (#recipe=rustic-apple-tart)
+    title: "Rustic Apple Tart", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#AppleTart", "#Apples", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time (plus at least 30 min dough chill)
+    cookTime: "20 min", // Cook time (35–40 min at 375°F / 190°C listed in instructions)
+    totalTime: "35 min", // Total time
+    servingsLabel: "8 Slices", // Display servings label
+    calories: "200 kcal", // Calories per serving
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "", // No YouTube video for this recipe
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/rustic-apple-tart.webp", // Update to match your assets/ image filename
+    summary: "Free-form rustic tart with a flaky all-butter crust filled with cinnamon-spiced sliced apples, brushed with egg wash and turbinado sugar, and glazed warm with apricot jelly.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1.5, unit: "cups", item: "all-purpose flour, spooned and leveled (for crust)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for crust)" },
+      { amount: 2, unit: "tbsps", item: "granulated sugar (for crust)" },
+      { amount: 12, unit: "tbsps", item: "very cold unsalted butter, cut into 1/2-inch pieces (1 1/2 sticks, for crust)" },
+      { amount: 0.25, unit: "cup", item: "very cold water (for crust)" },
+      { amount: 1.75, unit: "lbs", item: "baking apples, peeled, cored, and sliced (about 3 large apples)" },
+      { amount: 0.33, unit: "cup", item: "sugar (for filling)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (for filling)" },
+      { amount: 2, unit: "tsps", item: "cinnamon (for filling)" },
+      { amount: 2, unit: "tsps", item: "cold unsalted butter, cut into small cubes (for dotting filling)" },
+      { amount: 0.125, unit: "tsp", item: "salt (about a pinch, for filling)" },
+      { amount: 2, unit: "tsps", item: "cornstarch (for filling)" },
+      { amount: 2, unit: "tsps", item: "lemon juice (for filling)" },
+      { amount: 0.25, unit: "cup", item: "raw turbinado sugar (optional, for sprinkling crust edge)" },
+      { amount: 1, unit: "", item: "egg, beaten (for egg wash before baking)" },
+      { amount: 1, unit: "serving", item: "apricot jelly thinned with 1 tsp water (warmed for glazing after baking)" },
+      { amount: 1, unit: "serving", item: "powdered sugar (optional, for dusting before serving)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Make & Chill Crust: Whisk flour, salt, and granulated sugar in a mixing bowl, cut in cold cubed butter until coarse crumbs form, add ice-cold water 1 spoon at a time until dough holds together when pinched without overmixing, gently shape into a ball, flatten into a wrapped disc, and chill at least 30 minutes (up to 24 hours).",
+      "Prep Filling & Roll Dough: Preheat oven to 375°F (190°C), toss peeled, cored, and sliced apples with sugar, cinnamon, lemon juice, vanilla, cornstarch, and pinch of salt, and roll chilled dough directly on parchment paper on a baking sheet into a 12-inch circle.",
+      "Assemble & Bake: Arrange apples over the center of the dough (dotting with small cold butter cubes if desired), fold/leave exposed crust edges, brush edges with beaten egg wash, sprinkle with optional raw turbinado sugar, and bake at 375°F (190°C) for 35–40 minutes until golden and tender.",
+      "Glaze & Serve: Microwave apricot jelly with 1 tsp water for 30 seconds, brush over the hot tart immediately out of the oven for a glossy finish, and lightly dust with powdered sugar before serving if desired."
+    ], // Ends steps
+    funFact: "The word 'tart' comes from the French 'tarte'—originally referring to either a pie or open-topped pastry—with medieval European roots dating back to at least 1550." // Fun fact
+  }, // Ends Rustic Apple Tart
+
+  { // Recipe 74: Desserts / Choco Flan
+    id: "choco-flan", // Unique URL slug (#recipe=choco-flan)
+    title: "Choco Flan", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Chocoflan", "#ImpossibleCake", "#Flan", "#Mexican"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "1 hr 30 min", // Cook time (1.5 hr at 350°F in a water bath)
+    totalTime: "4 hr 50 min", // Total time (includes 3 hr cooling time)
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "", // Calories not specified in source
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "", // No YouTube video for this recipe
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/choco-flan.webp", // Update to match your assets/ image filename
+    summary: "Mexico's famous 'Impossible Cake'—rich chocolate cake and creamy cream-cheese flan layered in a Bundt pan over caramel sauce that magically swap places while baking in a water bath.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "box", item: "chocolate cake mix" },
+      { amount: 1, unit: "cup", item: "water (for cake)" },
+      { amount: 0.5, unit: "cup", item: "vegetable oil (for cake)" },
+      { amount: 3, unit: "", item: "eggs (for cake)" },
+      { amount: 4, unit: "oz", item: "cream cheese (for flan)" },
+      { amount: 4, unit: "", item: "eggs (for flan)" },
+      { amount: 1, unit: "can", item: "sweetened condensed milk (for flan)" },
+      { amount: 1, unit: "can", item: "evaporated milk (for flan)" },
+      { amount: 1, unit: "tsp", item: "vanilla extract (for flan)" },
+      { amount: 1, unit: "cup", item: "caramel sauce (1/2 cup for the bottom of the pan before baking + 1/2 cup for drizzling before serving)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Blend Flan & Mix Cake: Blend cream cheese, 4 eggs, sweetened condensed milk, evaporated milk, and vanilla extract until smooth; in a separate bowl, mix chocolate cake mix, water, vegetable oil, and 3 eggs until smooth.",
+      "Layer in Bundt Pan: Spray a Bundt cake pan with non-stick baking spray, pour 1/2 cup caramel sauce into the bottom, set the Bundt pan in a water bath reaching halfway up the pan, pour in the chocolate cake batter first, and slowly pour the flan mixture on top.",
+      "Bake in Water Bath: Cover tightly with aluminum foil and bake at 350°F for 1 hour 30 minutes.",
+      "Cool Completely & Serve: Let cool completely for at least 3 hours or overnight, loosen edges gently with a knife and tap the mold before unmolding onto a platter, and drizzle with the remaining 1/2 cup caramel sauce before serving (store leftovers refrigerated)."
+    ], // Ends steps
+    funFact: "Originating in Mexico, Chocoflan is nicknamed the 'Impossible Cake' because two liquid batters poured into the same pan naturally separate and swap layers in the oven—combining creamy custard flan with chocolate rooted in Mesoamerican cacao history." // Fun fact
+  }, // Ends Choco Flan
+
 ]; // Ends DEFAULT_RECIPES array
 
 /* ==================== ABOUT US DATA (GINA, MOM, MARTIN) ==================== */
