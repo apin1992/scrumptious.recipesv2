@@ -1081,6 +1081,581 @@ const DEFAULT_RECIPES = [ // Begins DEFAULT_RECIPES array
     funFact: "Breakfast burritos adapt traditional Mexican burritos into a portable morning staple in the U.S., and wrapping batches in foil or plastic wrap lets you freeze them and microwave straight from frozen." // Fun fact
   }, // Ends Breakfast Burritos
 
+  { // Recipe 28: Desserts / Seasonal / Mini Christmas Sugar Cookies
+    id: "mini-christmas-sugar-cookies", // Unique URL slug (#recipe=mini-christmas-sugar-cookies)
+    title: "Mini Christmas Sugar Cookies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Desserts", "#Seasonal", "#HolidayBaking", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus 1 hr chill time)
+    cookTime: "12 min", // Cook time
+    totalTime: "1 hr 32 min", // Total time (includes 1 hr chill time)
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "Loradh1okIU", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/mini-sugar-cookies.webp", // Update to match your assets/ image filename
+    summary: "Bite-sized, tender butter sugar cookies made with sour cream and milk, then drizzled or half-dipped in melted semi-sweet chocolate for holiday gatherings and gifting.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour (plus extra for dusting work surface)" },
+      { amount: 2, unit: "", item: "large eggs" },
+      { amount: 1.5, unit: "cups", item: "butter, softened (3 sticks)" },
+      { amount: 1, unit: "cup", item: "granulated sugar" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream" },
+      { amount: 0.33, unit: "cup", item: "milk" },
+      { amount: 5, unit: "oz", item: "semi-sweet chocolate chips (4–6 oz; white or milk chocolate optional, plus optional edible glitter or crushed peppermint)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Make Dough: Cream softened butter and granulated sugar in a large mixing bowl with an electric mixer until light and fluffy, then beat in the eggs and vanilla extract until smooth.",
+      "Add Dry & Wet Ingredients: Gradually mix in flour, baking powder, and salt until just combined, then fold in sour cream and milk until a soft, pliable dough forms.",
+      "Chill Dough: Wrap the dough in plastic wrap and refrigerate for at least 1 hour (or overnight) so it holds its shape and rolls cleanly.",
+      "Roll, Cut & Bake: Preheat the oven to 350°F (175°C). Roll chilled dough on a lightly floured surface to about 1/8-inch thickness, cut holiday shapes spaced 1 inch apart on a parchment-lined baking sheet, bake for 10–12 minutes until edges turn lightly golden, and cool briefly on the tray before moving to a rack.",
+      "Decorate & Set: Microwave chocolate chips in a microwave-safe bowl in 15-second bursts, stirring between intervals until smooth. Drizzle in thin lines with a fork or small spoon (or dip half of each cookie), add optional toppings before setting, and let chocolate harden completely before serving or storing."
+    ], // Ends steps
+    funFact: "Chocolate has long been a staple of holiday baking for its rich warmth, and drizzling melted chocolate over classic sugar cookies adds festive presentation with minimal extra effort." // Fun fact
+  }, // Ends Mini Christmas Sugar Cookies
+
+  { // Recipe 29: Desserts / Seasonal / Christmas Sugar Cookies
+    id: "christmas-sugar-cookies", // Unique URL slug (#recipe=christmas-sugar-cookies)
+    title: "Christmas Sugar Cookies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#HolidayBaking", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus 1 hr chill time)
+    cookTime: "12 min", // Cook time
+    totalTime: "1 hr 32 min", // Total time (includes 1 hr chill time)
+    servingsLabel: "12 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "KsKeONpCTR4", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/christmas-sugar-cookies.webp", // Update to match your assets/ image filename
+    summary: "Tiered Christmas tree sugar cookies stacked with jelly or jam and dusted with powdered sugar—festive treats for holiday gatherings and gift-giving.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour (plus extra for rolling surface)" },
+      { amount: 2, unit: "", item: "large eggs" },
+      { amount: 1.5, unit: "cups", item: "butter, softened (3 sticks)" },
+      { amount: 1, unit: "cup", item: "granulated sugar" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream" },
+      { amount: 0.33, unit: "cup", item: "milk" },
+      { amount: 0.5, unit: "cup", item: "jelly or jam (such as raspberry or strawberry)" },
+      { amount: 0.25, unit: "cup", item: "powdered sugar (plus optional edible glitter or small candy stars)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix the Dough: Cream softened butter and granulated sugar in a large mixing bowl with an electric mixer until light and fluffy, then beat in eggs and vanilla extract until smooth.",
+      "Add Dry & Wet Ingredients: Gradually add flour, baking powder, and salt until just combined, then fold in sour cream and milk until a soft, pliable dough forms.",
+      "Chill the Dough: Wrap the dough in plastic wrap and refrigerate for at least 1 hour (or overnight) for clean cutting and easier rolling.",
+      "Roll, Cut & Bake: Preheat the oven to 350°F (175°C). Roll chilled dough on a lightly floured surface to about 1/8-inch thickness, cut out Christmas tree shapes in at least 3 graduating sizes per tree, place 1 inch apart on parchment-lined baking sheets, and bake 10–12 minutes until edges turn lightly golden. Cool briefly on the sheet before transferring to a cooling rack to cool completely.",
+      "Assemble & Decorate: Once completely cool, spread a thin layer of jelly on a larger tree cookie, press a smaller tree cookie on top, and repeat layering largest to smallest. Dust stacked trees with powdered sugar through a fine-mesh sieve (and add optional edible glitter or candy stars) before serving."
+    ], // Ends steps
+    funFact: "Christmas tree-shaped sugar cookies bring a classic holiday motif to the dessert table and can be adapted across seasons by swapping cookie cutters and sprinkles." // Fun fact
+  }, // Ends Christmas Sugar Cookies
+
+  { // Recipe 30: Desserts / Seasonal / Christmas Sprinkle Cookies
+    id: "christmas-sprinkle-cookies", // Unique URL slug (#recipe=christmas-sprinkle-cookies)
+    title: "Christmas Sprinkle Cookies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Desserts", "#Seasonal", "#HolidayBaking", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "15 min", // Cook time
+    totalTime: "40 min", // Total time (includes 10 min resting/cooling time)
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "974l1Ri9JOY", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/christmas-sprinkle-sugar-cookies.webp", // Update to match your assets/ image filename
+    summary: "Soft, buttery sugar cookies rolled in red and green sprinkles—great for Christmas parties, gifting, or adapting with different sprinkle colors for other holidays.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 4, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "", item: "large eggs" },
+      { amount: 1.5, unit: "cups", item: "butter, softened (3 sticks)" },
+      { amount: 1, unit: "cup", item: "granulated sugar" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 0.5, unit: "cup", item: "sour cream (or Greek yogurt substitute)" },
+      { amount: 0.33, unit: "cup", item: "milk" },
+      { amount: 1, unit: "serving", item: "assorted red and green sprinkles (plus optional edible glitter or crushed candy canes)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Wet Ingredients: Beat softened butter and granulated sugar in a large mixing bowl with an electric mixer until light and fluffy, then mix in eggs and vanilla extract until smooth.",
+      "Add Dry & Wet Ingredients: Gradually mix in flour, baking powder, and salt until just combined, then fold in sour cream (or Greek yogurt) and milk until a soft dough forms.",
+      "Scoop & Coat: Preheat oven to 350°F (175°C) and line a baking sheet with parchment paper (optionally chill dough 15–20 minutes for extra shape stability). Scoop dough balls with a cookie scoop, roll each ball in red and green sprinkles until coated, and space about 2 inches apart on the tray.",
+      "Bake & Cool: Bake at 350°F for 12–15 minutes until edges are lightly golden, let cool on the baking sheet for 5 minutes, then transfer to a cooling rack to cool completely before serving."
+    ], // Ends steps
+    funFact: "Red and green sprinkles bring classic holiday color to festive baking, and swapping sprinkle colors lets you tailor the same cookie base to any celebration." // Fun fact
+  }, // Ends Christmas Sprinkle Cookies
+
+  { // Recipe 31: Desserts / Seasonal / Cookie Sticks
+    id: "cookie-sticks", // Unique URL slug (#recipe=cookie-sticks)
+    title: "Cookie Sticks", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Desserts", "#Seasonal", "#Christmas", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time (plus 1 hr chill time)
+    cookTime: "12 min", // Cook time
+    totalTime: "1 hr 27 min", // Total time (includes 1 hr chill time)
+    servingsLabel: "24 Sticks", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "1FF-FEsf1vU", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/cookie-sticks.webp", // Update to match your assets/ image filename
+    summary: "Buttery sugar cookie sticks cut into strips, half-dipped in melted semi-sweet chocolate, and topped with holiday sprinkles or toppings—great for parties, gifting, or snacking.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "cup (226g)", item: "butter, softened (at least 3 hours or overnight)" },
+      { amount: 1, unit: "cup (200g)", item: "granulated sugar" },
+      { amount: 2, unit: "", item: "large eggs, at room temperature" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 2.75, unit: "cups (345g)", item: "all-purpose flour" },
+      { amount: 1, unit: "tsp", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 6, unit: "oz", item: "semi-sweet chocolate chips (for dipping)" },
+      { amount: 1, unit: "serving", item: "sprinkles, crushed nuts, or colored sugar (for decorating while chocolate is wet)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep & Mix Dough: Bring butter and eggs to room temperature (at least 3 hours or overnight). Cream butter and sugar until light and fluffy, mix in eggs and vanilla extract, then gradually mix in flour, baking powder, and salt until smooth.",
+      "Chill Dough: Wrap dough in plastic wrap and refrigerate for at least 1 hour or overnight.",
+      "Roll, Cut & Bake: Preheat oven to 400°F (204°C). Roll dough into a square about 1/8-inch thick, cut into 1/2-inch wide strips and halve them into shorter sticks, arrange on a parchment-lined baking sheet, and bake for 12 minutes until edges turn lightly golden.",
+      "Dip & Set: Microwave semi-sweet chocolate chips for 60 seconds, stirring every 15 seconds until smooth. Dip each stick halfway into the chocolate, lay on parchment paper, add sprinkles or toppings while wet, and let set in the fridge for 1–2 hours or at room temperature overnight."
+    ], // Ends steps
+    funFact: "Chocolate-dipped cookie sticks turn classic sugar cookie dough into a festive, easy-to-decorate treat that is especially popular for Christmas celebrations." // Fun fact
+  }, // Ends Cookie Sticks
+
+  { // Recipe 32: Dinner / Dinner Rolls
+    id: "dinner-rolls", // Unique URL slug (#recipe=dinner-rolls)
+    title: "Dinner Rolls", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snakcs, healthy)
+    tags: ["#Dinner", "#Baking", "#Bread", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time (plus rising time)
+    cookTime: "20 min", // Cook time
+    totalTime: "2 hr 40 min", // Total time (includes rising/resting time)
+    servingsLabel: "8 Rolls", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "Y-_1n6iIfZo", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/dinner-rolls.webp", // Update to match your assets/ image filename
+    summary: "Soft, golden homemade yeast dinner rolls enriched with milk, butter, sugar, and eggs, shaped into knots, rounds, or twists and brushed with melted butter.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2.5, unit: "tsps", item: "active dry yeast (1 packet)" },
+      { amount: 1, unit: "cup", item: "milk (plus up to 1/4 cup extra if dough is too dry)" },
+      { amount: 0.5, unit: "stick", item: "butter (for warming in milk mixture)" },
+      { amount: 2, unit: "tbsps", item: "sugar" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 4, unit: "cups", item: "all-purpose flour (plus extra for dusting or adjusting sticky dough)" },
+      { amount: 2, unit: "tsps", item: "salt" },
+      { amount: 0.5, unit: "stick", item: "butter, melted (for brushing tops before and after baking)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Flour & Yeast: Add flour to a large mixing bowl (or stand mixer bowl with dough hook) and place active dry yeast on top.",
+      "Warm Liquids: Warm milk, 1/2 stick butter, sugar, and salt in a small saucepan until lukewarm—cool down if too hot so you do not harm the yeast.",
+      "Knead Dough: Pour the warm milk mixture into the flour, start mixing, add eggs, and knead for about 10 minutes until smooth and glossy (adjust with a little extra milk if too dry or flour if too sticky).",
+      "First Rise: Lightly butter a greased bowl and the top of the dough, cover with plastic wrap and a kitchen towel, and let rise in a warm spot for about 2 hours until doubled in size.",
+      "Shape & Second Rise: Punch down dough, roll into a tube on a floured surface, cut into 1–2 inch pieces, and shape into knots, rounds, or twists. Place on a parchment-lined or sprayed baking sheet, brush with melted butter, cover loosely with plastic wrap, and let rise for another 2 hours until doubled.",
+      "Bake & Finish: Preheat oven to 425°F and bake for 17–20 minutes (watching after 15 minutes to avoid drying out) until golden brown on top and bottom. Brush with melted butter right after baking and serve warm."
+    ], // Ends steps
+    funFact: "Yeast dinner rolls build on ancient bread-making traditions and anchor everyday dinners and holiday tables across many cultures." // Fun fact
+  }, // Ends Dinner Rolls
+
+  { // Recipe 33: Dinner / Slow Roast
+    id: "slow-roast", // Unique URL slug (#recipe=slow-roast)
+    title: "Slow Roast", // Recipe title
+    categories: ["dinner"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Dinner", "#ComfortFood", "#Beef", "#American"], // Tag pills
+    prepTime: "20 min", // Prep time
+    cookTime: "6 hr", // Cook time (about 5 hr at 275°F or 4 hr in a slow cooker; +1 hr for 3-inch cuts)
+    totalTime: "6 hr 10 min", // Total time
+    servingsLabel: "8 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "wB_n1qyGJp4", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/slow-roast.webp", // Update to match your assets/ image filename
+    summary: "Tender, fall-apart slow-roasted beef pot roast seasoned with menudo mix, chicken bouillon, garlic, and aromatics—great with mashed potatoes, gravy, and veggies.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2.5, unit: "lbs", item: "meat for slow roasting (2–3 lbs pot roast, chuck roast, or roast of choice)" },
+      { amount: 0.5, unit: "", item: "small onion, diced" },
+      { amount: 2, unit: "cloves", item: "garlic" },
+      { amount: 2, unit: "", item: "bell peppers (any color), stemmed, seeded, and quartered" },
+      { amount: 2, unit: "stalks", item: "celery, cut into smaller sections" },
+      { amount: 2, unit: "tsps", item: "menudo mix seasoning" },
+      { amount: 2, unit: "", item: "bay leaves" },
+      { amount: 2, unit: "tsps", item: "chicken bouillon" },
+      { amount: 2.5, unit: "tsps", item: "salt (2–3 tsp, plus more to taste after cooking)" },
+      { amount: 1, unit: "tsp", item: "ground pepper" },
+      { amount: 1, unit: "cup", item: "water" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Vegetables: Wash bell peppers, remove stems and seeds, and cut into quarters; rinse celery and cut into smaller sections; dice 1/2 small onion.",
+      "Assemble Pan: Place meat, prepared vegetables, and seasonings in a lasagna or roasting pan, then pour 1 cup water along the side to keep moist without submerging the meat (optional: marinate meat with seasonings for a few hours or overnight for deeper flavor).",
+      "Cover & Roast: Seal tightly with double-layered aluminum foil and poke a few small steam vents. Bake at 275°F for about 5 hours until fork-tender (add ~1 hour for 3-inch cuts), or slow cook for about 4 hours until tender.",
+      "Shred & Serve: Shred with two forks and let rest in its juices until serving so it stays juicy—great paired with mashed potatoes, gravy, and vegetables."
+    ], // Ends steps
+    funFact: "Slow roasting dates back to open-fire cooking in ancient times and breaks down tough meat fibers over low heat for tender, juicy results across beef, pork, lamb, and poultry." // Fun fact
+  }, // Ends Slow Roast
+
+  { // Recipe 34: Desserts / Seasonal / Three Kings Bread
+    id: "three-kings-bread", // Unique URL slug (#recipe=three-kings-bread)
+    title: "Three Kings Bread", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Seasonal", "#Mexican", "#RoscaDeReyes"], // Tag pills
+    prepTime: "20 min", // Prep time (plus resting time)
+    cookTime: "20 min", // Cook time
+    totalTime: "1 hr 40 min", // Total time (includes resting time)
+    servingsLabel: "16 Slices", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Hard", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "6Qr2sackPmk", // YouTube video ID
+    baseServings: 16, // Default serving count for ingredient scaling
+    image: "assets/rosca-de-reyes.webp", // Update to match your assets/ image filename
+    summary: "Sweet, soft Mexican Rosca de Reyes ring bread enriched with egg yolks and orange zest, topped with sugar paste strips, dried fruits, cherries, and apricot glaze with hidden figurines.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 0.5, unit: "cup", item: "lukewarm water (for activating yeast)" },
+      { amount: 1, unit: "pinch", item: "sugar (for activating yeast)" },
+      { amount: 1, unit: "packet", item: "rapid instant yeast (~2 1/4 tsp; active dry yeast works with double proofing time)" },
+      { amount: 4, unit: "cups", item: "flour (plus extra for rolling and kneading)" },
+      { amount: 1, unit: "cup", item: "sugar (for dough)" },
+      { amount: 6, unit: "", item: "egg yolks (for dough)" },
+      { amount: 0.25, unit: "cup", item: "whole milk (for dough)" },
+      { amount: 0.25, unit: "tsp", item: "salt (for dough)" },
+      { amount: 1, unit: "", item: "orange zest" },
+      { amount: 1, unit: "stick", item: "butter, softened (for dough)" },
+      { amount: 1, unit: "", item: "egg yolk (for topping paste)" },
+      { amount: 0.75, unit: "cup", item: "flour (for topping paste)" },
+      { amount: 6, unit: "tbsps", item: "shortening (for topping paste)" },
+      { amount: 0.5, unit: "cup", item: "confectioners sugar (for topping paste)" },
+      { amount: 4, unit: "", item: "plastic babies (2–6 / 1–6 hidden figurines)" },
+      { amount: 1, unit: "serving", item: "cherries (for decorating)" },
+      { amount: 1, unit: "serving", item: "dried fruits: figs, quince paste strips, orange peels, and lemon peels" },
+      { amount: 1, unit: "", item: "egg mixed with 1 tsp milk (for egg wash)" },
+      { amount: 2, unit: "tsps", item: "apricot jelly (for glaze)" },
+      { amount: 1, unit: "tsp", item: "water (for glaze)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Activate Yeast: Combine lukewarm water, a pinch of sugar, and instant yeast in a small bowl, stir lightly, and let stand until bubbly.",
+      "Mix & Knead Dough: Make a well in 4 cups of flour in a large bowl, add the bubbly yeast mixture, egg yolks, milk, 1 cup sugar, orange zest, and salt, then mix and knead in softened butter (adding extra flour as needed) for about 20 minutes until smooth and stretchy.",
+      "Rest Dough: Cover the dough and rest for 30 minutes while mixing the topping paste (shortening, confectioners sugar, 3/4 cup flour, and 1 egg yolk until smooth).",
+      "Shape & Decorate: Shape the dough into a large ring on a lined baking sheet, brush with egg wash (1 egg plus 1 tsp milk), and arrange sugar paste strips, cherries, and dried fruits on top.",
+      "Bake, Glaze & Hide Figurines: Preheat oven to 375°F and bake for 20–25 minutes until golden brown. Warm apricot jelly with 1 tsp water and brush over the bread for shine; after cooling for a few minutes, lift gently to tuck in the plastic babies (or insert them before baking)."
+    ], // Ends steps
+    funFact: "Finding a hidden figurine inside Three Kings Bread traditionally brings luck and prosperity for the year ahead and marks who hosts a Día de la Candelaria gathering on February 2." // Fun fact
+  }, // Ends Three Kings Bread
+
+  { // Recipe 35: Desserts / Mexican Wedding Cookies
+    id: "mexican-wedding-cookies", // Unique URL slug (#recipe=mexican-wedding-cookies)
+    title: "Mexican Wedding Cookies", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Mexican", "#Cookies", "#Baking"], // Tag pills
+    prepTime: "15 min", // Prep time
+    cookTime: "30 min", // Cook time (10–12 min bake per batch; cool fully before 2nd sugar coat)
+    totalTime: "55 min", // Total time
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "OR1Pt-7N2FI", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/mexican-wedding-cookies.webp", // Update to match your assets/ image filename
+    summary: "Melt-in-your-mouth Mexican wedding cookies made with butter, powdered sugar, vanilla, flour, and chopped walnuts, double-rolled in powdered sugar for a snowy finish.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "cup", item: "butter" },
+      { amount: 0.5, unit: "cup", item: "powdered sugar (for dough)" },
+      { amount: 1.5, unit: "tsps", item: "vanilla extract" },
+      { amount: 2.25, unit: "cups", item: "all-purpose flour, sifted" },
+      { amount: 0.25, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "cup", item: "chopped walnuts" },
+      { amount: 2, unit: "cups", item: "powdered sugar, additional (about 2 cups for rolling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Cream Butter & Sugar: In a mixing bowl, beat butter and 1/2 cup powdered sugar until light and fluffy, then mix in vanilla extract.",
+      "Mix Dough: Stir in salt, sifted flour, and chopped walnuts until just combined; shape into 1 1/4-inch balls (chill dough for 30 minutes first if too soft).",
+      "Bake & First Coat: Preheat oven to 400°F (200°C) and bake on a parchment-lined sheet for 10–12 minutes. Let cool for a few minutes, then roll warm cookies in powdered sugar for the first coating.",
+      "Cool & Final Coat: Let cookies cool completely (a few hours or overnight on a parchment-lined sheet) so sugar does not melt or clump, then roll in powdered sugar a second time before serving."
+    ], // Ends steps
+    funFact: "Also known worldwide as Russian tea cakes, Italian wedding cookies, or snowball cookies, these buttery nut cookies have European roots and became a beloved staple at Mexican weddings and holidays." // Fun fact
+  }, // Ends Mexican Wedding Cookies
+
+  { // Recipe 36: Desserts / Chocolate Crinkle Cookies
+    id: "chocolate-crinkle-cookies", // Unique URL slug (#recipe=chocolate-crinkle-cookies)
+    title: "Chocolate Crinkle Cookies", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Chocolate", "#Cookies", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "25 min", // Cook time (12–14 min bake per batch; plus cooling time)
+    totalTime: "40 min", // Total time
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "-b4jo9FbQxo", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/chocolate-crinkle-cookies.webp", // Update to match your assets/ image filename
+    summary: "Soft, chewy oil-based chocolate crinkle cookies rolled in powdered sugar so the coating cracks as they bake—great for holidays or everyday sweet treats.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 2, unit: "cups", item: "sugar" },
+      { amount: 0.75, unit: "cup", item: "vegetable oil" },
+      { amount: 0.75, unit: "cup", item: "Hershey's cocoa powder" },
+      { amount: 4, unit: "", item: "eggs" },
+      { amount: 2, unit: "tsps", item: "vanilla extract" },
+      { amount: 2.33, unit: "cups", item: "all-purpose flour" },
+      { amount: 2, unit: "tsps", item: "baking powder" },
+      { amount: 0.5, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "cup", item: "powdered sugar (for rolling)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Dough: Combine sugar and vegetable oil in a large bowl, mix in cocoa powder, vanilla, and eggs until smooth, then gradually stir in flour, baking powder, and salt until fully combined.",
+      "Chill Dough: Cover and refrigerate for 30 minutes to firm up (optional, recommended if dough is sticky so powdered sugar stays coated).",
+      "Shape & Coat: Roll chilled dough into 1-inch balls, coat in powdered sugar without flattening, and place about 2 inches apart on a parchment-lined or sprayed baking sheet.",
+      "Bake & Cool: Preheat oven to 350°F and bake for 12–14 minutes until expanded and cracked. Cool for a few minutes on the baking sheet, move to a cooling rack, and cool for about 30 minutes before serving."
+    ], // Ends steps
+    funFact: "Chocolate crinkle cookies date back to the early 20th century in American baking, getting their signature cracked look as the dough expands and breaks through the powdered sugar coating." // Fun fact
+  }, // Ends Chocolate Crinkle Cookies
+
+  { // Recipe 37: Desserts / Chewy Ginger Molasses Cookies
+    id: "chewy-ginger-molasses-cookies", // Unique URL slug (#recipe=chewy-ginger-molasses-cookies)
+    title: "Chewy Ginger Molasses Cookies", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Cookies", "#Spiced", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time (plus 2 hr resting/chilling time)
+    cookTime: "20 min", // Cook time
+    totalTime: "2 hr 35 min", // Total time (includes 2 hr resting/chilling time)
+    servingsLabel: "24 Cookies", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "Wixju3SsoYE", // YouTube video ID
+    baseServings: 24, // Default serving count for ingredient scaling
+    image: "assets/chewy-ginger-molases-cookies.webp", // Update to match your assets/ image filename
+    summary: "Soft, chewy spiced molasses cookies with warm ginger, cinnamon, cloves, and optional orange juice rolled in sugar before baking—great for holidays, gifting, or any occasion.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1.5, unit: "cups", item: "unsalted butter, softened at room temperature" },
+      { amount: 1, unit: "cup", item: "white sugar (for dough)" },
+      { amount: 1, unit: "cup", item: "brown sugar" },
+      { amount: 0.5, unit: "cup", item: "molasses" },
+      { amount: 2, unit: "", item: "eggs" },
+      { amount: 4.5, unit: "cups", item: "all-purpose flour" },
+      { amount: 4, unit: "tsps", item: "baking soda" },
+      { amount: 2, unit: "tbsps", item: "ground ginger" },
+      { amount: 2, unit: "tsps", item: "ground cinnamon" },
+      { amount: 1, unit: "tsp", item: "ground cloves" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "tsp", item: "orange juice (optional)" },
+      { amount: 0.33, unit: "cup", item: "white sugar (for rolling dough balls)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Dough: Cream softened room-temperature butter with white sugar and brown sugar in a large mixing bowl, then beat in molasses, eggs, and optional orange juice until combined.",
+      "Add Dry Ingredients: Stir in flour, baking soda, ground ginger, ground cinnamon, ground cloves, and salt until a dough forms.",
+      "Chill Dough: Chill the dough for 2 hours to deepen flavor and help the cookies hold their shape while baking.",
+      "Roll & Bake: Preheat oven and line a baking sheet with parchment paper. Scoop dough into balls, roll in 1/3 cup white sugar, place on the baking sheet, and bake for about 20 minutes (adjusting by batch size) until set and crackly on top.",
+      "Cool & Store: Let cool slightly before serving; store leftovers in an airtight container for up to 4 days or freeze for up to 3 months."
+    ], // Ends steps
+    funFact: "Molasses gives these cookies their chewy bite and deep flavor, while ginger—originally from Southeast Asia—has seasoned baked treats for centuries and remains a holiday favorite." // Fun fact
+  }, // Ends Chewy Ginger Molasses Cookies
+
+  { // Recipe 38: Desserts / Vanilla Rose Cake
+    id: "vanilla-rose-cake", // Unique URL slug (#recipe=vanilla-rose-cake)
+    title: "Vanilla Rose Cake", // Recipe title
+    categories: ["desserts"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#BundtCake", "#Vanilla", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time (plus 15 min cooling/resting time)
+    cookTime: "1 hr", // Cook time
+    totalTime: "1 hr 30 min", // Total time (includes 15 min cooling/resting time)
+    servingsLabel: "12 Servings", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "9Zf_dobJeBw", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/vanilla-rose-cake.webp", // Update to match your assets/ image filename
+    summary: "Rich, buttery vanilla bundt cake topped with a smooth vanilla glaze—great for family gatherings, potlucks, or serving alongside coffee.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 3, unit: "cups", item: "all-purpose flour (for cake)" },
+      { amount: 2, unit: "cups", item: "granulated sugar (for cake)" },
+      { amount: 1, unit: "cup", item: "unsalted butter, at room temperature (for cake)" },
+      { amount: 4, unit: "", item: "large eggs, at room temperature (for cake)" },
+      { amount: 1, unit: "cup", item: "whole milk, at room temperature (for cake)" },
+      { amount: 2, unit: "tsps", item: "pure vanilla extract (for cake)" },
+      { amount: 2, unit: "tsps", item: "baking powder (for cake)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for cake)" },
+      { amount: 1, unit: "cup", item: "powdered sugar (for glaze)" },
+      { amount: 2.5, unit: "tbsps", item: "milk (2–3 tbsp for glaze)" },
+      { amount: 0.5, unit: "tsp", item: "vanilla extract (for glaze)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Pan & Ingredients: Generously grease a Bundt pan and bring butter, eggs, and milk to room temperature so the batter mixes evenly.",
+      "Mix Cake Batter: Cream room-temperature unsalted butter and granulated sugar with an electric mixer, beat in room-temperature eggs and 2 teaspoons pure vanilla extract, then mix in all-purpose flour, baking powder, salt, and whole milk until smooth.",
+      "Bake & Rest: Pour batter into the greased Bundt pan and bake for about 1 hour until a toothpick inserted into the thickest part comes out clean or with a few crumbs. Cool in the pan for at least 15 minutes before inverting onto a cooling rack so it does not break.",
+      "Glaze & Serve: Whisk powdered sugar, 2–3 tablespoons milk, and 1/2 teaspoon vanilla extract until smooth, drizzle over the cake, and slice to serve."
+    ], // Ends steps
+    funFact: "Bundt pans take inspiration from the European Gugelhupf ring mold, and their fluted shape helps heat distribute more evenly while baking." // Fun fact
+  }, // Ends Vanilla Rose Cake
+
+  { // Recipe 39: Lunch / Pizza Rolls
+    id: "pizza-rolls", // Unique URL slug (#recipe=pizza-rolls)
+    title: "Pizza Rolls", // Recipe title
+    categories: ["lunch"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Lunch", "#Pizza", "#KidFriendly", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "30 min", // Total time
+    servingsLabel: "12 Rolls", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "ROwW4dSD0JE", // YouTube video ID
+    baseServings: 12, // Default serving count for ingredient scaling
+    image: "assets/pizza-rolls.webp", // Update to match your assets/ image filename
+    summary: "Quick, kid-friendly pizza rolls made with pre-made pizza dough, pizza sauce, mozzarella cheese, and pepperoni baked in a cupcake pan—great for lunches, snacks, or freezing ahead.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "batch", item: "pre-made pizza dough" },
+      { amount: 1.5, unit: "cups", item: "pizza sauce (1–2 cups)" },
+      { amount: 3, unit: "cups", item: "mozzarella cheese" },
+      { amount: 1, unit: "serving", item: "pepperoni slices (or favorite toppings such as olives, bell peppers, or mushrooms)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Prep Pan & Dough: Spray a cupcake baking pan with non-stick baking spray and roll or lay out the pre-made pizza dough on a cutting board.",
+      "Fill & Roll: Spread pizza sauce over the dough, layer on mozzarella cheese, pepperoni slices, and any custom toppings, then slice and roll into 12 rolls using a knife or pizza cutter.",
+      "Bake & Serve: Place rolls into the prepared cupcake pan and bake for about 20 minutes until golden brown—or assemble ahead, freeze, and bake when ready."
+    ], // Ends steps
+    funFact: "Pizza rolls were created to pack classic pizza flavors into convenient, bite-sized portions that work well for family meals, parties, and picky eaters." // Fun fact
+  }, // Ends Pizza Rolls
+
+  { // Recipe 40: Desserts / Pumpkin Empanadas
+    id: "pumpkin-empanadas", // Unique URL slug (#recipe=pumpkin-empanadas)
+    title: "Pumpkin Empanadas", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Empanadas", "#Pumpkin", "#Mexican"], // Tag pills
+    prepTime: "20 min", // Prep time (plus resting/cooling time)
+    cookTime: "20 min", // Cook time (45–60 min roast for calabaza; 10–12 min bake for empanadas)
+    totalTime: "50 min", // Total time
+    servingsLabel: "32 Empanadas", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "Mexican", // Cuisine type
+    difficulty: "Medium", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "-CdCMpcTGk8", // YouTube video ID
+    baseServings: 32, // Default serving count for ingredient scaling
+    image: "assets/pumpkin-empanadas.webp", // Update to match your assets/ image filename
+    summary: "Flaky, golden Mexican pumpkin empanadas with spiced calabaza filling and a yeast dough crust—great for dessert or filling with jams, cream cheese, fruit, chocolate, or dulce de leche.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 1, unit: "medium", item: "calabaza (pumpkin), halved and seeded (for filling)" },
+      { amount: 1, unit: "cup", item: "sugar (for pumpkin filling)" },
+      { amount: 0.25, unit: "tsp", item: "allspice (for pumpkin filling)" },
+      { amount: 1, unit: "tsp", item: "ground cinnamon (for pumpkin filling)" },
+      { amount: 8, unit: "cups", item: "all-purpose flour (for dough)" },
+      { amount: 2, unit: "", item: "eggs (for dough)" },
+      { amount: 0.5, unit: "tsp", item: "salt (for dough)" },
+      { amount: 1, unit: "cup", item: "sugar (for dough)" },
+      { amount: 1, unit: "packet", item: "instant yeast (for dough)" },
+      { amount: 1.25, unit: "cups", item: "milk (for dough)" },
+      { amount: 2, unit: "sticks", item: "unsalted butter (for dough)" },
+      { amount: 2, unit: "tsps", item: "vanilla extract (for dough)" },
+      { amount: 1, unit: "egg", item: "egg (for egg wash)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Make Pumpkin Filling: Halve and seed the calabaza, bake on a large pan at 450°F for 45–60 minutes, cool for 30 minutes, peel off the skin, and simmer peeled chunks over low heat in a small pot with sugar, allspice, and cinnamon while stirring constantly until liquid evaporates.",
+      "Mix & Rise Dough: Combine dry dough ingredients in a large bowl, add wet ingredients, knead for about 10 minutes until a dough forms, cover, and let rest for 1 hour or until doubled in size.",
+      "Shape & Fill: Divide risen dough into about 32 balls, roll each into a small circle, spoon 2–3 spoonfuls of pumpkin filling onto one side, fold the empty half over, pinch/crimp the edge, and poke 1–2 fork vents on top.",
+      "Bake & Serve: Brush empanadas with beaten egg wash and bake at 425°F for 10–12 minutes until golden brown."
+    ], // Ends steps
+    funFact: "Empanadas appear across many culinary traditions from Argentina to the Philippines with sweet and savory fillings, and this calabaza version puts a festive Mexican spin on the classic hand pie." // Fun fact
+  }, // Ends Pumpkin Empanadas
+
+  { // Recipe 41: Desserts / Pumpkin Bread
+    id: "pumpkin-bread", // Unique URL slug (#recipe=pumpkin-bread)
+    title: "Pumpkin Bread", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Pumpkin", "#Baking", "#American"], // Tag pills
+    prepTime: "15 min", // Prep time (plus resting/cooling time)
+    cookTime: "1 hr", // Cook time (65–75 min for 1 loaf at 350°F; 20 min for 8 mini loaves; 25 min for 3 small loaves)
+    totalTime: "1 hr 25 min", // Total time (includes 10 min resting time; cool 2–3 hr or overnight before freezing)
+    servingsLabel: "1 Loaf", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "VGByXrw4-BM", // YouTube video ID
+    baseServings: 1, // Default serving count for ingredient scaling
+    image: "assets/pumpkin-bread2.webp", // Update to match your assets/ image filename
+    summary: "Moist, spiced pumpkin bread topped with a cinnamon-sugar crust and optional turbinado sugar—great for gifting, freezing up to 3 months, or baking in mini loaves.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 15, unit: "oz", item: "pumpkin puree (one 15 oz can, or 2 cups fresh pumpkin puree; if using fresh pumpkin, add extra 1/4 tsp of all spices)" },
+      { amount: 0.5, unit: "cup", item: "vegetable oil or avocado oil" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 2, unit: "cups", item: "sugar" },
+      { amount: 1.5, unit: "tsps", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "tsp", item: "ground cinnamon" },
+      { amount: 0.5, unit: "tsp", item: "nutmeg" },
+      { amount: 0.5, unit: "tsp", item: "ginger" },
+      { amount: 0.25, unit: "tsp", item: "ground cloves" },
+      { amount: 2.25, unit: "cups", item: "all-purpose flour" },
+      { amount: 0.25, unit: "cup", item: "sugar (for topping)" },
+      { amount: 0.5, unit: "tsp", item: "cinnamon (for topping, plus optional turbinado/raw sugar after baking)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Wet Ingredients: In a mixing bowl, combine pumpkin puree (if thawed from frozen, thaw overnight and stir in any excess liquid without draining), vegetable or avocado oil, eggs, and sugar until combined.",
+      "Mix Spices & Dry Ingredients: Stir in baking powder, baking soda, salt, cinnamon, nutmeg, ginger, and cloves (plus an extra 1/4 tsp of each spice if using fresh pumpkin) before adding flour, then mix in all-purpose flour until combined into a pancake-like batter.",
+      "Bake & Top: Pour batter into a loaf pan, sprinkle with 1/4 cup sugar and 1/2 tsp cinnamon, and bake at 350°F for 65–75 minutes until the top springs back without sinking (or bake mini loaves for ~20 minutes or three 7\"x2.5\"x1.8\" loaves for ~25 minutes). Optionally sprinkle raw turbinado sugar right after baking.",
+      "Cool & Freeze: Let cool for 2–3 hours or overnight before slicing or freezing; to freeze up to 3 months, cool completely, wrap in plastic wrap and foil, and seal in a Ziploc bag."
+    ], // Ends steps
+    funFact: "Pumpkin bread is rooted in American baking where pumpkins are native, combining classic warm spices with pumpkin's natural moisture for a tender crumb." // Fun fact
+  }, // Ends Pumpkin Bread
+
+  { // Recipe 42: Desserts / Pumpkin Mini Loaves
+    id: "pumpkin-mini-loaves", // Unique URL slug (#recipe=pumpkin-mini-loaves)
+    title: "Pumpkin Mini Loaves", // Recipe title
+    categories: ["desserts", "seasonal"], // Category slugs (seasonal, vegetarian, desserts, lunch, dinner, breakfast, snacks, healthy)
+    tags: ["#Desserts", "#Pumpkin", "#MiniLoaves", "#American"], // Tag pills
+    prepTime: "10 min", // Prep time
+    cookTime: "20 min", // Cook time
+    totalTime: "30 min", // Total time
+    servingsLabel: "8 Loaves", // Display servings label
+    calories: "—", // Calories (fill in later if desired)
+    cuisine: "American", // Cuisine type
+    difficulty: "Easy", // Difficulty ("Easy", "Medium", or "Hard")
+    videoId: "LRIziGEOdhA", // YouTube video ID
+    baseServings: 8, // Default serving count for ingredient scaling
+    image: "assets/pumpkin-mini-loafs.webp", // Update to match your assets/ image filename
+    summary: "Moist, spiced mini pumpkin loaves topped with a cinnamon-sugar crust—great for gifting, holiday gatherings, morning coffee, or freezing up to 3 months.", // Short summary
+    ingredients: [ // Scalable ingredient list
+      { amount: 15, unit: "oz", item: "pumpkin puree (one 15 oz can, or fresh pumpkin puree)" },
+      { amount: 0.5, unit: "cup", item: "vegetable oil" },
+      { amount: 3, unit: "", item: "eggs" },
+      { amount: 2, unit: "cups", item: "sugar" },
+      { amount: 1.5, unit: "tsps", item: "baking powder" },
+      { amount: 1, unit: "tsp", item: "baking soda" },
+      { amount: 1, unit: "tsp", item: "salt" },
+      { amount: 1, unit: "tsp", item: "ground cinnamon" },
+      { amount: 0.5, unit: "tsp", item: "nutmeg" },
+      { amount: 0.5, unit: "tsp", item: "ginger" },
+      { amount: 0.25, unit: "tsp", item: "ground cloves" },
+      { amount: 2.25, unit: "cups", item: "all-purpose flour" },
+      { amount: 0.25, unit: "tsp", item: "allspice (if using fresh pumpkin puree)" },
+      { amount: 0.25, unit: "cup", item: "sugar (for topping)" },
+      { amount: 1, unit: "tsp", item: "cinnamon (for topping)" }
+    ], // Ends ingredients
+    steps: [ // Short, clear cooking steps
+      "Mix Wet & Spice Base: Whisk together pumpkin puree, vegetable oil, eggs, sugar, baking powder, baking soda, salt, ground cinnamon, nutmeg, ginger, ground cloves (plus 1/4 tsp allspice if using fresh pumpkin puree) in a mixing bowl until smooth.",
+      "Fold in Flour: Gently mix in all-purpose flour until just combined.",
+      "Fill & Top: Divide batter evenly among 8 mini loaf pans and sprinkle the tops with the mixed 1/4 cup sugar and 1 teaspoon cinnamon.",
+      "Bake & Store: Bake until a toothpick inserted into the center comes out clean; store at room temperature in an airtight container for up to 3 days or freeze for up to 3 months."
+    ], // Ends steps
+    funFact: "Pumpkin is a fall baking staple across pies, cakes, and breads, while warming spices like cinnamon, ginger, and cloves have anchored holiday and autumn treats for centuries." // Fun fact
+  }, // Ends Pumpkin Mini Loaves
+
 ]; // Ends DEFAULT_RECIPES array
 
 /* ==================== ABOUT US DATA (GINA, MOM, MARTIN) ==================== */
